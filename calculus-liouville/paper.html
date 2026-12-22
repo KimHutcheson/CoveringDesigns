@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A detailed mathematical paper distinguishing the Fundamental Theorem of Calculus from elementary antiderivatives, with a Liouville proof for x to the power x.">
+  <meta name="author" content="Dr. K. L. Hutcheson, Ph.D.">
+  <meta name="theme-color" content="#f2efe8">
+  <title>THE THEOREM OF CALCULUS: Liouville’s theorem | Full paper</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    window.MathJax = {
+      tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']]},
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']}
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="paper-page">
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <a class="skip-link" href="#article">Skip to the paper</a>
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-label="Return to the essay overview">
+      <span class="wordmark-mark">KLH</span>
+      <span class="wordmark-copy"><strong>MATHEMATICAL ESSAYS</strong><small>Foundations, functions, and form</small></span>
+    </a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <a href="./">Overview</a>
+      <a class="active" href="paper.html">Paper</a>
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme"><span aria-hidden="true">◐</span></button>
+      <button class="print-button" type="button">Print / PDF</button>
+    </nav>
+  </header>
+
+  <main class="paper-layout">
+    <aside class="paper-sidebar" aria-label="Paper navigation">
+      <div class="sidebar-sticky">
+        <a class="back-link" href="./">← Essay overview</a>
+        <p class="section-label">CONTENTS</p>
+        <nav class="toc-list" aria-label="Table of contents"></nav>
+        <div class="sidebar-note">
+          <span class="sidebar-note-mark">∫</span>
+          <p>Reading time</p>
+          <strong id="reading-time">About 12 minutes</strong>
+        </div>
+      </div>
+    </aside>
+
+    <article id="article" class="paper-article">
+      <header class="paper-title-block">
+        <p class="eyebrow"><span class="eyebrow-rule"></span> MATHEMATICAL ANALYSIS <span class="eyebrow-dot">•</span> EXPOSITORY PAPER</p>
+        <h1>THE THEOREM OF CALCULUS <span class="title-colon">:</span> <em>Liouville’s theorem</em></h1>
+        <p class="paper-subtitle">Existence of antiderivatives and the limits of elementary integration</p>
+        <div class="paper-byline">
+          <span><strong>Author</strong> Dr. K. L. Hutcheson, Ph.D.</span>
+          <span><strong>Published</strong> 22 December 2026</span>
+          <span><strong>Article type</strong> Expository paper</span>
+        </div>
+        <div class="paper-title-rule"></div>
+        <div class="abstract-block">
+          <h2>Abstract</h2>
+          <p>The Fundamental Theorem of Calculus is sometimes misunderstood as promising a familiar symbolic formula for every integral. Its actual guarantee is different: every continuous function on an interval has an antiderivative, obtained by integrating from a fixed base point to a variable endpoint. This paper distinguishes existence of an antiderivative from the narrower problem of expressing one by a finite combination of elementary functions. The function \(\displaystyle x^x\) provides a concrete example. Its accumulated integral is an antiderivative by the Fundamental Theorem, yet Liouville’s theorem reduces any proposed elementary primitive to a rational differential equation that has no solution. A convergent series representation then shows that failure of elementary form does not imply failure of exact representation or numerical evaluation.</p>
+          <p class="keywords"><strong>Keywords:</strong> Fundamental Theorem of Calculus; antiderivative; elementary function; differential algebra; Liouville’s theorem; symbolic integration.</p>
+        </div>
+      </header>
+
+      <section id="introduction" class="article-section">
+        <p class="section-index">01 <span>INTRODUCTION</span></p>
+        <h2>The apparent paradox</h2>
+        <p>Students are taught that integration reverses differentiation. The derivative of an antiderivative returns the original function, and the integral of a derivative measures net change. These statements are correct. At the same time, a computer algebra system or an integration table may report that a perfectly smooth function has no elementary antiderivative. The claims sound inconsistent only if the word <em>integral</em> is being used in two different senses.</p>
+        <p>The distinction is central to the present discussion. In analysis, an integral can define a function through accumulated area. In symbolic integration, the question is whether that function can be expressed using a restricted grammar of familiar operations and functions. The first question is answered by the Fundamental Theorem of Calculus. The second is governed by deeper results, including Liouville’s theorem on elementary integration.</p>
+        <p>The example examined here is \(\displaystyle x^x\), defined for positive real \(\displaystyle x\). It is continuous, and therefore has an antiderivative. Nevertheless, no finite expression built from elementary functions differentiates to \(\displaystyle x^x\). The purpose of the paper is not merely to state this conclusion, but to identify the logical gap between existence and an elementary formula.</p>
+      </section>
+
+      <section id="meaning-of-integrating" class="article-section">
+        <p class="section-index">02 <span>DEFINITIONS</span></p>
+        <h2>Three meanings of “integrate”</h2>
+        <p>The word integration can refer to several related operations. Keeping them separate prevents an informal claim about “not being integrable” from becoming a false mathematical claim.</p>
+        <h3>2.1 A definite integral as accumulation</h3>
+        <p>For a suitable function \(\displaystyle f\), the definite <a href="https://en.wikipedia.org/wiki/Riemann_integral" target="_blank" rel="noreferrer">Riemann integral</a> over an interval records signed accumulation. When \(\displaystyle f\) is continuous, the integral is defined on every compact subinterval of its domain. It can be approximated by finite sums and evaluated numerically to any desired precision under appropriate computational methods.</p>
+        <h3>2.2 An antiderivative</h3>
+        <p>A function \(\displaystyle F\) is an antiderivative of \(\displaystyle f\) on an interval if its derivative equals \(\displaystyle f\) throughout that interval. Antiderivatives are not unique: adding any constant does not alter the derivative. Thus, whenever one primitive \(\displaystyle F\) exists, the full family is \(\displaystyle F+C\).</p>
+        <h3>2.3 An elementary antiderivative</h3>
+        <p>An elementary function is formed by finitely many algebraic operations, algebraic functions, exponentials, logarithms, trigonometric functions, and their inverses, composed finitely many times. The exact language can be formalized through differential fields. The key restriction is finiteness: an infinite series or a newly defined integral function is not automatically an elementary expression.</p>
+        <p>Accordingly, these are distinct questions:</p>
+        <div class="question-pair">
+          <div><span>A</span><p>Does an antiderivative exist as a function?</p></div>
+          <div><span>B</span><p>Can one be written in elementary terms?</p></div>
+        </div>
+        <p>Continuity answers the first question affirmatively. It does not settle the second.</p>
+      </section>
+
+      <section id="fundamental-theorem" class="article-section">
+        <p class="section-index">03 <span>CALCULUS</span></p>
+        <h2>What the Fundamental Theorem actually says</h2>
+        <p>Let \(\displaystyle f\) be continuous on an interval containing \(\displaystyle a\). Define the accumulation function \(\displaystyle F\) by</p>
+        <div class="equation-panel">
+          <div class="equation-number">1</div>
+          <div>\[\displaystyle F(x)=\int_a^x f(t)\,dt.\]</div>
+        </div>
+        <p>Then the first part of the <a href="https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus" target="_blank" rel="noreferrer">Fundamental Theorem of Calculus</a> states that \(\displaystyle F\) is differentiable and has derivative \(\displaystyle f\) [<a href="#ref-1">1</a>]. The mechanism is visible in the difference quotient:</p>
+        <div class="equation-panel">
+          <div class="equation-number">2</div>
+          <div>\[\displaystyle \frac{F(x+h)-F(x)}{h}
+          =\frac{1}{h}\int_x^{x+h}f(t)\,dt.\]</div>
+        </div>
+        <p>The right side is the average value of \(\displaystyle f\) across the small interval from \(\displaystyle x\) to \(\displaystyle x+h\). Continuity ensures that these averages approach \(\displaystyle f(x)\) as \(\displaystyle h\) approaches zero. Hence</p>
+        <div class="equation-panel">
+          <div class="equation-number">3</div>
+          <div>\[\displaystyle F'(x)=f(x).\]</div>
+        </div>
+        <p>This argument is constructive in the sense that it supplies a specific function \(\displaystyle F\). It does not require an algebraic recipe for simplifying the integral. The definition by accumulation is already a valid definition of a function.</p>
+        <p>The second part of the theorem connects this construction to any other antiderivative. If \(\displaystyle G'=f\), then</p>
+        <div class="equation-panel">
+          <div class="equation-number">4</div>
+          <div>\[\displaystyle \int_a^b f(x)\,dx=G(b)-G(a).\]</div>
+        </div>
+        <p>This is an evaluation rule conditional on having an antiderivative \(\displaystyle G\) that can be used. It does not assert that \(\displaystyle G\) has a simple symbolic form. The theorem connects accumulation and change; it does not prescribe a vocabulary for writing every primitive.</p>
+      </section>
+
+      <section id="elementary-language" class="article-section">
+        <p class="section-index">04 <span>FUNCTION CLASSES</span></p>
+        <h2>Differentiation is reversible in a large class, not in every restricted class</h2>
+        <p>A useful formal perspective is to treat differentiation as an operator between classes of functions. On a real interval \(\displaystyle I\), the derivative map from continuously differentiable functions to continuous functions is onto: the Fundamental Theorem constructs a preimage for every continuous function.</p>
+        <div class="equation-panel equation-panel-wide">
+          <div class="equation-number">5</div>
+          <div>\[\displaystyle \frac{d}{dx}:C^1(I)\longrightarrow C(I)
+          \quad\text{is surjective.}\]</div>
+        </div>
+        <p>Here \(\displaystyle C(I)\) denotes continuous functions and \(\displaystyle C^1(I)\) denotes functions with continuous first derivative. The word surjective means that every function in the target class is the derivative of at least one function in the source class.</p>
+        <p>Now restrict both source and target to elementary functions. Differentiation keeps an elementary function elementary, but the restricted derivative map is not onto. Some elementary integrands have primitives outside the elementary class. The function \(\displaystyle x^x\) is one such example. This is a structural fact about the chosen language of expressions, not a failure of calculus.</p>
+        <p>There is no universal definition of “closed form” that settles every case. Some authors include special functions, infinite series, or solutions of differential equations; others do not. The statement that \(\displaystyle x^x\) has no elementary antiderivative is precise because the elementary class has a defined finite grammar.</p>
+      </section>
+
+      <section id="the-case-of-x-to-the-x" class="article-section">
+        <p class="section-index">05 <span>EXAMPLE</span></p>
+        <h2>The case of x to the power x</h2>
+        <p>For positive \(\displaystyle x\), the function \(\displaystyle x^x\) can be rewritten using the exponential and natural logarithm:</p>
+        <div class="equation-panel">
+          <div class="equation-number">6</div>
+          <div>\[\displaystyle x^x=e^{x\ln x}.\]</div>
+        </div>
+        <p>This shows that the integrand itself is elementary. Its derivative is also straightforward to compute by logarithmic differentiation:</p>
+        <div class="equation-panel">
+          <div class="equation-number">7</div>
+          <div>\[\displaystyle \frac{d}{dx}x^x=x^x(1+\ln x).\]</div>
+        </div>
+        <p>Neither fact implies that its antiderivative is elementary. By continuity and the Fundamental Theorem, the function</p>
+        <div class="equation-panel">
+          <div class="equation-number">8</div>
+          <div>\[\displaystyle \Phi(x)=\int_1^x t^t\,dt\]</div>
+        </div>
+        <p>is a well defined primitive on the positive real axis. Differentiating it gives</p>
+        <div class="equation-panel">
+          <div class="equation-number">9</div>
+          <div>\[\displaystyle \Phi'(x)=x^x.\]</div>
+        </div>
+        <p>Thus, “\(\displaystyle x^x\) cannot be integrated” is false if it means no antiderivative exists. The accurate statement is that \(\displaystyle x^x\) has no elementary antiderivative. The next sections explain why this stronger claim can be proved.</p>
+      </section>
+
+      <section id="liouville-reduction" class="article-section">
+        <p class="section-index">06 <span>DIFFERENTIAL ALGEBRA</span></p>
+        <h2>Liouville’s theorem turns the question into an equation</h2>
+        <p><a href="https://en.wikipedia.org/wiki/Liouville%27s_theorem_(differential_algebra)" target="_blank" rel="noreferrer">Liouville’s theorem</a> on elementary integration is a criterion about the algebraic shape an elementary primitive would have to take. It does not say that every integral is elementary. Instead, it restricts the possible form of an elementary answer and thereby gives a way to prove that no such answer exists.</p>
+        <p>To apply the criterion to \(\displaystyle x^x\), adjoin the logarithm variable \(\displaystyle s=\ln x\), and write \(\displaystyle t=e^{xs}\). Work in the differential field of rational functions in \(\displaystyle x\) and \(\displaystyle s\), with the derivative determined by \(\displaystyle s'=1/x\). For any rational function \(\displaystyle h(x,s)\), write its total derivative as</p>
+        <div class="equation-panel">
+          <div class="equation-number">10</div>
+          <div>\[\displaystyle D h=\frac{\partial h}{\partial x}
+          +\frac{1}{x}\frac{\partial h}{\partial s}.\]</div>
+        </div>
+        <p>Since \(\displaystyle t=e^{xs}\), the chain rule gives</p>
+        <div class="equation-panel">
+          <div class="equation-number">11</div>
+          <div>\[\displaystyle D t=(1+s)t.\]</div>
+        </div>
+        <p>If a function \(\displaystyle h\) in the rational field solved the following equation, then \(\displaystyle t h\) would be an elementary primitive of \(\displaystyle t\):</p>
+        <div class="equation-panel equation-highlight">
+          <div class="equation-number">12</div>
+          <div>\[\displaystyle D h+(1+s)h=1.\]</div>
+        </div>
+        <p>Indeed, the product rule would yield</p>
+        <div class="equation-panel">
+          <div class="equation-number">13</div>
+          <div>\[\displaystyle D(th)=t\bigl(Dh+(1+s)h\bigr)=t.\]</div>
+        </div>
+        <p>The substantial content of Liouville’s theorem is the converse reduction: if \(\displaystyle t\) had an elementary primitive, its coefficient in the required elementary expression would provide a rational \(\displaystyle h\) satisfying equation 12. This step accounts for possible finite algebraic and logarithmic extensions in an elementary expression. It is the reason that failure to find a plausible formula is not being mistaken for a proof of impossibility. The reduction follows from the general theorem for elementary integration developed by Rosenlicht [<a href="#ref-2">2</a>]. A worked exposition of this particular example appears in [<a href="#ref-3">3</a>].</p>
+      </section>
+
+      <section id="obstruction" class="article-section">
+        <p class="section-index">07 <span>NON EXISTENCE PROOF</span></p>
+        <h2>The required rational function cannot exist</h2>
+        <p>Suppose, for contradiction, that a rational function \(\displaystyle h(x,s)\) satisfies equation 12. Express it as \(\displaystyle h=p/q\), where \(\displaystyle p\) and \(\displaystyle q\) are relatively prime polynomials in \(\displaystyle s\) with rational functions of \(\displaystyle x\) as coefficients. Take \(\displaystyle q\) to be monic. Substitution into the equation and multiplication by \(\displaystyle q^2\) gives</p>
+        <div class="equation-panel">
+          <div class="equation-number">14</div>
+          <div>\[\displaystyle q^2=q(Dp)-p(Dq)+(1+s)pq.\]</div>
+        </div>
+        <p>Every term on the right is divisible by \(\displaystyle q\), except possibly \(\displaystyle p(Dq)\). Therefore \(\displaystyle q\) divides \(\displaystyle p(Dq)\). Since \(\displaystyle p\) and \(\displaystyle q\) have no common factor, \(\displaystyle q\) must divide \(\displaystyle Dq\).</p>
+        <p>Let \(\displaystyle q\) have degree \(\displaystyle m\) in \(\displaystyle s\). Because \(\displaystyle q\) is monic, differentiating its coefficients with respect to \(\displaystyle x\) cannot create a term of degree \(\displaystyle m\), and differentiating with respect to \(\displaystyle s\) lowers the degree. Therefore \(\displaystyle Dq\) has degree at most \(\displaystyle m-1\). A polynomial of degree \(\displaystyle m\) cannot divide a nonzero polynomial of smaller degree, so \(\displaystyle Dq\) would have to be zero.</p>
+        <p>That is impossible for a nonconstant monic \(\displaystyle q\) with rational coefficients in \(\displaystyle x\). Write</p>
+        <div class="equation-panel">
+          <div class="equation-number">15</div>
+          <div>\[\displaystyle q=s^m+a_{m-1}(x)s^{m-1}+\cdots+a_0(x).\]</div>
+        </div>
+        <p>The coefficient of \(\displaystyle s^{m-1}\) in \(\displaystyle Dq\) is \(\displaystyle a_{m-1}'(x)+m/x\). If \(\displaystyle Dq=0\), then \(\displaystyle a_{m-1}'(x)=-m/x\). No rational function \(\displaystyle a_{m-1}\) has this derivative: the derivative of a rational function has zero coefficient on the \(\displaystyle 1/x\) term in its Laurent expansion at zero. Hence \(\displaystyle q\) must be constant in \(\displaystyle s\).</p>
+        <p>It follows that \(\displaystyle h\) is a polynomial in \(\displaystyle s\). If its degree is \(\displaystyle n\), then \(\displaystyle D h\) has degree at most \(\displaystyle n\), while \(\displaystyle (1+s)h\) has degree \(\displaystyle n+1\). The highest power of \(\displaystyle s\) cannot cancel, so their sum cannot equal the constant 1. This contradiction proves that equation 12 has no rational solution.</p>
+        <p>Liouville’s criterion therefore rules out an elementary antiderivative for \(\displaystyle x^x\). The argument is a small example of differential algebra: algebraic constraints on derivatives can establish that a finite expression cannot exist.</p>
+      </section>
+
+      <section id="series-representation" class="article-section">
+        <p class="section-index">08 <span>EXACT REPRESENTATION</span></p>
+        <h2>Exact does not have to mean elementary</h2>
+        <p>The absence of an elementary primitive does not leave the integral inaccessible. Expand the exponential in the identity \(\displaystyle x^x=e^{x\ln x}\):</p>
+        <div class="equation-panel">
+          <div class="equation-number">16</div>
+          <div>\[\displaystyle x^x=\sum_{n=0}^{\infty}
+          \frac{x^n(\ln x)^n}{n!}.\]</div>
+        </div>
+        <p>Integrating this series from 1 to \(\displaystyle x\) gives an exact representation for \(\displaystyle \Phi\):</p>
+        <div class="equation-panel equation-highlight">
+          <div class="equation-number">17</div>
+          <div>\[\displaystyle \Phi(x)=\sum_{n=0}^{\infty}
+          \frac{1}{n!}\int_1^x t^n(\ln t)^n\,dt.\]</div>
+        </div>
+        <p>On every compact interval inside the positive real axis, \(\displaystyle t\ln t\) is bounded. The exponential series therefore converges uniformly there, which permits integration of the series term by term. Every individual term in equation 17 is elementary. For fixed nonnegative integers \(\displaystyle n\) and \(\displaystyle m\), integration by parts gives the finite recurrence</p>
+        <div class="equation-panel">
+          <div class="equation-number">18</div>
+          <div>\[\displaystyle J_{n,m}(x)=
+          \frac{x^{n+1}(\ln x)^m}{n+1}
+          -\frac{m}{n+1}J_{n,m-1}(x),\qquad
+          J_{n,0}(x)=\frac{x^{n+1}}{n+1}.\]</div>
+        </div>
+        <p>Repeated use of this recurrence evaluates the \(\displaystyle n\)th term. The full answer remains an infinite series rather than one finite elementary expression. This is a concrete example of a broader point: exact mathematical representation is much more expansive than elementary symbolic form.</p>
+        <p>The function \(\displaystyle \Phi\) itself can also be treated as a newly introduced <a href="https://en.wikipedia.org/wiki/Special_function" target="_blank" rel="noreferrer">special function</a>, defined by its integral and characterized by its derivative. Naming a function does not make it elementary; it gives us a precise object to study.</p>
+      </section>
+
+      <section id="consequences" class="article-section">
+        <p class="section-index">09 <span>INTERPRETATION</span></p>
+        <h2>What “cannot be integrated” should mean</h2>
+        <p>In ordinary conversation, “cannot be integrated” often means that familiar integration techniques do not produce a neat answer. In rigorous mathematics, the intended claim should be specified. A function may be integrable in the Riemann sense, may possess an antiderivative, may have an exact series representation, and still fail to have an elementary antiderivative. These statements concern different classes of objects.</p>
+        <p>For the present example, \(\displaystyle x^x\) is continuous on every positive closed interval, so its definite integral exists. The accumulation function \(\displaystyle \Phi\) is an antiderivative. Its series representation is exact. Liouville’s theorem proves that no finite elementary expression can serve as a primitive. Numerical quadrature can still approximate definite values to high precision.</p>
+        <p>Other familiar examples show the same boundary. The integral of \(\displaystyle e^{-x^2}\) is represented using the error function, and the integral of \(\displaystyle 1/x\) is elementary because the logarithm is already in the elementary language. There is no contradiction between these outcomes. Each integrand has its own differential algebraic structure.</p>
+        <p>Symbolic integration algorithms, especially the <a href="https://en.wikipedia.org/wiki/Risch_algorithm" target="_blank" rel="noreferrer">Risch algorithm</a>, formalize part of this question. They do not ask whether an area exists in the broad analytic sense. They ask whether an antiderivative can be constructed inside a specified elementary function field. For some classes of input this is decidable, which turns “no formula found” into a proof of nonexistence.</p>
+      </section>
+
+      <section id="conclusion" class="article-section conclusion-section">
+        <p class="section-index">10 <span>CONCLUSION</span></p>
+        <h2>The theorem guarantees a function, not a familiar formula</h2>
+        <p>The Fundamental Theorem of Calculus is fully compatible with the fact that some elementary functions have no elementary antiderivative. It guarantees that a continuous integrand has an accumulation function whose derivative is the integrand. It does not guarantee that this accumulation function can be compressed into a finite expression from a prescribed list of elementary operations.</p>
+        <p>For \(\displaystyle x^x\), the theorem gives an antiderivative directly. Liouville’s theorem then shows that an elementary candidate would force a rational function to satisfy a differential equation. Comparing the degree in \(\displaystyle \ln x\) proves that no such rational function exists. A convergent series nevertheless provides an exact representation.</p>
+        <p>The apparent paradox disappears once the questions are separated. Integration as accumulation is guaranteed by analysis. Integration in elementary terms is a more restrictive algebraic problem. The first has a universal existence theorem; the second has genuine obstructions.</p>
+      </section>
+
+      <section id="references" class="article-section references-section">
+        <p class="section-index">REFERENCES <span>PRIMARY AND EXPOSITORY SOURCES</span></p>
+        <h2>References</h2>
+        <ol class="references-list">
+          <li id="ref-1">University of British Columbia. <em>CLP 2: Integral Calculus</em>, section “The Fundamental Theorem of Calculus.” <a href="https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic/sec_fundamental.html" target="_blank" rel="noreferrer">Open text</a>.</li>
+          <li id="ref-2">Rosenlicht, Maxwell. “Liouville’s Theorem on Functions with Elementary Integrals.” <em>Pacific Journal of Mathematics</em>, vol. 24, no. 1, 1968, pp. 153–161. <a href="https://doi.org/10.2140/pjm.1968.24.153" target="_blank" rel="noreferrer">https://doi.org/10.2140/pjm.1968.24.153</a>.</li>
+          <li id="ref-3">Chappers. “Integration of Transcendental Functions.” <em>Hardy’s XI</em>, 23 August 2020. An expository derivation of the Liouville obstruction for \(\displaystyle x^x\). <a href="https://hardysxi.wordpress.com/2020/08/23/integration-of-transcendental-functions/" target="_blank" rel="noreferrer">Open article</a>.</li>
+        </ol>
+        <p class="reference-note">Wikipedia links in the text are included as navigational reading aids. The mathematical argument is grounded in the sources listed above.</p>
+      </section>
+
+      <footer class="paper-endmatter">
+        <div>
+          <p class="section-label">AUTHOR</p>
+          <p class="end-author">Dr. K. L. Hutcheson, Ph.D.</p>
+        </div>
+        <button class="copy-citation" type="button" data-citation="Hutcheson, K. L. (2026). The theorem of calculus: Liouville’s theorem. Expository paper.">Copy citation</button>
+        <a class="back-to-top" href="#article">Back to top ↑</a>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer paper-footer">
+    <a class="footer-brand" href="./">KLH <span>MATHEMATICAL ESSAYS</span></a>
+    <p>THE THEOREM OF CALCULUS: Liouville’s theorem</p>
+    <a href="./">Return to overview</a>
+  </footer>
+</body>
+</html>
