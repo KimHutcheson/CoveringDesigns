@@ -14,7 +14,7 @@ Use Edit or Paste lines to change tickets. Importing a Wheel updates the common 
 
 ## Appearance and accessibility
 
-Use Light theme / Dark theme in either the lab or help header. Both pages share the browser preference. Theme changes do not regenerate tickets. The controls, tables, dialogs, results and scrollbars use theme-specific colors. Both lists can receive keyboard focus; standard checkbox and button controls support keyboard navigation.
+Use Light theme / Dark theme in either the lab or help header. Both pages share the browser preference. Theme changes do not regenerate tickets. The controls, tables, dialogs, results and scrollbars use theme-specific colors. Both lists can receive keyboard focus; standard checkbox and button controls support keyboard navigation. The supplied LOTTOLAB / MERLIN artwork is embedded directly in both pages so the standalone lab retains the banner. The guide uses a 210 mm A4 portrait backdrop and an A4 print stylesheet; the wider lab preserves side-by-side ticket comparison.
 
 Local storage keys:
 

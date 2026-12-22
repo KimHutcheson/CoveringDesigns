@@ -10,4 +10,4 @@ Open index.html in a browser. To publish, extract this archive, upload the conte
 
 Compare matched Wheel and Quick Pick ticket sets using identical simulated draws. The **Couple scrollbars** checkbox above the tables synchronizes vertical scrolling in either direction, and can be switched off for independent scrolling. Both lists always contain equal line counts. The light and dark theme and scrolling preferences persist locally in the browser.
 
-The guide explains ticket construction, editing, importing, exporting, theme controls, exact subset coverage, conditional guarantees and Monte Carlo methodology.
+The original LOTTOLAB / MERLIN banner is shown on both pages. The guide has an A4 portrait page backdrop and print layout. The guide explains ticket construction, editing, importing, exporting, theme controls, exact subset coverage, conditional guarantees and Monte Carlo methodology.
