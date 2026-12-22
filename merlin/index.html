@@ -30,6 +30,10 @@
 @media(max-width:1050px){.header-actions{gap:10px}.header-actions nav{gap:12px}}
 @media(max-width:800px){.header-actions{width:100%;justify-content:space-between;flex-wrap:wrap}.ifthen-rule{grid-template-columns:1fr;gap:7px}.logic-arrow{display:none}}
 @media(max-width:440px){.help-button,.theme-toggle{padding:6px 8px}.header-tools{margin-left:auto}.logic-step{grid-template-columns:auto minmax(0,1fr)}}
+.scroll-link{display:inline-flex;align-items:center;gap:8px;padding:6px 9px;border:1px solid var(--line);border-radius:7px;background:var(--control);color:var(--ink);cursor:pointer;white-space:nowrap;font-weight:650}
+.scroll-link input{width:16px;height:16px;margin:0;accent-color:var(--wheel);cursor:pointer}
+#tickets .tablewrap{scroll-behavior:auto}
+#tickets .tablewrap:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
 </style>
 </head>
 <body>
@@ -45,8 +49,8 @@
 <div class="run-area"><div class="row"><button class="primary" id="run">▶ Run comparison</button><button id="coverage">Exact coverage only</button><button id="cancel" disabled>Stop</button><button id="reset" class="mini">Clear results</button></div><div class="progressbar" role="progressbar" aria-label="Analysis progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progress"></span></div><div id="status" class="status" role="status" aria-live="polite">Ready.</div><div class="warning hidden" id="workWarning"></div><p class="note">Large full wheels can contain millions of lines. Simulation runs in a background worker; stop anytime and retain reported results.</p></div></div></div>
 <details id="payoutSettings"><summary>Editable payout assumptions (NZ$ per winning line)</summary><p>These are illustrative fixed values, not official current dividends or forecasts. Division 7 Lotto and ticket prizes use a user editable cash equivalent. Actual payouts vary by draw, prize sharing and jackpot. No minimum purchase rule is imposed because each line is a mathematical unit.</p><div class="split"><div><h3>Lotto</h3><div class="payoutfields" id="payoutL"></div></div><div><h3>Powerball</h3><div class="payoutfields" id="payoutP"></div></div><div><h3>Strike</h3><div class="payoutfields" id="payoutS"></div></div></div></details>
 </section>
-<section class="section" id="tickets"><div class="sectionhead"><div><h2>Matched ticket sets</h2><p id="ticketDescription"></p></div><div class="row"><button id="regenQP" class="mini">Regenerate Quick Pick</button><button id="saveConfig" class="mini">Save experiment</button><label class="mini" style="cursor:pointer;border:1px solid #ccd7e5;padding:6px 9px;background:white;border-radius:7px"><input id="loadConfig" type="file" accept=".json" hidden>Load experiment</label></div></div>
-<div class="ticketgrid"><div class="card ticketcard"><div class="tickethead"><h3><span class="swatch"></span>Wheel</h3><button id="pasteWheel" class="mini">Paste lines</button></div><div class="tablewrap"><table><thead id="wheelHead"></thead><tbody id="wheelRows"></tbody></table></div></div><div class="card ticketcard"><div class="tickethead qp"><h3><span class="swatch qp"></span>Quick Pick</h3><button id="pasteQP" class="mini">Paste lines</button></div><div class="tablewrap"><table><thead id="qpHead"></thead><tbody id="qpRows"></tbody></table></div></div></div>
+<section class="section" id="tickets"><div class="sectionhead"><div><h2>Matched ticket sets</h2><p id="ticketDescription"></p></div><div class="row"><label class="scroll-link mini" title="Scroll both ticket lists together, or uncheck to scroll independently"><input id="coupleScroll" type="checkbox" checked> Couple scrollbars</label><button id="regenQP" class="mini">Regenerate Quick Pick</button><button id="saveConfig" class="mini">Save experiment</button><label class="mini" style="cursor:pointer;border:1px solid #ccd7e5;padding:6px 9px;background:white;border-radius:7px"><input id="loadConfig" type="file" accept=".json" hidden>Load experiment</label></div></div>
+<div class="ticketgrid"><div class="card ticketcard"><div class="tickethead"><h3><span class="swatch"></span>Wheel</h3><button id="pasteWheel" class="mini">Paste lines</button></div><div id="wheelScroll" class="tablewrap" tabindex="0" role="region" aria-label="Wheel ticket list"><table><thead id="wheelHead"></thead><tbody id="wheelRows"></tbody></table></div></div><div class="card ticketcard"><div class="tickethead qp"><h3><span class="swatch qp"></span>Quick Pick</h3><button id="pasteQP" class="mini">Paste lines</button></div><div id="qpScroll" class="tablewrap" tabindex="0" role="region" aria-label="Quick Pick ticket list"><table><thead id="qpHead"></thead><tbody id="qpRows"></tbody></table></div></div></div>
 <div class="pagebar"><button id="prevPage" class="mini">Previous</button><label for="page">Page</label><input id="page" type="number" min="1" value="1"><span id="pageTotal" class="quiet"></span><button id="nextPage" class="mini">Next</button><span class="quiet">20 lines per page · click Edit to replace a line</span></div>
 </section>
 <section class="section" id="results"><div class="sectionhead"><div><h2>Comparison results</h2><p id="resultNote">Run a comparison to measure the distribution of returns.</p></div><button class="mini" id="exportResults" disabled>Export CSV</button></div>
@@ -116,7 +120,32 @@ function getSettings(){const mode=$('mode').value;const q=safeNum('conditionQ',1
 function updateCost(){if(!cfg)return;try{const s=getSettings();$('ticketCost').textContent=money(s.cost);$('totalCost').textContent=money(s.cost*s.draws);const checks=2*cfg.count*s.draws;const warn=$('workWarning');warn.classList.toggle('hidden',checks<1e8);warn.textContent='This request involves '+fmt(checks)+' line evaluations. It may take a long time on large systems; reduce the draw count or stop anytime.';}catch(e){$('ticketCost').textContent='Invalid cost';}}
 function saveLocal(){try{if(cfg)localStorage.setItem('merlinExperimentV2',JSON.stringify({cfg,fields:saveFields()}));}catch(e){}}
 function saveFields(){return Object.fromEntries(['mode','draws','drawSeed','coverageT','conditionQ','costL','costP','costS',...range(19).map(i=>'pay'+i)].map(id=>[id,$(id).value]));}
-function renderTickets(){const mode=$('mode').value,showPB=mode!=='lotto',showS=mode==='strike';const pages=Math.max(1,Math.ceil(cfg.count/20));page=Math.min(Math.max(1,page),pages);$('page').value=page;$('page').max=pages;$('pageTotal').textContent='of '+fmt(pages);$('prevPage').disabled=page<=1;$('nextPage').disabled=page>=pages;$('ticketDescription').textContent=fmt(cfg.count)+' lines on each side · '+cfg.pool.length+' wheel numbers · '+(cfg.kind==='full'?(Object.keys(cfg.wEdit).length?'Full wheel with edits':'Full combinations'):cfg.kind==='custom'?'Custom wheel':'Reduced unique sample');for(let side=0;side<2;side++){const pre=side?'qp':'wheel';$(pre+'Head').innerHTML='<tr><th>Line</th><th style="text-align:left">Main numbers</th>'+(showPB?'<th>PB</th>':'')+(showS?'<th>Strike</th>':'')+'<th>Edit</th></tr>';let h='';for(let i=(page-1)*20;i<Math.min(page*20,cfg.count);i++){const o=lineAt(cfg,side,i);h+='<tr><td class="mono">'+fmt(i+1)+'</td><td class="ticketnums"><div class="balls">'+o.main.map(n=>'<span class="ball">'+pad(n)+'</span>').join('')+'</div></td>'+(showPB?'<td><span class="ball powerball">'+pad(o.p)+'</span></td>':'')+(showS?'<td class="strike mono">'+o.s.map(pad).join(' ')+'</td>':'')+'<td><button class="mini" data-side="'+side+'" data-index="'+i+'">Edit</button></td></tr>';}$(pre+'Rows').innerHTML=h;}updateCost();}
+// Couple vertical ticket scrolling without feeding programmatic scroll events back.
+const wheelScroll=$('wheelScroll'),qpScroll=$('qpScroll'),coupleScroll=$('coupleScroll');
+const mirroredScroll=new WeakMap();
+try{coupleScroll.checked=localStorage.getItem('merlinCoupleScrollV1')!=='false';}catch(e){}
+function mirrorTicketScroll(source,target){
+  if(!coupleScroll.checked)return;
+  const before=target.scrollTop;
+  if(Math.abs(before-source.scrollTop)<0.5)return;
+  target.scrollTop=source.scrollTop;
+  if(target.scrollTop!==before)mirroredScroll.set(target,target.scrollTop);
+}
+function onTicketScroll(source,target){
+  const expected=mirroredScroll.get(source);
+  mirroredScroll.delete(source);
+  if(expected!==undefined&&Math.abs(source.scrollTop-expected)<0.5)return;
+  mirrorTicketScroll(source,target);
+}
+wheelScroll.addEventListener('scroll',()=>onTicketScroll(wheelScroll,qpScroll),{passive:true});
+qpScroll.addEventListener('scroll',()=>onTicketScroll(qpScroll,wheelScroll),{passive:true});
+coupleScroll.addEventListener('change',()=>{
+  mirroredScroll.delete(wheelScroll);
+  mirroredScroll.delete(qpScroll);
+  if(coupleScroll.checked)mirrorTicketScroll(wheelScroll,qpScroll);
+  try{localStorage.setItem('merlinCoupleScrollV1',String(coupleScroll.checked));}catch(e){}
+});
+function renderTickets(){const mode=$('mode').value,showPB=mode!=='lotto',showS=mode==='strike';const pages=Math.max(1,Math.ceil(cfg.count/20));page=Math.min(Math.max(1,page),pages);$('page').value=page;$('page').max=pages;$('pageTotal').textContent='of '+fmt(pages);$('prevPage').disabled=page<=1;$('nextPage').disabled=page>=pages;$('ticketDescription').textContent=fmt(cfg.count)+' lines on each side · '+cfg.pool.length+' wheel numbers · '+(cfg.kind==='full'?(Object.keys(cfg.wEdit).length?'Full wheel with edits':'Full combinations'):cfg.kind==='custom'?'Custom wheel':'Reduced unique sample');for(let side=0;side<2;side++){const pre=side?'qp':'wheel';$(pre+'Head').innerHTML='<tr><th>Line</th><th style="text-align:left">Main numbers</th>'+(showPB?'<th>PB</th>':'')+(showS?'<th>Strike</th>':'')+'<th>Edit</th></tr>';let h='';for(let i=(page-1)*20;i<Math.min(page*20,cfg.count);i++){const o=lineAt(cfg,side,i);h+='<tr><td class="mono">'+fmt(i+1)+'</td><td class="ticketnums"><div class="balls">'+o.main.map(n=>'<span class="ball">'+pad(n)+'</span>').join('')+'</div></td>'+(showPB?'<td><span class="ball powerball">'+pad(o.p)+'</span></td>':'')+(showS?'<td class="strike mono">'+o.s.map(pad).join(' ')+'</td>':'')+'<td><button class="mini" data-side="'+side+'" data-index="'+i+'">Edit</button></td></tr>';}$(pre+'Rows').innerHTML=h;}mirrorTicketScroll(wheelScroll,qpScroll);updateCost();}
 $('prevPage').onclick=()=>{page--;renderTickets();};$('nextPage').onclick=()=>{page++;renderTickets();};$('page').onchange=()=>{page=safeNum('page',1,Math.ceil(cfg.count/20));renderTickets();};
 $('regenQP').onclick=()=>{if(worker)return;cfg.qSeed=hash(cfg.qSeed+1);cfg.qEdit={};clearResults();renderTickets();saveLocal();};
 document.addEventListener('click',e=>{if(e.target.dataset.side===undefined||worker)return;const side=Number(e.target.dataset.side),i=Number(e.target.dataset.index),o=lineAt(cfg,side,i);editTarget={side,i};$('editTitle').textContent='Edit '+(side?'Quick Pick':'wheel')+' line '+fmt(i+1);$('editMain').value=o.main.map(pad).join(' ');$('editPB').value=o.p;$('editStrike').value=o.s.map(pad).join(' ');$('editErr').textContent='';$('editDialog').showModal();});
