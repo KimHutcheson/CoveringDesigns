@@ -7,7 +7,7 @@ const groups=[
   ["Ticket and wheel anatomy","wheel-anatomy.html"],["Full and reduced systems","full-reduced.html"],["Covering designs","covering-designs.html"],["IF X THEN Y guarantees","guarantees.html"],["Coverage measures","coverage.html"],["Overlap between lines","overlap.html"],["Families of wheel designs","design-families.html"]
  ]},
  {title:"Statistics and computation",items:[
-  ["Statistics and expected value","statistics.html"],["Monte Carlo verification","monte-carlo.html"],["Computational complexity","complexity.html"],["Optimization methods","optimization.html"],["Exact certification","certification.html"]
+  ["Statistics and expected value","statistics.html"],["Monte Carlo verification","monte-carlo.html"],["Binary sequence raster plots","binary-sequence-raster.html"],["Computational complexity","complexity.html"],["Optimization methods","optimization.html"],["Exact certification","certification.html"]
  ]},
  {title:"Worked examples and claims",items:[
   ["Seven number ticket anatomy","ticket-anatomy.html"],["Reading winning claims","claims.html"]

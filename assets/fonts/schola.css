@@ -1,0 +1,7 @@
+/* Bundled TeX Gyre Schola webfonts; see the accompanying GUST Font License and notices. */
+@font-face{font-family:"TeX Gyre Schola";src:url("texgyreschola-regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"TeX Gyre Schola";src:url("texgyreschola-bold.woff2") format("woff2");font-style:normal;font-weight:600 900;font-display:swap}
+@font-face{font-family:"TeX Gyre Schola";src:url("texgyreschola-italic.woff2") format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"TeX Gyre Schola";src:url("texgyreschola-bolditalic.woff2") format("woff2");font-style:italic;font-weight:600 900;font-display:swap}
+@font-face{font-family:"TeX Gyre Schola Math";src:url("texgyreschola-math.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+math{font-family:"TeX Gyre Schola Math","Cambria Math",serif}

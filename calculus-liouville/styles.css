@@ -1,3 +1,4 @@
+@import url("../assets/fonts/schola.css");
 :root {
   color-scheme: light;
   --paper: #f2efe8;
@@ -12,7 +13,7 @@
   --rust: #a65337;
   --gold: #d8b772;
   --shadow: 0 18px 50px rgba(28, 38, 36, .09);
-  --serif: Georgia, "Times New Roman", serif;
+  --serif: "TeX Gyre Schola", "Century Schoolbook", Georgia, serif;
   --sans: "Aptos", "Segoe UI", Arial, sans-serif;
   --measure: 760px;
 }
@@ -323,3 +324,6 @@ h1, h2, h3, p { margin-top: 0; }
   a { color: #111; text-decoration: none; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; overflow-wrap: anywhere; }
 }
+
+/* Academic body and headings use the shared Schola font, keeping labels and navigation distinct. */
+.paper-article,.landing-hero .hero-copy,.abstract-copy,.article-section,.references-list{font-family:var(--serif)}

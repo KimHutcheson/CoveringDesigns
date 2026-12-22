@@ -1,0 +1,32 @@
+/* Academic raster article and accessible interactive figures. */
+.raster-article {max-width:1060px}
+.raster-article p {max-width:79ch}
+.raster-article .byline {font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
+.raster-article .abstract {padding:1.3rem 1.6rem;background:var(--soft);border-left:3px solid var(--teal)}
+.raster-article .abstract h2 {font-size:1.35rem;margin:0 0 .5rem}
+.section-index {display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin:1.5rem 0 2.5rem;font-size:.9rem}
+.raster-article h2 {scroll-margin-top:1.2rem}
+.raster-article .equation {overflow-x:auto}
+.raster-article math {font-family:"TeX Gyre Schola Math","Cambria Math",serif;font-size:clamp(1.05rem,2vw,1.32rem);padding:.2rem}
+.raster-figure {padding:18px;max-width:100%;margin:1.4rem 0;box-shadow:none}
+.raster-controls {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.raster-controls label,.lottery-controls label {display:flex;flex-direction:column;gap:5px;font:500 .85rem/1.4 "Segoe UI",Arial,sans-serif;color:var(--muted)}
+.raster-controls input,.raster-controls select,.lottery-controls select {width:100%;min-width:0;min-height:40px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);padding:7px 9px;font:inherit}
+.raster-buttons {grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.raster-figure button {min-height:40px;cursor:pointer;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);padding:7px 13px;font:500 .85rem/1.3 "Segoe UI",Arial,sans-serif}
+.raster-figure button:first-child {background:var(--teal);color:var(--paper)}
+.raster-figure button:focus-visible,.raster-figure input:focus-visible,.raster-figure select:focus-visible {outline:3px solid var(--teal);outline-offset:2px}
+.canvas-scroll {overflow:auto;margin:14px 0;background:white;border:1px solid var(--line);border-radius:5px;padding:8px}
+.canvas-scroll canvas {display:block;width:100%;height:auto;min-width:560px}
+.legend {display:flex;gap:8px 20px;flex-wrap:wrap;color:var(--muted);font:13px/1.5 "Segoe UI",Arial,sans-serif}
+.legend span {display:inline-flex;align-items:center;gap:6px}
+.swatch {width:14px;height:14px;display:inline-block;border:1px solid #c0c0c0;border-radius:2px;vertical-align:middle}
+.swatch.one {background:#151515}.swatch.zero {background:#f1f1f1}.swatch.longest {border:2px solid #d78b12;background:white}
+.raster-metrics {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 8px}
+.raster-metrics div {border:1px solid var(--line);border-radius:5px;padding:10px;min-width:0}
+.raster-metrics span {display:block;font-size:1.5rem;font-variant-numeric:tabular-nums;color:var(--teal);overflow-wrap:anywhere}
+.raster-metrics small {display:block;color:var(--muted);font-size:.76rem;line-height:1.4}
+.raster-tablewrap {overflow-x:auto}.raster-tablewrap table {width:100%;border-collapse:collapse;font-size:.9rem}.raster-tablewrap th,.raster-tablewrap td {text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}.raster-tablewrap th:last-child,.raster-tablewrap td:last-child {text-align:right}
+.lottery-controls {display:flex;gap:15px;align-items:end;flex-wrap:wrap}
+@media(max-width:650px){.raster-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.raster-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.raster-figure{padding:12px}.raster-article .abstract{padding:1rem}}
+@media print{html[data-theme] {--ink:#111;--muted:#444;--teal:#16564e;--paper:white;--line:#c6c6c6;--card:white;--soft:#f6f6f6;color-scheme:light}.raster-article {max-width:none}.raster-controls,.lottery-controls,.section-index,.next-links{display:none!important}.raster-figure{break-inside:avoid}.canvas-scroll{overflow:visible;padding:3px}.canvas-scroll canvas{min-width:0;width:100%;max-height:115mm;object-fit:contain}.raster-article h2,.raster-article h3{break-after:avoid}.raster-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.legend,.raster-metrics{print-color-adjust:exact;-webkit-print-color-adjust:exact}}

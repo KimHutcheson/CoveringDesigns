@@ -38,3 +38,7 @@ No runtime library dependencies or build step are required. GitHub Pages serves 
 Verify equal ticket counts under generation, regeneration, edits, imports and pages; scroll both lists with coupling checked; uncheck and confirm independent scrolling; recheck and confirm alignment; refresh and confirm preferences persist; switch between the lab and Help in both themes; check controls at desktop and narrow widths; run exact coverage with an 8-number full wheel and IF 4 THEN 4 (expected 70 covered local subsets of 70, 70 of 91,390 global 4-subsets); run reproducible Monte Carlo comparisons for all three game profiles; check JSON save/load and CSV export; confirm the browser reports no JavaScript errors.
 
 The simulated payouts are editable assumptions, not predictions of current dividends, and no design changes the marginal probability of an individual uniform lottery line.
+
+## Knowledgebase supplement
+
+[Binary Sequence Raster Plots](https://kimhutcheson.github.io/CoveringDesigns/merlin/articles/binary-sequence-raster.html) adds a formal treatment of streaks, an exact longest-run calculator and a simulated Pick 6 from 40 incidence matrix. The shared academic style includes bundled TeX Gyre Schola text and math webfonts, with attribution and license in `../assets/fonts/`.
