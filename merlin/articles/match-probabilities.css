@@ -220,7 +220,7 @@ tfoot { background: var(--soft); }
   .table-scroll th[scope="row"] { position: sticky; left: 0; background: var(--paper); z-index: 1; }
   .divisions td:last-child { white-space: nowrap; }
 }
-@media screen and (min-width: 561px) and (max-width: 1050px) {
+@media screen and (min-width: 561px) and (max-width: 1210px) {
   .content table { font-size: min(.96rem, 15px); }
   th, td { padding-inline: 6px; }
   .formula { font-size: min(1.25rem, 19px); }
@@ -229,6 +229,19 @@ tfoot { background: var(--soft); }
   .balls { column-gap: 14px; padding-inline: 8px; }
   .balls div span { width: min(2.65rem, 44px); }
   .results .rate { font-size: min(1.48rem, 26px); }
+}
+/* Just above the sidebar breakpoint the reading column can be as narrow as 400px. */
+@media screen and (min-width: 781px) and (max-width: 880px) {
+  .balls { grid-template-columns: auto; justify-items: center; gap: 10px; padding: 16px 0; }
+  .balls > div { gap: 9px; }
+  .pick { padding-inline: 4px; }
+  .pick button { width: 40px; }
+  .pick div { gap: 6px; }
+  .calculation { font-size: 21px; gap: 4px; }
+  .calculation small, .results span:nth-last-child(-n+2) { font-size: 15px; }
+  .results .rate { font-size: 21px; }
+  .content table { font-size: 14px; }
+  th, td { padding-inline: 4px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
