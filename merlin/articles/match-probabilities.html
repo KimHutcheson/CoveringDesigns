@@ -1,1 +1,239 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="The match count for one fixed line follows a hypergeometric distribution. It counts successes in a sample drawn from a finite population without replacement."><title>Exact match probabilities | Lottery Coverage Theory</title><link rel="stylesheet" href="site.css"><script>try{document.documentElement.dataset.theme=localStorage.getItem('merlinThemeV1')==='dark'?'dark':'light'}catch(e){}</script><script defer src="site.js"></script></head><body data-page="match-probabilities"><aside class="sidebar"><a class="brand" href="../index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="brandtitle">Lottery Coverage Theory<small>Combinatorial reference</small></span></a><p class="nav-label">Find a chapter</p><input id="chapterSearch" class="nav-search" type="search" placeholder="Search contents" aria-label="Search chapters"><nav id="treeNav" class="tree" aria-label="Article tree"></nav><div class="sidebar-bottom"><a id="merlinBack" href="../index.html">Back to MERLIN lab</a></div></aside><div class="main"><div class="topbar"><button class="theme-toggle" id="themeToggle" type="button">◐ <span>Dark theme</span></button></div><main class="content"><p class="kicker">Mathematical foundations</p><h1>Exact match probabilities</h1><p class="dek">The match count for one fixed line follows a hypergeometric distribution. It counts successes in a sample drawn from a finite population without replacement.</p><hr class="rule"><h2>Derive the distribution</h2><p>A fixed ticket contains n selected numbers and K−n numbers outside it. To finish with exactly r matches in a draw of d, choose r of the ticket numbers and d−r of the outside numbers. Divide by all possible d number draws.</p><div class="equation">P(M = r) = C(n,r) C(K − n,d − r) / C(K,d)</div><p>Only values satisfying max(0,d−(K−n)) ≤ r ≤ min(n,d) are possible. Probabilities over all valid r sum to one.</p><h2>Example for 6 from 40</h2><p>For a fixed six number line, the number of main draw results with at least three matches is:</p><div class="equation">Σ from r=3 to 6 of C(6,r) C(34,6−r) = 128,300</div><p>So the probability is 128,300 / 3,838,380, about 3.3426 percent. This is the same for every fixed six number line in a fair 6 from 40 game.</p><h2>One line versus a wheel</h2><p>For m distinct lines, the expected number of lines with at least a given prize threshold is m times the probability for one line. But the chance of at least one winning line depends on overlaps between lines. Add the line event probabilities only when those events are disjoint; otherwise use inclusion and exclusion, exact enumeration, or a suitable computation.</p><div class="callout">A line probability is a marginal probability. It does not by itself give the probability that a multi line wheel wins at least once.</div><h2>Odds and probabilities</h2><p>“One in N” means probability 1/N for the specified event under the stated model. It is not a promise that the event will occur once in every N trials. Independent future draws do not keep a running schedule.</p><div class="next-links"><a href="../help.html">← Guide overview</a><a href="pick-n-from-k.html">Pick n from K →</a><a href="without-replacement.html">Drawing without replacement →</a><a href="bonus-ball.html">The Bonus Ball →</a></div><div class="footer"><a href="../index.html">MERLIN simulation lab</a><a href="../help.html">Guide overview</a><span>K. L. Hutcheson, Ph.D.</span></div></main></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Calculate exact and cumulative match probabilities for Lotto 6 from 40. Explore all seven match counts, the Bonus Ball, and the effect of overlapping lines in a lottery wheel.">
+  <title>Exact match probabilities | Lottery Coverage Theory</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="match-probabilities.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('merlinThemeV1')==='dark'?'dark':'light'}catch(e){}</script>
+  <script defer src="site.js"></script>
+  <script defer src="match-probabilities.js"></script>
+</head>
+<body data-page="match-probabilities">
+<a class="skip" href="#article">Skip to the article</a>
+<aside id="chapters" class="sidebar"><a class="brand" href="../index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="brandtitle">Lottery Coverage Theory<small>Combinatorial reference</small></span></a>
+  <p class="nav-label">Find a chapter</p>
+  <input id="chapterSearch" class="nav-search" type="search" placeholder="Search contents" aria-label="Search chapters">
+  <nav id="treeNav" class="tree" aria-label="Article tree"></nav>
+  <div class="sidebar-bottom"><a id="merlinBack" href="../index.html">Back to MERLIN lab</a></div>
+</aside>
+<div class="main">
+<div class="topbar">
+  <button class="mobile-nav-toggle" type="button" id="chaptersButton" aria-controls="chapters" aria-expanded="true" hidden>Chapters</button>
+  <button class="theme-toggle" id="themeToggle" type="button">◐ <span>Dark theme</span></button></div>
+<main class="content" id="article">
+<header>
+  <p class="kicker">Mathematical foundations &nbsp; / &nbsp; Lotto 6 from 40</p>
+  <h1>Exact match probabilities</h1>
+  <p class="dek">What’s the chance of matching three numbers on one Lotto line? It depends on whether you mean <em>exactly three</em> or <em>at least three</em>. The difference is 8,620 possible draws.</p>
+  <p class="byline">K. L. Hutcheson, Ph.D. <span>Updated <time datetime="2026-12-23">23 December 2026</time></span></p>
+  <nav class="jump" aria-label="In this article">
+    <a href="#example">One line</a><a href="#distribution">All match counts</a><a href="#formula">General formula</a><a href="#bonus">Prize divisions</a><a href="#overlap">Wheels</a><a href="#simulation">Simulation</a>
+  </nav>
+</header>
+
+<section id="example">
+  <h2>One line, two ways to count</h2>
+  <p>Fix a line before the draw. In a fair draw, all <a href="pick-n-from-k.html">3,838,380 possible sets</a> of six main numbers are equally likely. For now, leave the Bonus Ball and Powerball aside.</p>
+  <figure class="experiment" aria-labelledby="example-caption">
+    <figcaption id="example-caption">Double rings mark the matches. The order of the balls is irrelevant. <span id="try-it" hidden>Choose a match count to change the example.</span></figcaption>
+    <div class="pick" id="picker" hidden>
+      <span id="match-label">Main matches</span>
+      <div role="group" aria-labelledby="match-label">
+        <button type="button" aria-pressed="false">0</button>
+        <button type="button" aria-pressed="false">1</button>
+        <button type="button" aria-pressed="false">2</button>
+        <button type="button" aria-pressed="true">3</button>
+        <button type="button" aria-pressed="false">4</button>
+        <button type="button" aria-pressed="false">5</button>
+        <button type="button" aria-pressed="false">6</button>
+      </div>
+    </div>
+    <div class="balls" aria-hidden="true">
+      <span>Your line</span><div id="line"><span>04</span><span class="hit">06</span><span class="hit">19</span><span>23</span><span>26</span><span class="hit">34</span></div>
+      <span>Sample draw</span><div id="draw"><span class="hit">06</span><span>11</span><span class="hit">19</span><span>28</span><span class="hit">34</span><span>38</span></div>
+    </div>
+    <div id="comparison" role="status" aria-atomic="true">
+      <span class="sr" id="match-summary">Your line is 04, 06, 19, 23, 26, 34. The sample draw is 06, 11, 19, 28, 34, 38. The matches are 06, 19, 34.</span>
+      <div class="results">
+        <div><span id="exact-label">Exactly 3</span><span class="rate" id="exact-rate">3.117982%</span><span id="exact-count">119,680 draws</span><span id="exact-odds">1 in 32.07</span></div>
+        <div><span id="tail-label">At least 3</span><span class="rate" id="tail-rate">3.342556%</span><span id="tail-count">128,300 draws</span><span id="tail-odds">1 in 29.92</span></div>
+      </div>
+    </div>
+  </figure>
+  <h3>Where do the extra 8,620 draws come from?</h3>
+  <p>Take three matches as the example. Choose three of the six numbers on your line in 20 ways. The other three balls must come from the 34 numbers outside your line. There are 5,984 ways to choose them. Each choice from the first group pairs with every choice from the second, so we multiply.</p>
+  <div class="calculation" aria-label="Count of draws with exactly three matches">
+    <span>20<small>ways to match three</small></span><span>×</span><span>5,984<small>ways to miss three</small></span><span>=</span><span>119,680<small>draws with exactly three</small></span>
+  </div>
+  <p>“At least three” also admits 8,415 draws with four matches, 204 with five and one with six. These groups cannot overlap. Add those 8,620 draws to 119,680 and you get 128,300. Dividing by 3,838,380 gives about 3.3426%, or 1 chance in 29.92.</p>
+</section>
+
+<section id="distribution">
+  <h2>All seven match counts</h2>
+  <p>Read the row for four matches. Exactly four accounts for 8,415 draws. To get at least four, include the two rows below it as well. That gives 8,620 draws, the difference we just found.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Main match table">
+    <table class="distribution">
+      <colgroup span="1"></colgroup><colgroup span="2"></colgroup><colgroup span="2"></colgroup>
+      <caption>One fixed line across all 3,838,380 main draws<span class="compact-note"> · Counts and probabilities</span></caption>
+      <thead>
+        <tr><th scope="col" rowspan="2">Matches</th><th scope="colgroup" colspan="2">Exactly</th><th scope="colgroup" colspan="2">At least</th></tr>
+        <tr><th scope="col">Draws</th><th scope="col">Probability</th><th scope="col">Draws</th><th scope="col">Probability</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">0</th><td>1,344,904</td><td><span class="bar" aria-hidden="true" style="--share:35.0383234594%"></span>35.038323%</td><td>3,838,380</td><td>100.000000%</td></tr>
+        <tr><th scope="row">1</th><td>1,669,536</td><td><span class="bar" aria-hidden="true" style="--share:43.4958498116%"></span>43.495850%</td><td>2,493,476</td><td>64.961677%</td></tr>
+        <tr><th scope="row">2</th><td>695,640</td><td><span class="bar" aria-hidden="true" style="--share:18.1232707548%"></span>18.123271%</td><td>823,940</td><td>21.465827%</td></tr>
+        <tr><th scope="row">3</th><td>119,680</td><td><span class="bar" aria-hidden="true" style="--share:3.1179820654%"></span>3.117982%</td><td>128,300</td><td>3.342556%</td></tr>
+        <tr><th scope="row">4</th><td>8,415</td><td><span class="bar" aria-hidden="true" style="--share:0.2192331140%"></span>0.219233%</td><td>8,620</td><td>0.224574%</td></tr>
+        <tr><th scope="row">5</th><td>204</td><td><span class="bar" aria-hidden="true" style="--share:0.0053147422%"></span>0.005315%</td><td>205</td><td>0.005341%</td></tr>
+        <tr><th scope="row">6</th><td>1</td><td><span class="bar" aria-hidden="true" style="--share:0.0000260527%"></span>0.000026%</td><td>1</td><td>0.000026%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small-note">Counts are exact. Percentages are rounded to six decimal places. The bars show the share of all draws in each exact count. Very small shares can be narrower than a pixel.</p>
+  <p>One match is the most common result. Even so, the <a href="https://en.wikipedia.org/wiki/Expected_value">average</a> is only 0.9 matches per draw. Each of your six numbers has a 6 in 40 chance of appearing, so together they contribute 6 × 6/40 = 0.9. The 35% of draws with no matches pull the average below one.</p>
+</section>
+
+<section id="formula">
+  <h2>The general formula</h2>
+  <p>Let <var>K</var> be the size of the pool, <var>n</var> the number of distinct numbers on your line and <var>d</var> the number drawn <a href="without-replacement.html">without replacement</a>. The match count <var>M</var> is the size of the <a href="https://en.wikipedia.org/wiki/Intersection_(set_theory)">intersection</a> of the line and the draw. It follows a <a href="https://en.wikipedia.org/wiki/Hypergeometric_distribution">hypergeometric distribution</a>.</p>
+  <p>Each pair of stacked numbers below is a <a href="https://en.wikipedia.org/wiki/Binomial_coefficient">binomial coefficient</a>. Read it as “the top number choose the bottom number.” It counts selections for which order does not matter.</p>
+  <div class="formula">
+    <math display="block" aria-label="The probability of exactly r matches equals n choose r times K minus n choose d minus r, divided by K choose d."><mrow><mi>P</mi><mo>(</mo><mi>M</mi><mo>=</mo><mi>r</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mi>n</mi></mrow><mrow><mi>r</mi></mrow></mfrac><mo>)</mo></mrow><mo>⁢</mo><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mi>K</mi><mo>−</mo><mi>n</mi></mrow><mrow><mi>d</mi><mo>−</mo><mi>r</mi></mrow></mfrac><mo>)</mo></mrow></mrow><mrow><mo>(</mo><mfrac linethickness="0"><mrow><mi>K</mi></mrow><mrow><mi>d</mi></mrow></mfrac><mo>)</mo></mrow></mfrac></math>
+  </div>
+  <p>The first factor counts ways to choose <var>r</var> matches from your line. The second fills the remaining <var>d</var> − <var>r</var> places from outside the line. The denominator counts every possible draw. For Lotto, set <var>K</var> = 40 and <var>n</var> = <var>d</var> = 6. For example, exactly four matches means choosing four of six in 15 ways and two of 34 in 561 ways. The product is 8,415.</p>
+  <h3>Which match counts are possible?</h3>
+  <p>You cannot match more numbers than you picked or more than were drawn. At the other end, if there are too few numbers outside your line to fill the draw, some matches are unavoidable.</p>
+  <div class="formula">
+    <math display="block" aria-label="r is at least the larger of zero and d minus the quantity K minus n, and at most the smaller of n and d.">
+      <mo>max</mo><mo>(</mo><mn>0</mn><mo>,</mo><mi>d</mi><mo>−</mo><mo>(</mo><mi>K</mi><mo>−</mo><mi>n</mi><mo>)</mo><mo>)</mo>
+      <mo>≤</mo><mi>r</mi><mo>≤</mo><mo>min</mo><mo>(</mo><mi>n</mi><mo>,</mo><mi>d</mi><mo>)</mo>
+    </math>
+  </div>
+  <p>For instance, pick six from a pool of ten and draw six. Only four numbers lie outside your line, so at least two must match. Any formula that gives a positive chance of zero matches in that game has counted an impossible draw.</p>
+  <h3>From an exact count to a threshold</h3>
+  <p>For a target of at least <var>r</var> matches, start at <var>r</var> and add each exact probability through the largest possible match count.</p>
+  <div class="formula">
+    <math display="block" aria-label="The probability of at least r matches is the sum of the exact probabilities from r through the smaller of n and d.">
+      <mi>P</mi><mo>(</mo><mi>M</mi><mo>≥</mo><mi>r</mi><mo>)</mo><mo>=</mo>
+      <munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mi>r</mi></mrow><mrow><mo>min</mo><mo>(</mo><mi>n</mi><mo>,</mo><mi>d</mi><mo>)</mo></mrow></munderover>
+      <mi>P</mi><mo>(</mo><mi>M</mi><mo>=</mo><mi>j</mi><mo>)</mo>
+    </math>
+  </div>
+  <p>Every draw has exactly one match count. That is why the seven exact counts add to 3,838,380 and their probabilities sum to one. This counting argument is an example of <a href="https://en.wikipedia.org/wiki/Vandermonde%27s_identity">Vandermonde’s identity</a>. The “at least” columns overlap, so adding them would count some draws several times.</p>
+</section>
+
+<section id="bonus">
+  <h2>How the Bonus Ball splits the prizes</h2>
+  <p>Suppose your line matches five main numbers. One number on the line is still in the drum, along with 33 others. If that one number comes out next, the line wins Division 2. Any of the other 33 gives Division 3.</p>
+  <p>There are 204 main draws with exactly five matches. Each can be paired with 34 possible Bonus Balls. Of these pairs, 204 give Division 2 and 6,732 give Division 3. The denominator now includes the Bonus Ball too, so it becomes 3,838,380 × 34 = 130,504,920.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Standard Lotto prize table">
+    <table class="divisions">
+      <caption>Standard New Zealand Lotto · one line, one draw</caption>
+      <thead><tr><th scope="col">Division</th><th scope="col">Main matches</th><th scope="col">Bonus match</th><th scope="col">Winning pairs</th><th scope="col">Chance per line</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">1</th><td>6</td><td>Impossible</td><td>34</td><td>1 in 3,838,380</td></tr>
+        <tr><th scope="row">2</th><td>5</td><td>Yes</td><td>204</td><td>1 in 639,730</td></tr>
+        <tr><th scope="row">3</th><td>5</td><td>No</td><td>6,732</td><td>1 in 19,385.76</td></tr>
+        <tr><th scope="row">4</th><td>4</td><td>Yes</td><td>16,830</td><td>1 in 7,754.30</td></tr>
+        <tr><th scope="row">5</th><td>4</td><td>No</td><td>269,280</td><td>1 in 484.64</td></tr>
+        <tr><th scope="row">6</th><td>3</td><td>Yes</td><td>359,040</td><td>1 in 363.48</td></tr>
+        <tr><th scope="row">7</th><td>3</td><td>No</td><td>3,710,080</td><td>1 in 35.18</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small-note">A pair consists of a main draw and one Bonus Ball. Reciprocals are rounded to two decimal places where needed. With all six main numbers matched, no number on the line remains in the drum.</p>
+  <p>That explains why Division 7 alone is about 1 in 35.18, while exactly three main matches is about 1 in 32.07. Three numbers on the line remain eligible for the <a href="bonus-ball.html">Bonus Ball</a>. In 3 of the 34 possible bonus outcomes, the line wins Division 6 instead.</p>
+  <p>Powerball uses a <a href="independent-draws.html">separate draw</a>. In MERLIN’s model with 14 equally likely Powerball numbers, matching all six main numbers and the Powerball has probability 1 in 53,737,320. The factor of 14 applies because the Powerball draw is independent of the main draw.</p>
+</section>
+
+<section id="overlap">
+  <h2>What changes when two lines overlap?</h2>
+  <p>Give each of two distinct lines the same target of at least three main matches. Each line qualifies in 128,300 draws. If you add those counts, any draw that qualifies both lines appears twice. To count draws with at least one qualifying line, subtract the shared draws once. This is the <a href="https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle">principle of inclusion and exclusion</a>.</p>
+  <p>Start with two lines that share no numbers. Can both still qualify? Yes. The six drawn balls must split evenly, with three from each line. There are 20 ways to choose each triple, giving 20 × 20 = 400 shared draws.</p>
+  <div class="calculation" aria-label="Coverage of two disjoint lines">
+    <span>256,600<small>qualifying lines counted</small></span><span>−</span><span>400<small>draws counted twice</small></span><span>=</span><span>256,200<small>distinct draws covered</small></span>
+  </div>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Comparison of two lines by number of shared selections">
+    <table class="overlaps">
+      <caption>Two lines · three or more main matches per qualifying line</caption>
+      <thead><tr><th scope="col">Shared numbers</th><th scope="col">Both qualify</th><th scope="col">At least one qualifies</th><th scope="col">Chance of at least one</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">0</th><td>400</td><td>256,200</td><td><span class="bar" aria-hidden="true" style="--share:99.844115%"></span>6.6747%</td></tr>
+        <tr><th scope="row">1</th><td>3,200</td><td>253,400</td><td><span class="bar" aria-hidden="true" style="--share:98.752923%"></span>6.6017%</td></tr>
+        <tr><th scope="row">2</th><td>10,740</td><td>245,860</td><td><span class="bar" aria-hidden="true" style="--share:95.814497%"></span>6.4053%</td></tr>
+        <tr><th scope="row">3</th><td>22,900</td><td>233,700</td><td><span class="bar" aria-hidden="true" style="--share:91.075604%"></span>6.0885%</td></tr>
+        <tr><th scope="row">4</th><td>41,996</td><td>214,604</td><td><span class="bar" aria-hidden="true" style="--share:83.633671%"></span>5.5910%</td></tr>
+        <tr><th scope="row">5</th><td>73,740</td><td>182,860</td><td><span class="bar" aria-hidden="true" style="--share:71.262666%"></span>4.7640%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small-note">The middle columns count draws. The bars use the same scale in every row, from zero to the sum of the two individual line probabilities, about 6.6851%.</p>
+  <p>When the two lines share five numbers, the chance of at least one qualifying line falls to 4.7640%. Both now qualify together in 73,740 draws. The same 256,600 qualifying lines are concentrated in fewer draws.</p>
+  <details class="proof">
+    <summary>How do we get 73,740?</summary>
+    <p>Think of five shared numbers, one number unique to each line and 33 numbers on neither. If three, four or five shared numbers appear, both lines qualify automatically. These cases account for 65,450, 2,975 and 35 draws respectively.</p>
+    <p>If exactly two shared numbers appear, both unique numbers must also appear. Choose two of the five shared numbers in 10 ways and two of the 33 outside numbers in 528 ways. That adds 5,280 draws. With fewer than two shared numbers drawn, both lines cannot qualify. The four counts sum to 73,740.</p>
+  </details>
+  <p>For any wheel with <var>m</var> lines, let <var>p</var> be the probability that one line qualifies. The expected number of qualifying lines is <var>m</var> × <var>p</var> by <a href="https://en.wikipedia.org/wiki/Expected_value#Linearity">linearity of expectation</a>. It holds even when the lines share numbers. The shortcut 1 − (1 − <var>p</var>)<sup><var>m</var></sup> for the chance of at least one success assumes independent events. The two lines above depend on the same draw.</p>
+  <p>For a match of all six numbers, the calculation is simpler. Two distinct lines cannot both equal the same draw. A wheel of <var>m</var> distinct lines therefore has probability <var>m</var> / 3,838,380 of matching all six, whatever its <a href="overlap.html">pattern of overlap</a>.</p>
+</section>
+
+<section id="wheel">
+  <h2>A full wheel of seven numbers</h2>
+  <p>Take the pool <span class="pool">04, 06, 19, 23, 26, 29, 34</span> from the <a href="ticket-anatomy.html">seven number ticket example</a>. Omitting one number at a time gives seven lines. Omitting 29 gives the line at the top of this page.</p>
+  <p>Suppose exactly three of the seven pool numbers appear in the draw. Omit any of the four misses and you keep all three matches. Omit any of the three hits and you keep only two. That gives exactly four qualifying lines. With four or more pool hits, every line keeps at least three.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Winning lines in a full wheel of seven numbers">
+    <table class="wheel">
+      <caption>Full wheel · at least three main matches</caption>
+      <thead><tr><th scope="col">Pool hits</th><th scope="col">Draws</th><th scope="col">Qualifying lines per draw</th><th scope="col">Total qualifying lines</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">0 to 2</th><td>3,628,240</td><td>0</td><td>0</td></tr>
+        <tr><th scope="row">3</th><td>190,960</td><td>4</td><td>763,840</td></tr>
+        <tr><th scope="row">4 to 6</th><td>19,180</td><td>7</td><td>134,260</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">All</th><td>3,838,380</td><td>Varies</td><td>898,100</td></tr></tfoot>
+    </table>
+  </div>
+  <p>To reproduce the draw counts, use the general formula with <var>n</var> = 7 for the pool and <var>d</var> = 6 for the draw. There are 35 ways to choose three of the seven pool numbers and 5,456 ways to choose three of the other 33. Their product gives the 190,960 draws with exactly three pool hits.</p>
+  <div class="takeaway">
+    <p>How often does the wheel qualify? Count the draws. There are 190,960 + 19,180 = 210,140, giving a probability of 5.4747%.</p>
+    <p>How many lines qualify on average? Count the lines. Dividing 898,100 by 3,838,380 gives 0.2340 lines per draw. The same total comes from multiplying the single line count of 128,300 by seven.</p>
+  </div>
+  <p>The guarantee is <a href="guarantees.html">conditional</a>. Three pool hits guarantee four qualifying lines, but the wheel cannot guarantee that three of its seven numbers will be drawn.</p>
+</section>
+
+<section id="simulation">
+  <h2>What to expect in a MERLIN run</h2>
+  <p>“1 in 29.92” describes a long run average. Even after 30 independent draws, the chance of never reaching three matches on a fixed line is about 36.06%. Each new draw starts with all 40 numbers back in the drum.</p>
+  <div class="formula">
+    <math display="block" aria-label="Probability of no qualifying draw in 30 trials equals one minus 128,300 divided by 3,838,380, all raised to the power 30. This is approximately 36.06 percent.">
+      <msup><mrow><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mn>128,300</mn><mn>3,838,380</mn></mfrac><mo>)</mo></mrow><mn>30</mn></msup>
+      <mo>≈</mo><mn>36.06</mn><mo>%</mo>
+    </math>
+  </div>
+  <p>Across one million independent draws, a fixed line should reach three or more main matches about 33,426 times on average. Each separate draw either reaches the target or misses it. The count of draws reaching it has a <a href="https://en.wikipedia.org/wiki/Binomial_distribution">binomial distribution</a> with a <a href="https://en.wikipedia.org/wiki/Standard_deviation">standard deviation</a> of about 180. A difference of a hundred from the average is ordinary.</p>
+  <p>Matching all six is a different test. Even after one million draws, a fixed line has about a 77.06% chance of never matching all six. A run with no jackpot is entirely plausible.</p>
+  <p>When comparing a wheel with Quick Picks in the <a href="../index.html">MERLIN lab</a>, keep the line counts equal. Compare “draws with at least one win” with the probability of coverage. Compare the sum of the seven standard Lotto division counters with the expected number of winning lines. A single draw can add one to the first count and several to the second.</p>
+</section>
+
+<section class="sources" aria-labelledby="references">
+  <h2 id="references">Sources and further reading</h2>
+  <p><a href="https://online.stat.psu.edu/stat414/Lesson07">Penn State, STAT 414, Lesson 7, §7.4</a> develops the hypergeometric distribution for samples drawn without replacement.</p>
+  <p><a href="https://mylotto.co.nz/lotto/how-to-play/">Lotto NZ, How to play Lotto, Powerball and Strike</a> describes the draw and prize divisions. The <a href="https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/51/en/latest">Lotto Amendment Rules 2026</a> specify the change to 14 Powerball numbers.</p>
+  <p>Continue with <a href="coverage.html">Coverage measures</a>, <a href="statistics.html">Statistics and expected value</a> or <a href="monte-carlo.html">Monte Carlo verification</a>.</p>
+</section>
+<div class="next-links"><a href="../help.html">← Guide overview</a>
+  <a href="pick-n-from-k.html">Pick n from K →</a>
+  <a href="without-replacement.html">Drawing without replacement →</a>
+  <a href="bonus-ball.html">The Bonus Ball →</a></div>
+<div class="footer"><a href="../index.html">MERLIN simulation lab</a>
+  <a href="../help.html">Guide overview</a><span>K. L. Hutcheson, Ph.D.</span></div>
+</main>
+</div>
+</body>
+</html>
+
