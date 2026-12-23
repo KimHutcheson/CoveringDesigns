@@ -6,7 +6,7 @@
   <meta name="description" content="Calculate exact and cumulative match probabilities for Lotto 6 from 40. Explore all seven match counts, the Bonus Ball, and the effect of overlapping lines in a lottery wheel.">
   <title>Exact match probabilities | Lottery Coverage Theory</title>
   <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="match-probabilities.css">
+  <link rel="stylesheet" href="match-probabilities.css?v=2">
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('merlinThemeV1')==='dark'?'dark':'light'}catch(e){}</script>
   <script defer src="site.js"></script>
   <script defer src="match-probabilities.js"></script>
@@ -93,7 +93,7 @@
       </tbody>
     </table>
   </div>
-  <p class="small-note">Counts are exact. Percentages are rounded to six decimal places. The bars show the share of all draws in each exact count. Very small shares can be narrower than a pixel.</p>
+  <p class="small-note">Counts are exact. Percentages are rounded to six decimal places. <span class="bar-note">The bars show the share of all draws in each exact count. Very small shares can be narrower than a pixel.</span></p>
   <p>One match is the most common result. Even so, the <a href="https://en.wikipedia.org/wiki/Expected_value">average</a> is only 0.9 matches per draw. Each of your six numbers has a 6 in 40 chance of appearing, so together they contribute 6 × 6/40 = 0.9. The 35% of draws with no matches pull the average below one.</p>
 </section>
 
@@ -133,9 +133,9 @@
   <div class="table-scroll" tabindex="0" role="region" aria-label="Standard Lotto prize table">
     <table class="divisions">
       <caption>Standard New Zealand Lotto · one line, one draw</caption>
-      <thead><tr><th scope="col">Division</th><th scope="col">Main matches</th><th scope="col">Bonus match</th><th scope="col">Winning pairs</th><th scope="col">Chance per line</th></tr></thead>
+      <thead><tr><th scope="col">Division</th><th scope="col">Main<span class="wide"> matches</span></th><th scope="col">Bonus<span class="wide"> match</span></th><th scope="col"><span class="wide">Winning </span><span class="pairs">pairs</span></th><th scope="col">Chance<span class="wide"> per line</span></th></tr></thead>
       <tbody>
-        <tr><th scope="row">1</th><td>6</td><td>Impossible</td><td>34</td><td>1 in 3,838,380</td></tr>
+        <tr><th scope="row">1</th><td>6</td><td>No</td><td>34</td><td>1 in 3,838,380</td></tr>
         <tr><th scope="row">2</th><td>5</td><td>Yes</td><td>204</td><td>1 in 639,730</td></tr>
         <tr><th scope="row">3</th><td>5</td><td>No</td><td>6,732</td><td>1 in 19,385.76</td></tr>
         <tr><th scope="row">4</th><td>4</td><td>Yes</td><td>16,830</td><td>1 in 7,754.30</td></tr>
@@ -145,7 +145,7 @@
       </tbody>
     </table>
   </div>
-  <p class="small-note">A pair consists of a main draw and one Bonus Ball. Reciprocals are rounded to two decimal places where needed. With all six main numbers matched, no number on the line remains in the drum.</p>
+  <p class="small-note">Each winning pair consists of a main draw and one Bonus Ball. Reciprocals are rounded to two decimal places where needed. With all six main numbers matched, no number on the line remains in the drum.</p>
   <p>That explains why Division 7 alone is about 1 in 35.18, while exactly three main matches is about 1 in 32.07. Three numbers on the line remain eligible for the <a href="bonus-ball.html">Bonus Ball</a>. In 3 of the 34 possible bonus outcomes, the line wins Division 6 instead.</p>
   <p>Powerball uses a <a href="independent-draws.html">separate draw</a>. In MERLIN’s model with 14 equally likely Powerball numbers, matching all six main numbers and the Powerball has probability 1 in 53,737,320. The factor of 14 applies because the Powerball draw is independent of the main draw.</p>
 </section>
@@ -160,7 +160,7 @@
   <div class="table-scroll" tabindex="0" role="region" aria-label="Comparison of two lines by number of shared selections">
     <table class="overlaps">
       <caption>Two lines · three or more main matches per qualifying line</caption>
-      <thead><tr><th scope="col">Shared numbers</th><th scope="col">Both qualify</th><th scope="col">At least one qualifies</th><th scope="col">Chance of at least one</th></tr></thead>
+      <thead><tr><th scope="col">Shared<span class="wide"> numbers</span></th><th scope="col">Both<span class="wide"> qualify</span></th><th scope="col">At least one<span class="wide"> qualifies</span></th><th scope="col">Chance<span class="wide"> of at least one</span></th></tr></thead>
       <tbody>
         <tr><th scope="row">0</th><td>400</td><td>256,200</td><td><span class="bar" aria-hidden="true" style="--share:99.844115%"></span>6.6747%</td></tr>
         <tr><th scope="row">1</th><td>3,200</td><td>253,400</td><td><span class="bar" aria-hidden="true" style="--share:98.752923%"></span>6.6017%</td></tr>
@@ -171,7 +171,7 @@
       </tbody>
     </table>
   </div>
-  <p class="small-note">The middle columns count draws. The bars use the same scale in every row, from zero to the sum of the two individual line probabilities, about 6.6851%.</p>
+  <p class="small-note">The first column counts numbers shared by the lines. The next two count draws. The last gives the chance that at least one line qualifies. The bars use the same scale in every row, from zero to the sum of the two individual line probabilities, about 6.6851%.</p>
   <p>When the two lines share five numbers, the chance of at least one qualifying line falls to 4.7640%. Both now qualify together in 73,740 draws. The same 256,600 qualifying lines are concentrated in fewer draws.</p>
   <details class="proof">
     <summary>How do we get 73,740?</summary>
@@ -189,7 +189,7 @@
   <div class="table-scroll" tabindex="0" role="region" aria-label="Winning lines in a full wheel of seven numbers">
     <table class="wheel">
       <caption>Full wheel · at least three main matches</caption>
-      <thead><tr><th scope="col">Pool hits</th><th scope="col">Draws</th><th scope="col">Qualifying lines per draw</th><th scope="col">Total qualifying lines</th></tr></thead>
+      <thead><tr><th scope="col">Pool hits</th><th scope="col">Draws</th><th scope="col"><span class="wide">Qualifying </span><span class="per-draw">lines per draw</span></th><th scope="col">Total<span class="wide"> qualifying</span> lines</th></tr></thead>
       <tbody>
         <tr><th scope="row">0 to 2</th><td>3,628,240</td><td>0</td><td>0</td></tr>
         <tr><th scope="row">3</th><td>190,960</td><td>4</td><td>763,840</td></tr>
