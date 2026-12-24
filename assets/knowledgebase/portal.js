@@ -16,7 +16,7 @@ while(work.length){
  const stem=normalized(n.name).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'topic';
  const base=n.id||(parent?parent.id+'--'+stem:stem);let id=base,serial=2;while(map.has(id))id=base+'-'+serial++;n.id=id;
  n.parent=parent;n.depth=depth;n.path=parent?[...parent.path,n.name]:[n.name];
- n.text=normalized(n.path.join(' ')+' '+(n.desc||'')+' '+(n.paragraphs||[]).join(' '));map.set(n.id,n);all.push(n);maxDepth=Math.max(maxDepth,depth);
+ n.text=normalized(n.path.join(' ')+' '+(n.desc||'')+' '+(n.paragraphs||[]).join(' ')+' '+(n.editorial?.sections||[]).map(s=>s.heading+' '+s.text).join(' '));map.set(n.id,n);all.push(n);maxDepth=Math.max(maxDepth,depth);
  for(let i=n.children.length-1;i>=0;i--)work.push({n:n.children[i],parent:n,depth:depth+1});
 }
 for(let i=all.length-1;i>=0;i--){
@@ -26,10 +26,14 @@ for(let i=all.length-1;i>=0;i--){
 const leaves=all.filter(n=>!n.children.length);
 const published=all.filter(n=>n.url);
 const populated=all.filter(n=>n.paragraphs?.length);
+const editorial=all.filter(n=>n.editorial);
+const pending=all.filter(n=>!n.url&&!n.paragraphs?.length);
+const queueSize=80;
+let queuePage=0,queueDomain='';
 const uniquePublished=[...new Map(published.map(n=>[n.url,n])).values()];
 const wiki=n=>'https://en.wikipedia.org/w/index.php?search='+encodeURIComponent(n.wiki||n.name);
 const route=n=>'index.html'+(n?'?topic='+encodeURIComponent(n.id):'');
-const label=n=>n.children.length?nf.format(n.leaves)+' subjects':n.url?'Linked publication':n.paragraphs?.length?'Research article':'Reference entry';
+const label=n=>n.children.length?nf.format(n.leaves)+' subjects'+(n.editorial?' · Article':''):n.url?'Linked publication':n.editorial?'Original article':n.paragraphs?.length?'Research article':'Reference entry';
 function anchor(n,cls='',text=n.name,forceInternal=false){
  const external=false;
  return '<a class="'+esc(cls)+'" href="'+esc(external?n.url:route(n))+'" data-topic="'+esc(n.id)+'" '+(external?'data-published="1" target="_blank" rel="noopener"':'')+'>'+esc(text)+'</a>';
@@ -45,7 +49,7 @@ const overview=document.createElement('a');overview.className='tree-overview';ov
 function createTree(n,container){
  if(n.children.length){
   const detail=document.createElement('details');detail.dataset.nid=n.id;detail.open=expanded.has(n.id);
-  const summary=document.createElement('summary');summary.dataset.topic=n.id;const title=document.createElement('span');title.className='node-title';title.textContent=n.name;summary.append(title);summary.title=n.name;
+  const summary=document.createElement('summary');summary.dataset.topic=n.id;const title=document.createElement('span');title.className='node-title';title.textContent=n.name;summary.append(title);summary.title=n.name+' · '+(n.editorial?'Original article':n.paragraphs?.length?'Research article':n.url?'Linked publication':'Branch index');
   const num=document.createElement('span');num.className='branch-count';num.textContent=nf.format(n.leaves);num.setAttribute('aria-hidden','true');summary.append(num);
   const sub=document.createElement('div');sub.className='tree-children';
   detail.append(summary,sub);container.append(detail);
@@ -92,7 +96,7 @@ function overviewPage(){
  const lottery=all.find(n=>n.name==='Lottery Mathematics');
  const design=all.find(n=>n.name==='Combinatorial Design');
  return '<p class="kicker">Research, ideas and personal interests</p><h1 class="hero-title">Knowledgebase</h1><p class="dek">An interconnected reference to mathematics, emergent systems, computation, artificial intelligence, engineering and life beyond research.</p><hr class="rule">'+
- '<div class="number-grid numbers-3">'+metric(leaves.length,'indexed subject leaves')+metric(data.length,'principal domains')+metric(uniquePublished.length,'linked articles and tools')+metric(populated.length,'populated article entries')+metric(window.KNOWLEDGEBASE_RESEARCH?.sourceCount||16,'PDF sources')+'</div>'+
+ '<div class="number-grid numbers-3">'+metric(leaves.length,'indexed subject leaves')+metric(data.length,'principal domains')+metric(uniquePublished.length,'linked articles and tools')+metric(populated.length,'populated article entries')+metric(window.KNOWLEDGEBASE_RESEARCH?.sourceCount||16,'PDF sources')+metric(pending.length,'subjects awaiting original articles')+'</div>'+
  '<h2>Explore the knowledgebase</h2><figure class="figure tree-map" aria-label="Knowledgebase subject landscape"><div class="map-root">Knowledgebase</div><div class="map-stem"></div><div class="map-branches">'+
  mapBranch('Mathematics and systems',['Combinatorics','Mathematics','Emergence','Adaptive Complex Systems','Physics and Relativity'])+
  mapBranch('Computing and engineering',['Automata and Computation','Computer Science','Generative AI','Traffic Flow and Transport Engineering'])+
@@ -101,7 +105,7 @@ function overviewPage(){
  '</div><figcaption>Select a subject in the diagram or expand the permanent tree on the left.</figcaption></figure>'+
  '<h2>Lottery Mathematics and MERLIN</h2><div class="callout research-path">'+anchor(data[0],'','Combinatorics',true)+' <span aria-hidden="true">›</span> '+anchor(design,'','Combinatorial Design',true)+' <span aria-hidden="true">›</span> '+anchor(lottery,'','Lottery Mathematics',true)+'<p>Every MERLIN help chapter, lottery wheel research topic, coverage design and simulation tool is indexed under this branch.</p></div>'+
  '<div class="topic-grid">'+[lottery,lottery.children[0],lottery.children[1],lottery.children.find(n=>n.name==='Software and interactive laboratories')].filter(Boolean).map(n=>card(n,true)).join('')+'</div>'+
- '<h2>Source based research library</h2><div class="callout"><p>Sixteen PDF sources covering 4,999 pages have been reviewed for original research notes. Other indexed subjects offer attributed Wikipedia reference introductions where available.</p>'+anchor(byName.get('Research Articles and PDF Library'),'','Explore research articles and source references',true)+'</div>'+
+ '<h2>Source based research library</h2><div class="callout"><p>Sixteen PDF sources covering 4,999 pages have been reviewed for original research notes. The ongoing editorial programme adds original explanations, worked examples, precise definitions and Wikipedia reading links. Entries without original articles remain identified as references or branch indexes.</p><p>'+nf.format(editorial.length)+' subject entries now carry expanded original articles, representing '+nf.format(window.KNOWLEDGEBASE_EDITORIAL?.uniqueArticles||0)+' authored topics in the first editorial collection.</p><div class="reading-actions"><a href="index.html?view=editorial" data-editorial-queue>View editorial coverage and remaining subjects</a></div>'+anchor(byName.get('Research Articles and PDF Library'),'','Explore research articles and source references',true)+'</div>'+
  '<h2>Principal domains</h2><div class="topic-grid">'+data.map(n=>card(n,true)).join('')+'</div>'+
  '<h2>Published articles and interactive laboratories</h2>'+relatedRows(highlighted)+
  '<div class="reading-actions"><button type="button" id="showPublished">View all published references</button></div>'+footer();
@@ -112,10 +116,46 @@ function branchPage(n){
  (n.url?'<div class="reading-actions"><a class="primary" href="'+esc(n.url)+'" target="_blank" rel="noopener">Read the existing article</a></div>':'')+
  referenceBlock(n)+'<h2>Contents</h2><div class="topic-grid">'+items.map(c=>card(c)).join('')+'</div><div class="reading-actions"><a href="'+esc(wiki(n))+'" target="_blank" rel="noopener">Find this subject on Wikipedia</a></div>'+footer();
 }
+function readingReferences(n){
+ return n.sources?.length?'<h2>Reading references</h2><div class="card">'+n.sources.map(r=>'<p>'+esc(r.author)+'. <cite>'+esc(r.title)+'</cite>. PDF pages '+esc(r.pages)+' (of '+esc(r.total)+').</p>').join('')+'<p class="small-note">PDF page numbers refer to the supplied files. These are original summaries, not redistributed book chapters.</p></div>':'';
+}
+function linkedTerms(text,refs){
+ const lookup=new Map(refs.map(r=>[r.name.toLowerCase(),r]));
+ const terms=[...lookup.keys()].sort((a,b)=>b.length-a.length).map(t=>t.replace(/[.*+?^$\x7b\x7d()|[\]\\]/g,'\\$&'));
+ if(!terms.length)return esc(text);
+ const pattern=new RegExp('\\b('+terms.join('|')+')\\b','gi');
+ let last=0,match,out='',used=new Set();
+ while((match=pattern.exec(text))){
+   const ref=lookup.get(match[0].toLowerCase());if(!ref||used.has(ref.name))continue;
+   out+=esc(text.slice(last,match.index))+'<a href="'+esc(ref.url)+'" target="_blank" rel="noopener">'+esc(match[0])+'</a>';
+   last=match.index+match[0].length;used.add(ref.name);
+ }
+ return out+esc(text.slice(last));
+}
 function referenceBlock(n){
  if(!n.paragraphs?.length)return '';
- return '<section class="research-article"><h2>Overview</h2>'+n.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+
- (n.sources?.length?'<h2>Reading references</h2><div class="card">'+n.sources.map(r=>'<p>'+esc(r.author)+'. <cite>'+esc(r.title)+'</cite>. PDF pages '+esc(r.pages)+' (of '+esc(r.total)+').</p>').join('')+'<p class="small-note">PDF page numbers refer to the supplied files. These are original summaries, not redistributed book chapters.</p></div>':'')+'</section>';
+ if(!n.editorial)return '<section class="research-article"><h2>Overview</h2>'+n.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+readingReferences(n)+'</section>';
+ const a=n.editorial;
+ const formula=a.formula?'<div class="equation" style="overflow-x:auto;margin:1.4rem 0;font-size:1.2em"><math display="block" aria-label="'+esc(a.formula[0])+'"><semantics>'+a.formula[1]+'<annotation encoding="application/x-tex">'+esc('\\displaystyle '+a.formula[0])+'</annotation></semantics></math></div>':'';
+ return '<article class="research-article"><h2>Introduction</h2><p>'+linkedTerms(a.intro,a.refs)+'</p>'+
+ a.sections.map((s,i)=>'<h2>'+esc(s.heading)+'</h2><p>'+linkedTerms(s.text,a.refs)+'</p>'+(i===0?formula:'')).join('')+
+ (!n.editorialAdded&&n.paragraphs.length?'<h2>Related research notes</h2>'+n.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join(''):'')+
+ readingReferences(n)+'<h2>Further reading</h2><div class="published-links">'+a.refs.map(ref=>'<a class="published-row" href="'+esc(ref.url)+'" target="_blank" rel="noopener"><span>'+esc(ref.name)+'</span><small>Wikipedia</small></a>').join('')+'</div></article>';
+}
+function queueView(push=false){
+ selected=null;
+ if(referenceController){referenceController.abort();referenceController=null}
+ if(push)history.pushState({view:'editorial'},'','index.html?view=editorial');
+ document.title='Editorial coverage | K. L. Hutcheson';
+ activate(null,false);
+ const list=queueDomain?pending.filter(n=>n.path[0]===queueDomain):pending;
+ const pages=Math.max(1,Math.ceil(list.length/queueSize));queuePage=Math.max(0,Math.min(queuePage,pages-1));
+ const start=queuePage*queueSize;
+ main.innerHTML='<nav class="breadcrumbs"><a href="index.html" data-home>Knowledgebase</a> › <span>Editorial coverage</span></nav><h1 class="hero-title">Editorial coverage</h1><p class="dek">Original articles, linked publications and remaining subjects at every nesting level.</p><hr class="rule"><div class="number-grid numbers-3">'+metric(all.length,'all subject nodes')+metric(populated.length,'original content entries')+metric(published.length,'linked publication entries')+metric(pending.length,'awaiting original articles')+metric(editorial.length,'expanded editorial entries')+metric(maxDepth,'deepest current level')+'</div><h2>Remaining subjects</h2><p>The list includes intermediate branches as well as leaves. Each entry links to its existing knowledgebase location.</p><label for="queueDomain">Principal domain </label><select id="queueDomain"><option value="">All domains</option>'+data.map(n=>'<option value="'+esc(n.name)+'"'+(queueDomain===n.name?' selected':'')+'>'+esc(n.name)+'</option>').join('')+'</select><p>'+nf.format(list.length)+' remaining subjects · Page '+(queuePage+1)+' of '+pages+'</p><div class="reading-actions"><button type="button" id="queuePrev" '+(queuePage===0?'disabled':'')+'>Previous</button><button type="button" id="queueNext" '+(queuePage>=pages-1?'disabled':'')+'>Next</button></div><div class="published-links">'+list.slice(start,start+queueSize).map(n=>'<a class="published-row" href="'+esc(route(n))+'" data-topic="'+esc(n.id)+'"><span>'+esc(n.path.join(' › '))+'</span><small>Level '+n.depth+'</small></a>').join('')+'</div>'+footer();
+ $('queueDomain').addEventListener('change',e=>{queueDomain=e.target.value;queuePage=0;queueView()});
+ $('queuePrev').addEventListener('click',()=>{queuePage--;queueView();window.scrollTo(0,0)});
+ $('queueNext').addEventListener('click',()=>{queuePage++;queueView();window.scrollTo(0,0)});
+ window.scrollTo(0,0);
 }
 function topicPage(n){
  const isLive=!!n.url;
@@ -172,6 +212,7 @@ function show(n,push=false,scroll=true){
  $('previewArticle')?.addEventListener('click',e=>{const frame=document.createElement('iframe');frame.className='reading-frame';frame.title=n.name+' article preview';frame.src=n.url;frame.loading='lazy';$('articlePreview').replaceChildren(frame);e.currentTarget.disabled=true;frame.scrollIntoView({block:'nearest'});});
 }
 document.addEventListener('click',e=>{
+ const q=e.target.closest('a[data-editorial-queue]');if(q&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&e.button===0){e.preventDefault();queuePage=0;queueDomain='';queueView(true);return;}
  const a=e.target.closest('a[data-topic],a[data-home]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;
  if(a.hasAttribute('data-home')){e.preventDefault();show(null,true);return}
  const n=map.get(a.dataset.topic);if(!n)return;
@@ -180,7 +221,7 @@ document.addEventListener('click',e=>{
  if(n.children.length){const el=navEls.get(n.id)?.el;if(el)el.open=true;expanded.add(n.id);settings.set('blogKbOpenV2',[...expanded])}
 });
 function currentTopic(){return map.get(new URLSearchParams(location.search).get('topic'))||null}
-window.addEventListener('popstate',()=>show(currentTopic(),false,true));
+window.addEventListener('popstate',()=>new URLSearchParams(location.search).get('view')==='editorial'?queueView():show(currentTopic(),false,true));
 function applyFilter(){
  const terms=normalized(search.value.trim()).split(/\s+/).filter(Boolean);
  const only=filter.checked,active=!!terms.length||only;
@@ -230,5 +271,5 @@ handle.addEventListener('pointerup',()=>{dragging=false;document.body.style.user
 handle.addEventListener('pointercancel',()=>{dragging=false;document.body.style.userSelect=''});
 handle.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();resize($('sidebar').offsetWidth+(e.key==='ArrowLeft'?-16:16))}});
 window.addEventListener('resize',()=>{if(window.innerWidth<=780)document.documentElement.style.removeProperty('--nav-width');else resize(settings.get('blogKbWidthV1',318))});
-applyFilter();show(currentTopic(),false,false);
+applyFilter();if(new URLSearchParams(location.search).get('view')==='editorial')queueView();else show(currentTopic(),false,false);
 })();
