@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Fractal WYLDS | Infinite World Generator</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="scene" aria-label="Procedurally generated 3D landscape" tabindex="0"></canvas>
+<div class="vignette"></div>
+<header class="brand"><div class="brandmark"><span></span><span></span><span></span></div><div><h1>FRACTAL WYLDS</h1><p>PROCEDURAL WORLD GENERATOR</p></div></header>
+<div id="compass" class="compass"><span>W</span><strong> N </strong><span>E</span></div>
+<aside class="panel worldpanel">
+ <div class="panel-title"><span class="dot"></span><h2>WORLD LAB</h2><button id="collapse" aria-label="Toggle world controls">−</button></div>
+ <div id="settings">
+ <label for="seed">WORLD SEED</label>
+ <div class="inputrow"><input id="seed" value="3855859" maxlength="48" autocomplete="off"><button id="random" title="Randomize seed" aria-label="Random seed">↻</button></div>
+ <label for="preset">ENVIRONMENT</label>
+ <select id="preset"><option value="temperate">Temperate Highlands</option><option value="alpine">Alpine Frontier</option><option value="arid">Arid Expanse</option><option value="verdant">Verdant Wilds</option><option value="archipelago">Ocean Archipelago</option><option value="surreal">Surreal Manifold</option></select>
+ <button class="primary" id="generate">Generate world <span>↗</span></button>
+ <div class="rule"></div>
+ <label for="weather">WEATHER</label><select id="weather"><option value="auto">Dynamic climate</option><option value="clear">Clear skies</option><option value="rain">Rain</option><option value="snow">Snow</option><option value="fog">Fog</option></select>
+ <label for="hour" class="split">LOCAL TIME <output id="hourtext">09:00</output></label><input type="range" id="hour" min="0" max="23.95" step=".05" value="9">
+ <label class="toggle"><input id="cycle" type="checkbox" checked><span>Advance time</span></label>
+ <label for="distance" class="split">VIEW RADIUS <output id="disttext">288 m</output></label><input type="range" id="distance" min="2" max="4" value="3" step="1">
+ <label class="toggle"><input id="matrix" type="checkbox"><span>Matrix wireframe</span></label>
+ </div>
+</aside>
+<div class="map panel"><div class="maptop"><h2>FIELD MAP</h2><span> N ↑</span></div><canvas id="map" width="180" height="180" aria-label="Map of local biomes"></canvas><div class="mapfoot"><span id="coords">X 0 / Z 0</span><span>300 m</span></div></div>
+<div id="survey" class="survey panel"><div class="surveytop"><span class="dot"></span> BIOSPHERE SURVEY</div><h2 id="biome">Grassland</h2><div class="metrics"><div><b id="elev">0 m</b><span>Elevation</span></div><div><b id="temp">0 °C</b><span>Temperature</span></div><div><b id="wet">0%</b><span>Moisture</span></div></div><div class="rule"></div><div class="split"><span>Local weather</span><b id="climate">Clear</b></div><div class="split"><span>Visible wildlife</span><b id="animals">0</b></div><div class="split"><span>Forage reserve</span><b id="forage">100%</b></div><div class="split"><span>Loaded sectors</span><b id="chunks">0</b></div><div class="split"><span>Frame rate</span><b id="fps">—</b></div></div>
+<div id="marker" class="marker">+</div>
+<div class="bottom"><div class="notice" id="notice" role="status">Survey mode · explore a living landscape</div><div class="dock"><button id="fly" class="active" title="Toggle flight and walking">✦ Flight</button><button id="pause">Ⅱ Pause</button><button id="home">⌂ Home</button><button id="help">? Controls</button><button id="capture">▣ Capture</button></div><div class="keys"><span><kbd>W A S D</kbd> Move</span><span><kbd>Drag</kbd> Look</span><span><kbd>Q / E</kbd> Altitude</span><span><kbd>Shift</kbd> Boost</span></div></div>
+<div class="touch" aria-label="Touch movement"><button data-key="w">↑</button><div><button data-key="a">←</button><button data-key="s">↓</button><button data-key="d">→</button></div></div>
+<dialog id="helpdialog"><h2>Explore WYLDS</h2><p>Drag anywhere on the landscape to look around, or use the arrow keys. W, A, S and D move. Q and E descend and ascend in Flight mode. Shift boosts movement. Flight follows the terrain; Walk keeps your feet on the ground. The landscape is generated in sectors as you travel.</p><p>Change the seed or environment and select Generate world. Set weather and time independently, or let the simulation evolve. Matrix mode reveals the underlying mesh. Wildlife grazes and local plant reserves recover.</p><button id="closehelp" class="primary">Return to exploration</button></dialog>
+<div id="error" role="alert" hidden></div>
+<script src="world.js"></script><script src="explorer.js"></script>
+</body></html>
