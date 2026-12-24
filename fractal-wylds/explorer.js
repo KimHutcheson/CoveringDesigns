@@ -6,9 +6,9 @@ if(!gl){$('error').hidden=false;$('error').textContent='WYLDS requires WebGL 2. 
 const V=`#version 300 es
 precision highp float;precision highp int;
 layout(location=0) in vec3 aPos;layout(location=1) in vec3 aNormal;layout(location=2) in vec3 aColor;
-uniform vec3 eye,right,up,forward;uniform float aspect,farPlane,time;uniform int mode;
+uniform vec3 eye,right,up,forward,objectOffset;uniform float aspect,farPlane,time;uniform int mode;
 out vec3 pos,norm,col,bary;out float depth;
-void main(){pos=aPos;if(mode==1)pos.y+=.08*sin(pos.x*.13+time*1.2)*cos(pos.z*.12+time*.75);
+void main(){pos=aPos+objectOffset;if(mode==1)pos.y+=.08*sin(pos.x*.13+time*1.2)*cos(pos.z*.12+time*.75);
 vec3 d=pos-eye;depth=dot(d,forward);float f=1.42;float n=.12;
 gl_Position=vec4(dot(d,right)*f/aspect,dot(d,up)*f,(farPlane+n)/(farPlane-n)*depth-2.*farPlane*n/(farPlane-n),depth);
 norm=aNormal;col=aColor;bary=gl_VertexID%3==0?vec3(1,0,0):gl_VertexID%3==1?vec3(0,1,0):vec3(0,0,1);gl_PointSize=3.;}`;
@@ -63,10 +63,21 @@ function addObject(q,o){let {x,y,z,scale:k,angle:a,type:t}=o;
   if(Math.abs(g)<.23&&X*X+Y*Y+Z*Z<11.5){let xx=x+X*k,zz=z+Z*k,yy=y+(Y+3.3)*k;ellipsoid(q,xx,yy,zz,.37*k,.37*k,.37*k,[.27,.53,.47],a,5);}
  }}
 }
-function buffer(data,usage=gl.STATIC_DRAW){let b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(data),usage);return {b,n:data.length/9};}
-function draw(b,mode=0,primitive=gl.TRIANGLES){if(!b||!b.n)return;ui(meshP,'mode',mode);gl.bindBuffer(gl.ARRAY_BUFFER,b.b);for(let i=0;i<3;i++){gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,3,gl.FLOAT,false,36,i*12);}gl.drawArrays(primitive,0,b.n);}
-let world,cam,chunks=new Map(),queued=[],seed,simTime=0,paused=false,flying=true,alt=18,weather='clear',lastUI=0,frameCounter=0,fps=0,lastFps=0;
-const keys=new Set();let hour=9,wire=false;
+// Store sector-local vertices so distant world coordinates do not lose GPU precision.
+let viewOrigin={x:0,z:0};
+function localVertices(data,ox,oz){const a=new Float32Array(data.length);for(let i=0;i<data.length;i+=9){a[i]=data[i]-ox;a[i+1]=data[i+1];a[i+2]=data[i+2]-oz;for(let j=3;j<9;j++)a[i+j]=data[i+j];}return a;}
+function buffer(data,usage=gl.STATIC_DRAW,ox=0,oz=0){let b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,localVertices(data,ox,oz),usage);return {b,n:data.length/9,ox,oz};}
+function draw(b,mode=0,primitive=gl.TRIANGLES){if(!b||!b.n)return;ui(meshP,'mode',mode);u3(meshP,'objectOffset',[b.ox-viewOrigin.x,0,b.oz-viewOrigin.z]);gl.bindBuffer(gl.ARRAY_BUFFER,b.b);for(let i=0;i<3;i++){gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,3,gl.FLOAT,false,36,i*12);}gl.drawArrays(primitive,0,b.n);}
+let world,cam,chunks=new Map(),queued=[],seed,simTime=0,paused=false,flying=true,weather='clear',lastUI=0,frameCounter=0,fps=0,lastFps=0;
+const keys=new Set();let hour=9,wire=false,wheelTravel=0,wheelStrafe=0;
+const pitchLimit=Math.PI/2-.015;
+function groundHeight(x,z){return Math.max(world.height(x,z),0);}
+function resetMovement(){keys.clear();wheelTravel=wheelStrafe=0;}
+function movementSpeed(){const speed=Number($('speed').value)||17;return flying?speed:Math.max(1,speed*.35);}
+function speedLabel(){$('speedtext').textContent=Math.round(movementSpeed())+' m/s';}
+function moveCamera(dx,dy,dz){cam.x+=dx;cam.z+=dz;const ground=groundHeight(cam.x,cam.z);
+ if(flying)cam.y=Math.max(cam.y+dy,ground+2.5);else cam.y=ground+1.75;
+}
 function buildChunk(cx,cz){const terrain=[],props=[],water=[],plants=[];let x0=cx*C,z0=cz*C,N=C/S,grid=[];
  for(let j=0;j<=N;j++){let row=[];for(let i=0;i<=N;i++){let x=x0+i*S,z=z0+j*S;row.push([x,world.height(x,z),z]);}grid.push(row);}
  for(let j=0;j<N;j++)for(let i=0;i<N;i++){let a=grid[j][i],b=grid[j+1][i],c=grid[j+1][i+1],d=grid[j][i+1];
@@ -76,7 +87,7 @@ function buildChunk(cx,cz){const terrain=[],props=[],water=[],plants=[];let x0=c
  // Only issue a liquid plane where some terrain crosses sea level.
  if(grid.some(row=>row.some(p=>p[1]<.1)))quad(water,[x0,0,z0],[x0,0,z0+C],[x0+C,0,z0+C],[x0+C,0,z0],[.1,.3,.3],[0,1,0]);
  for(let o of world.objects(cx,cz)){addObject(props,o);if(['shrub','pine','broadleaf'].includes(o.type))plants.push({...o,food:1});}
- return {cx,cz,land:buffer(terrain),props:buffer(props),water:buffer(water),plants,animals:world.fauna(cx,cz)};
+ return {cx,cz,land:buffer(terrain,gl.STATIC_DRAW,x0,z0),props:buffer(props,gl.STATIC_DRAW,x0,z0),water:buffer(water,gl.STATIC_DRAW,x0,z0),plants,animals:world.fauna(cx,cz)};
 }
 function dispose(c){for(let k of ['land','props','water'])gl.deleteBuffer(c[k].b);}
 function updateChunks(immediate=false){let cx=Math.floor(cam.x/C),cz=Math.floor(cam.z/C),r=Number($('distance').value),want=new Set(),q=[];
@@ -86,11 +97,11 @@ function updateChunks(immediate=false){let cx=Math.floor(cam.x/C),cz=Math.floor(
  if(immediate){for(let i=0;i<Math.min(9,q.length);i++){let o=queued.shift();chunks.set(o.k,buildChunk(o.a,o.b));}}
 }
 function generate(){seed=$('seed').value.trim()||'3855859';$('seed').value=seed;world=W.makeWorld(seed,$('preset').value);for(let c of chunks.values())dispose(c);chunks.clear();queued=[];
- let s=world.spawn();alt=18;cam={x:s.x,z:s.z,y:Math.max(s.y,0)+alt,yaw:.18,pitch:-.11};simTime=0;
+ let s=world.spawn();resetMovement();cam={x:s.x,z:s.z,y:Math.max(s.y,0)+(flying?18:1.75),yaw:.18,pitch:-.11};simTime=0;
  updateChunks(true);$('notice').textContent='World '+world.seed+' · coordinate seeded terrain';drawMap();updateSurvey(0);}
 function basis(){let {yaw:a,pitch:b}=cam,s=Math.sin(a),c=Math.cos(a),p=Math.sin(b),q=Math.cos(b);return {forward:[s*q,p,c*q],right:[c,0,-s],up:[-s*p,q,-c*p]};}
 const skyVAO=gl.createVertexArray();const meshVAO=gl.createVertexArray();let dyn=buffer([],gl.DYNAMIC_DRAW),particle=buffer([],gl.DYNAMIC_DRAW);
-function dynamic(b,data){gl.bindBuffer(gl.ARRAY_BUFFER,b.b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(data),gl.DYNAMIC_DRAW);b.n=data.length/9;}
+function dynamic(b,data){b.ox=viewOrigin.x;b.oz=viewOrigin.z;gl.bindBuffer(gl.ARRAY_BUFFER,b.b);gl.bufferData(gl.ARRAY_BUFFER,localVertices(data,b.ox,b.oz),gl.DYNAMIC_DRAW);b.n=data.length/9;}
 function stepFauna(dt){for(let c of chunks.values()){for(let p of c.plants)p.food=Math.min(1,p.food+dt*.012);for(let a of c.animals){if(a.energy<=0)continue;let near=null,dd=Infinity;for(let p of c.plants){let d=(p.x-a.x)**2+(p.z-a.z)**2;if(p.food>.06&&d<dd){dd=d;near=p;}}
  if(near&&dd<4){let take=Math.min(near.food,dt*.12);near.food-=take;a.energy=Math.min(1,a.energy+take*1.4);}
  else {let angle=near?Math.atan2(near.x-a.x,near.z-a.z):a.angle+.19*Math.sin(simTime+a.phase),speed=1.1+.8*a.energy;let nx=a.x+Math.sin(angle)*dt*speed,nz=a.z+Math.cos(angle)*dt*speed;
@@ -105,14 +116,15 @@ function wildlife(){let q=[];for(let c of chunks.values())for(let a of c.animals
  }return q;}
 function precipitation(){let q=[],now=simTime;for(let i=0;i<320;i++){let rx=(W.hash(i,9,75)-.5)*65,rz=(W.hash(i,8,45)-.5)*65,ry=W.hash(i,4,91)*42;let y=cam.y+24-((ry+now*(weather==='snow'?3:19))%42);let x=cam.x+rx+Math.sin(now*.85+i)*.6,z=cam.z+rz;let color=weather==='snow'?[.91,.96,1]:[.52,.72,.87];q.push(x,y,z,0,1,0,...color);if(weather==='rain')q.push(x+.22,y-1.3,z+.12,0,1,0,...color);}return q;}
 function render(){let w=canvas.clientWidth,h=canvas.clientHeight,dpr=Math.min(devicePixelRatio,1.5);if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);}gl.viewport(0,0,canvas.width,canvas.height);
- let b=basis(),eye=[cam.x,cam.y,cam.z],solar=(hour-6)/24*2*Math.PI,day=W.clamp(Math.sin(solar)*1.3+.22,.045,1),sun=[Math.cos(solar)*.87,Math.sin(solar)*.87,.49],farPlane=(Number($('distance').value)+.45)*C;
+ viewOrigin={x:Math.floor(cam.x/4096)*4096,z:Math.floor(cam.z/4096)*4096};
+ let b=basis(),eye=[cam.x-viewOrigin.x,cam.y,cam.z-viewOrigin.z],solar=(hour-6)/24*2*Math.PI,day=W.clamp(Math.sin(solar)*1.3+.22,.045,1),sun=[Math.cos(solar)*.87,Math.sin(solar)*.87,.49],farPlane=(Number($('distance').value)+.45)*C+Math.max(0,cam.y);
  let sky=[.13+.52*day,.20+.49*day,.29+.43*day],cloudiness=weather==='clear'?.08:weather==='fog'?.65:.91;
  if(weather!=='clear')sky=sky.map((v,i)=>v*(i===2?.8:.82)+.06);if(wire)sky=[.012,.04,.02];
- const fog=(weather==='fog'?86:weather==='rain'?170:weather==='snow'?140:farPlane*.63);
+ const fog=Math.max(weather==='fog'?86:weather==='rain'?170:weather==='snow'?140:farPlane*.63,cam.y*.75);
  function common(p){u3(p,'eye',eye);u3(p,'right',b.right);u3(p,'up',b.up);u3(p,'forward',b.forward);u3(p,'sun',sun);u3(p,'skyColor',sky);u1(p,'aspect',w/h);u1(p,'time',simTime);u1(p,'day',day);ui(p,'wire',wire?1:0);}
- gl.clearColor(...sky,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.disable(gl.DEPTH_TEST);gl.bindVertexArray(skyVAO);gl.useProgram(skyP);common(skyP);u1(skyP,'cloudiness',cloudiness);gl.drawArrays(gl.TRIANGLES,0,3);
+ gl.clearColor(...sky,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.disable(gl.DEPTH_TEST);gl.bindVertexArray(skyVAO);gl.useProgram(skyP);common(skyP);u3(skyP,'eye',[cam.x,cam.y,cam.z]);u1(skyP,'cloudiness',cloudiness);gl.drawArrays(gl.TRIANGLES,0,3);
  gl.enable(gl.DEPTH_TEST);gl.bindVertexArray(meshVAO);gl.useProgram(meshP);common(meshP);u1(meshP,'farPlane',farPlane*1.3);u1(meshP,'fog',fog);
- const visible=[];for(let c of chunks.values()){let dx=(c.cx+.5)*C-cam.x,dz=(c.cz+.5)*C-cam.z;let ahead=dx*Math.sin(cam.yaw)+dz*Math.cos(cam.yaw),side=Math.abs(dx*b.right[0]+dz*b.right[2]);if(ahead < -C*.86 || side > (Math.max(ahead,0)+C)*w/h/1.42+C*.86)continue;visible.push(c);draw(c.land);draw(c.props);}if(!wire)for(let c of visible)draw(c.water,1);
+ const visible=[];for(let c of chunks.values()){let dx=(c.cx+.5)*C-cam.x,dz=(c.cz+.5)*C-cam.z;let ahead=dx*Math.sin(cam.yaw)+dz*Math.cos(cam.yaw),side=Math.abs(dx*b.right[0]+dz*b.right[2]);if(Math.abs(cam.pitch)<.65&&(ahead < -C*.86 || side > (Math.max(ahead,0)+C)*w/h/1.42+C*.86))continue;visible.push(c);draw(c.land);draw(c.props);}if(!wire)for(let c of visible)draw(c.water,1);
  dynamic(dyn,wildlife());draw(dyn);
  if(!wire&&(weather==='rain'||weather==='snow')){dynamic(particle,precipitation());gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);draw(particle,2,weather==='rain'?gl.LINES:gl.POINTS);gl.depthMask(true);gl.disable(gl.BLEND);}
 }
@@ -124,15 +136,26 @@ function drawMap(){if(!world)return;let can=$('map'),ctx=can.getContext('2d'),n=
 function updateSurvey(now){let v=world.sample(cam.x,cam.z),d=Math.round(((180-cam.yaw*180/Math.PI)%360+360)%360)%360,head=['N','NE','E','SE','S','SW','W','NW'][Math.round(d/45)%8]; // +Z is south
  $('compass').innerHTML='<span>·</span><strong>'+head+' '+String(d).padStart(3,'0')+'°</strong><span>·</span>';
  $('biome').textContent=v.biome;$('coords').textContent='X '+Math.round(cam.x)+' / Z '+Math.round(cam.z);$('elev').textContent=Math.round(v.h)+' m';$('temp').textContent=Math.round(v.temp*42-8)+' °C';$('wet').textContent=Math.round(v.wet*100)+'%';
- $('climate').textContent=weather[0].toUpperCase()+weather.slice(1);let a=0,p=0,f=0;for(let c of chunks.values()){a+=c.animals.filter(a=>a.energy>0&&Math.hypot(a.x-cam.x,a.z-cam.z)<250).length;for(let o of c.plants){p++;f+=o.food;}}
+ $('altitude').textContent=Math.round(cam.y)+' m';$('climate').textContent=weather[0].toUpperCase()+weather.slice(1);let a=0,p=0,f=0;for(let c of chunks.values()){a+=c.animals.filter(a=>a.energy>0&&Math.hypot(a.x-cam.x,a.z-cam.z)<250).length;for(let o of c.plants){p++;f+=o.food;}}
  $('animals').textContent=a;$('forage').textContent=p?Math.round(f/p*100)+'%':'N/A';$('chunks').textContent=chunks.size;$('fps').textContent=fps||'—';drawMap();}
 function timeLabel(){let mins=Math.floor(hour*60);$('hourtext').textContent=String(Math.floor(mins/60)).padStart(2,'0')+':'+String(mins%60).padStart(2,'0');}
 let last=performance.now(),previousCenter='';
 function frame(now){let dt=Math.min(.065,(now-last)/1000);last=now;frameCounter++;if(now-lastFps>1000){fps=Math.round(frameCounter*1000/(now-lastFps||1000));frameCounter=0;lastFps=now;}
- let speed=(flying?17:6)*(keys.has('shift')?3:1)*dt,b=basis(),x=0,z=0;if(keys.has('w')){x+=Math.sin(cam.yaw);z+=Math.cos(cam.yaw);}if(keys.has('s')){x-=Math.sin(cam.yaw);z-=Math.cos(cam.yaw);}if(keys.has('a')){x-=b.right[0];z-=b.right[2];}if(keys.has('d')){x+=b.right[0];z+=b.right[2];}
- let len=Math.hypot(x,z)||1;cam.x+=x/len*speed;cam.z+=z/len*speed;
- if(keys.has('arrowleft'))cam.yaw-=dt*1.35;if(keys.has('arrowright'))cam.yaw+=dt*1.35;if(keys.has('arrowup'))cam.pitch=W.clamp(cam.pitch+dt,-1.2,1.2);if(keys.has('arrowdown'))cam.pitch=W.clamp(cam.pitch-dt,-1.2,1.2);
- if(flying){if(keys.has('q'))alt=Math.max(3,alt-speed);if(keys.has('e'))alt=Math.min(140,alt+speed);}let target=Math.max(world.height(cam.x,cam.z),0)+(flying?alt:1.75);cam.y=W.mix(cam.y,target,Math.min(1,dt*4));
+ if($('helpdialog').open)resetMovement();
+ // Movement uses normalized 3D directions in Flight and horizontal directions in Walk.
+ if(keys.has('j'))cam.yaw-=dt*1.35;if(keys.has('l'))cam.yaw+=dt*1.35;
+ if(keys.has('i'))cam.pitch=W.clamp(cam.pitch+dt,-pitchLimit,pitchLimit);if(keys.has('k'))cam.pitch=W.clamp(cam.pitch-dt,-pitchLimit,pitchLimit);
+ cam.yaw=((cam.yaw+Math.PI)%(Math.PI*2)+Math.PI*2)%(Math.PI*2)-Math.PI;
+ const b=basis(), f=flying?b.forward:[Math.sin(cam.yaw),0,Math.cos(cam.yaw)], r=b.right;
+ const forward=Number(keys.has('w')||keys.has('arrowup'))-Number(keys.has('s')||keys.has('arrowdown'));
+ const side=Number(keys.has('d')||keys.has('arrowright'))-Number(keys.has('a')||keys.has('arrowleft'));
+ const vertical=flying?Number(keys.has('e')||keys.has('pageup'))-Number(keys.has('q')||keys.has('pagedown')):0;
+ let x=f[0]*forward+r[0]*side,y=f[1]*forward+vertical,z=f[2]*forward+r[2]*side;
+ const len=Math.hypot(x,y,z)||1,speed=movementSpeed()*(keys.has('shift')?4:1),travel=speed*dt;
+ // Accumulate every wheel event: no fixed travel distance; consume smoothly each frame.
+ function consume(v){return Math.sign(v)*Math.min(Math.abs(v),Math.max(45,speed*4)*dt);}
+ const wheel=consume(wheelTravel),strafe=consume(wheelStrafe);wheelTravel-=wheel;wheelStrafe-=strafe;
+ moveCamera(x/len*travel+f[0]*wheel+r[0]*strafe,y/len*travel+f[1]*wheel,z/len*travel+f[2]*wheel+r[2]*strafe);
  let center=Math.floor(cam.x/C)+':'+Math.floor(cam.z/C)+':'+$('distance').value;if(center!==previousCenter){previousCenter=center;updateChunks();}
  if(queued.length){let o=queued.shift();if(!chunks.has(o.k))chunks.set(o.k,buildChunk(o.a,o.b));}
  if(!paused){simTime+=dt;if($('cycle').checked){hour=(hour+dt*.025)%24;$('hour').value=hour;timeLabel();}stepFauna(dt);}
@@ -140,16 +163,23 @@ function frame(now){let dt=Math.min(.065,(now-last)/1000);last=now;frameCounter+
  if(now-lastUI>430){lastUI=now;updateSurvey(now);}requestAnimationFrame(frame);}
  $('generate').onclick=generate;$('random').onclick=()=>{let a=new Uint32Array(1);crypto.getRandomValues(a);$('seed').value=a[0];generate();};
  $('preset').onchange=()=>{};$('seed').addEventListener('keydown',e=>{if(e.key==='Enter')generate();});
- $('hour').oninput=()=>{hour=Number($('hour').value);timeLabel();};$('distance').oninput=()=>{$('disttext').textContent=Number($('distance').value)*C+' m';updateChunks();};
- $('fly').onclick=()=>{flying=!flying;$('fly').textContent=flying?'✦ Flight':'◈ Walk';$('fly').classList.toggle('active',flying);$('notice').textContent=flying?'Flight mode · Q and E adjust altitude':'Walk mode · follow the landscape';};
+ $('speed').oninput=speedLabel;$('hour').oninput=()=>{hour=Number($('hour').value);timeLabel();};$('distance').oninput=()=>{$('disttext').textContent=Number($('distance').value)*C+' m';updateChunks();};
+ $('fly').onclick=()=>{flying=!flying;resetMovement();moveCamera(0,0,0);speedLabel();$('fly').textContent=flying?'✦ Flight':'◈ Walk';$('fly').classList.toggle('active',flying);$('notice').textContent=flying?'Free flight · look and scroll in any direction':'Walk mode · follow the landscape';};
  $('pause').onclick=()=>{paused=!paused;$('pause').textContent=paused?'▶ Resume':'Ⅱ Pause';$('pause').classList.toggle('active',paused);$('notice').textContent=paused?'Ecology and time paused · exploration remains active':'Simulation resumed';};
- $('home').onclick=()=>{let s=world.spawn();cam.x=s.x;cam.z=s.z;cam.y=Math.max(s.y,0)+(flying?alt:1.75);cam.yaw=.18;cam.pitch=-.11;updateChunks();$('notice').textContent='Returned to survey origin';};
- $('help').onclick=()=>$('helpdialog').showModal();$('closehelp').onclick=()=>$('helpdialog').close();$('capture').onclick=()=>{let a=document.createElement('a');a.download='WYLDS_'+world.seed+'_'+Math.round(cam.x)+'_'+Math.round(cam.z)+'.png';a.href=canvas.toDataURL('image/png');a.click();};
+ $('home').onclick=()=>{let s=world.spawn();cam.x=s.x;cam.z=s.z;cam.y=Math.max(s.y,0)+(flying?18:1.75);cam.yaw=.18;cam.pitch=-.11;resetMovement();updateChunks();$('notice').textContent='Returned to survey origin';};
+ $('capture').onclick=()=>{let a=document.createElement('a');a.download='WYLDS_'+world.seed+'_'+Math.round(cam.x)+'_'+Math.round(cam.z)+'.png';a.href=canvas.toDataURL('image/png');a.click();};
  $('collapse').onclick=()=>{let s=$('settings');s.hidden=!s.hidden;$('collapse').textContent=s.hidden?'+':'−';};
- window.addEventListener('keydown',e=>{if(['INPUT','SELECT','TEXTAREA'].includes(document.activeElement.tagName)||$('helpdialog').open)return;let k=e.key.toLowerCase();if(['w','a','s','d','q','e','shift','arrowup','arrowdown','arrowleft','arrowright'].includes(k)){e.preventDefault();keys.add(k);}});
- window.addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()));window.addEventListener('blur',()=>keys.clear());
- let dragging=false,px=0,py=0;canvas.addEventListener('pointerdown',e=>{dragging=true;px=e.clientX;py=e.clientY;canvas.focus();canvas.setPointerCapture(e.pointerId);});canvas.addEventListener('pointermove',e=>{if(dragging){cam.yaw+=(e.clientX-px)*.006;cam.pitch=W.clamp(cam.pitch+(py-e.clientY)*.005,-1.2,1.2);px=e.clientX;py=e.clientY;}});canvas.addEventListener('pointerup',()=>dragging=false);canvas.addEventListener('pointercancel',()=>dragging=false);
+ window.addEventListener('keydown',e=>{if(['INPUT','SELECT','TEXTAREA'].includes(document.activeElement?.tagName)||$('helpdialog').open||e.ctrlKey||e.metaKey||e.altKey)return;let k=e.key.toLowerCase();if(['w','a','s','d','q','e','i','j','k','l','shift','arrowup','arrowdown','arrowleft','arrowright','pageup','pagedown'].includes(k)){e.preventDefault();keys.add(k);}});
+ window.addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()));
+ window.addEventListener('blur',resetMovement);window.addEventListener('wylds-help-open',resetMovement);
+ window.addEventListener('focusin',e=>{if(['INPUT','SELECT','TEXTAREA'].includes(e.target?.tagName))resetMovement();});
+ canvas.addEventListener('wheel',e=>{if(e.ctrlKey||$('helpdialog').open)return;e.preventDefault();canvas.focus({preventScroll:true});
+ const units=e.deltaMode===1?16:e.deltaMode===2?canvas.clientHeight:1;
+ const factor=movementSpeed()/17*.11*(e.shiftKey?4:1);
+ wheelTravel-=(e.deltaY||0)*units*factor;wheelStrafe+=(e.deltaX||0)*units*factor;
+ },{passive:false});
+ let dragging=false,px=0,py=0;canvas.addEventListener('pointerdown',e=>{dragging=true;px=e.clientX;py=e.clientY;canvas.focus();canvas.setPointerCapture(e.pointerId);});canvas.addEventListener('pointermove',e=>{if(dragging){cam.yaw+=(e.clientX-px)*.006;cam.pitch=W.clamp(cam.pitch+(py-e.clientY)*.005,-pitchLimit,pitchLimit);px=e.clientX;py=e.clientY;}});canvas.addEventListener('pointerup',()=>dragging=false);canvas.addEventListener('pointercancel',()=>dragging=false);canvas.addEventListener('lostpointercapture',()=>dragging=false);
  for(let el of document.querySelectorAll('[data-key]')){el.addEventListener('pointerdown',e=>{e.preventDefault();el.setPointerCapture(e.pointerId);keys.add(el.dataset.key);});for(let n of ['pointerup','pointercancel','lostpointercapture'])el.addEventListener(n,()=>keys.delete(el.dataset.key));}
  window.wyldsDebug={state:()=>({seed:world.seed,preset:world.preset,position:{...cam},chunks:chunks.size,weather,paused,flying,wire,simTime,glError:gl.getError()}),world:()=>world};
- generate();requestAnimationFrame(frame);
+ speedLabel();generate();requestAnimationFrame(frame);
 })();
