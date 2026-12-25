@@ -2,31 +2,6 @@
   "use strict";
   const byId = id => document.getElementById(id);
 
-  // Keep the full chapter tree available without pushing the article off small screens.
-  const chapters = byId("chapters");
-  const menu = byId("chaptersButton");
-  const compact = window.matchMedia("(max-width: 780px)");
-  function showChapters(open) {
-    chapters.hidden = !open;
-    menu.setAttribute("aria-expanded", String(open));
-  }
-  function layout() {
-    menu.hidden = !compact.matches;
-    showChapters(!compact.matches);
-  }
-  layout();
-  compact.addEventListener("change", layout);
-  menu.addEventListener("click", () => {
-    showChapters(chapters.hidden);
-    if (!chapters.hidden) byId("chapterSearch").focus();
-  });
-  chapters.addEventListener("keydown", event => {
-    if (event.key === "Escape" && compact.matches) {
-      showChapters(false);
-      menu.focus();
-    }
-  });
-
   // Construct an example with exactly r hits. Only the count matters for the odds.
   const line = [4, 6, 19, 23, 26, 34];
   const hitOrder = [19, 6, 34, 23, 4, 26];
