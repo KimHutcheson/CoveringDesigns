@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0179","number":179,"title":"Separate and ordered draws","section":"Pure Mathematics","depth":7,"previous":"the-bonus-ball--mathematical-foundations.html","next":"the-twelvefold-way.html"});

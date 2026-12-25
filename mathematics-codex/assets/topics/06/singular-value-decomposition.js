@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1600","number":1600,"title":"Singular value decomposition","section":"Pure Mathematics","depth":5,"previous":"jordan-normal-form.html","next":"inner-product-space.html"});

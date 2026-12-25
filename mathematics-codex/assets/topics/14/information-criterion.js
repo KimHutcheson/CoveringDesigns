@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3580","number":3580,"title":"Information criterion","section":"Applied Mathematics","depth":5,"previous":"bayesian-information-criterion.html","next":"statistical-decision-theory.html"});

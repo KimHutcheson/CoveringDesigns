@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3054","number":3054,"title":"Perfect set property","section":"Pure Mathematics","depth":5,"previous":"borel-equivalence-relation--descriptive-set-theory.html","next":"wadge-hierarchy.html"});

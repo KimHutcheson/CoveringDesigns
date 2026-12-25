@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3558","number":3558,"title":"Generalized Pareto distribution","section":"Applied Mathematics","depth":5,"previous":"generalized-extreme-value-distribution.html","next":"peaks-over-threshold.html"});

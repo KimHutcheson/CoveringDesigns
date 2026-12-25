@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3314","number":3314,"title":"Data Visualization","section":"Applied Mathematics","depth":5,"previous":"frequency-distributions.html","next":"exploratory-data-analysis.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0369","number":369,"title":"Combinatorial optimization","section":"Pure Mathematics","depth":5,"previous":"matroid-theory.html","next":"enumerative-combinatorics.html"});

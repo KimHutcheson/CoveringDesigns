@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0030","number":30,"title":"Exact certification","section":"Pure Mathematics","depth":8,"previous":"optimization-methods.html","next":"worked-examples-and-claims.html"});

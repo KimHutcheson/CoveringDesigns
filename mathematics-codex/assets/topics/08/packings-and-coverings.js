@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2123","number":2123,"title":"Packings And Coverings","section":"Pure Mathematics","depth":5,"previous":"helly-s-theorem--discrete-geometry.html","next":"sphere-packings.html"});

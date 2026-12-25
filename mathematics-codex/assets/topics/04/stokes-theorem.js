@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1203","number":1203,"title":"Stokes Theorem","section":"Pure Mathematics","depth":6,"previous":"green-theorem.html","next":"multivariable-calculus--analysis.html"});

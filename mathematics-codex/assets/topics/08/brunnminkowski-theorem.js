@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2142","number":2142,"title":"Brunn–Minkowski theorem","section":"Pure Mathematics","depth":5,"previous":"minkowski-sum.html","next":"caratheodory-s-theorem-convex-hull--convex-geometry.html"});

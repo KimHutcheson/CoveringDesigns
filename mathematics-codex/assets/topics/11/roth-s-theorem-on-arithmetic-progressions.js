@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2917","number":2917,"title":"Roth's theorem on arithmetic progressions","section":"Pure Mathematics","depth":5,"previous":"greentao-theorem.html","next":"additive-energy.html"});

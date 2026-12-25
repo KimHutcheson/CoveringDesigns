@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3183","number":3183,"title":"Lambda calculus and combinators","section":"Pure Mathematics","depth":4,"previous":"temporal-logic--nonclassical-logics.html","next":"lambda-calculus.html"});

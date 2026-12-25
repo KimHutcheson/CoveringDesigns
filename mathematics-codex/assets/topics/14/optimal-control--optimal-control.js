@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3729","number":3729,"title":"Optimal control","section":"Applied Mathematics","depth":4,"previous":"optimal-control.html","next":"pontryagin-s-maximum-principle.html"});

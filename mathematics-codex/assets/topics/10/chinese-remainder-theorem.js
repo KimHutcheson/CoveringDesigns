@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2658","number":2658,"title":"Chinese remainder theorem","section":"Pure Mathematics","depth":5,"previous":"modular-arithmetic.html","next":"euler-s-totient-function.html"});

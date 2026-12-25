@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0142","number":142,"title":"Probability of breaking even","section":"Pure Mathematics","depth":9,"previous":"chance-of-at-least-one-prize.html","next":"monte-carlo-engineering.html"});

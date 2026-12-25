@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1662","number":1662,"title":"Classification of finite simple groups","section":"Pure Mathematics","depth":5,"previous":"finite-group-theory.html","next":"solvable-group.html"});

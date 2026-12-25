@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0936","number":936,"title":"Wiener process","section":"Pure Mathematics","depth":5,"previous":"brownian-motion--probability.html","next":"brownian-motion--brownian-motion.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0395","number":395,"title":"Integer partition","section":"Pure Mathematics","depth":5,"previous":"rational-generating-function.html","next":"stirling-number.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0505","number":505,"title":"Linear hypergraph","section":"Pure Mathematics","depth":5,"previous":"erdoskorado-theorem.html","next":"hypergraph-regularity-lemma.html"});

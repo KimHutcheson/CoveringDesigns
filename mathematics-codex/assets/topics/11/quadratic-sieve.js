@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2889","number":2889,"title":"Quadratic sieve","section":"Pure Mathematics","depth":5,"previous":"integer-factorization.html","next":"general-number-field-sieve.html"});

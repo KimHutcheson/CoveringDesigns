@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1886","number":1886,"title":"Boolean algebra (structure)","section":"Pure Mathematics","depth":5,"previous":"lattice-order.html","next":"distributive-lattice--order-and-lattice-theory.html"});

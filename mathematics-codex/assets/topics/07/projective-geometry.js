@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1961","number":1961,"title":"Projective geometry","section":"Pure Mathematics","depth":4,"previous":"desargues-theorem.html","next":"projective-geometry--projective-geometry.html"});

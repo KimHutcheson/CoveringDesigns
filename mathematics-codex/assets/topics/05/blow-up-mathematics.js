@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1466","number":1466,"title":"Blow-up (mathematics)","section":"Pure Mathematics","depth":5,"previous":"free-boundary-problem.html","next":"calculus-of-variations.html"});

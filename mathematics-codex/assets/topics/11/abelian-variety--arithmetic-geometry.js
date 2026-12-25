@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2767","number":2767,"title":"Abelian variety","section":"Pure Mathematics","depth":5,"previous":"height-function--arithmetic-geometry.html","next":"rational-points.html"});

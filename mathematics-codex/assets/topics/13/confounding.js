@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3424","number":3424,"title":"Confounding","section":"Applied Mathematics","depth":6,"previous":"causal-inference--causal-inference.html","next":"potential-outcomes.html"});

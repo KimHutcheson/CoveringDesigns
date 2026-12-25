@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2280","number":2280,"title":"Heegaard splitting","section":"Pure Mathematics","depth":5,"previous":"geometrization-conjecture.html","next":"thurston-geometrization-conjecture.html"});

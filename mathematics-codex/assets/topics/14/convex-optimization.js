@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3671","number":3671,"title":"Convex optimization","section":"Applied Mathematics","depth":4,"previous":"duality-optimization.html","next":"convex-function--convex-optimization.html"});

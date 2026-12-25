@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2350","number":2350,"title":"Connectedness and dimension","section":"Pure Mathematics","depth":4,"previous":"stonecech-compactification.html","next":"connected-space.html"});

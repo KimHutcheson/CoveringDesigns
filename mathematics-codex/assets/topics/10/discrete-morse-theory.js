@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2611","number":2611,"title":"Discrete Morse theory","section":"Pure Mathematics","depth":5,"previous":"alpha-complex.html","next":"persistent-homology--computational-topology.html"});

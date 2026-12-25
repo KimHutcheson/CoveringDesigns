@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0239","number":239,"title":"Constraint programming","section":"Pure Mathematics","depth":8,"previous":"branch-and-bound--search-and-optimization.html","next":"cp-sat--search-and-optimization.html"});

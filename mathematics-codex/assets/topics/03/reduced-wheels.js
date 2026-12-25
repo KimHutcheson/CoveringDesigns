@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0782","number":782,"title":"Reduced Wheels","section":"Pure Mathematics","depth":6,"previous":"conditional-match-coverage.html","next":"geometric-combinatorics.html"});

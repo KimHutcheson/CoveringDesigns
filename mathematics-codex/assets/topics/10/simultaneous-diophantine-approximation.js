@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2747","number":2747,"title":"Simultaneous Diophantine approximation","section":"Pure Mathematics","depth":5,"previous":"khintchine-s-theorem.html","next":"markov-spectrum.html"});

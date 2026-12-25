@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2026","number":2026,"title":"Sectional curvature","section":"Pure Mathematics","depth":6,"previous":"hopfrinow-theorem--geodesic.html","next":"ricci-curvature--riemannian-manifold.html"});

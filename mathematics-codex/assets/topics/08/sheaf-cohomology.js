@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2074","number":2074,"title":"Sheaf cohomology","section":"Pure Mathematics","depth":5,"previous":"divisor-algebraic-geometry.html","next":"intersection-theory.html"});

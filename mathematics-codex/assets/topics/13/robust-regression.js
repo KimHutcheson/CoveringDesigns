@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3372","number":3372,"title":"Robust regression","section":"Applied Mathematics","depth":5,"previous":"nonlinear-regression.html","next":"nonparametric-statistics.html"});

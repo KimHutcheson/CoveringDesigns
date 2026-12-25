@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1128","number":1128,"title":"Recurrence And Transience","section":"Pure Mathematics","depth":5,"previous":"simple-random-walks.html","next":"random-walks-on-graphs.html"});

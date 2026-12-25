@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0944","number":944,"title":"Donsker's theorem","section":"Pure Mathematics","depth":5,"previous":"stopping-time--brownian-motion.html","next":"fractional-brownian-motion.html"});

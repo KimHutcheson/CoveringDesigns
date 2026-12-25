@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0855","number":855,"title":"Limit theorems","section":"Pure Mathematics","depth":4,"previous":"multivariate-normal-distribution.html","next":"law-of-large-numbers.html"});

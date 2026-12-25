@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1306","number":1306,"title":"Laurent series","section":"Pure Mathematics","depth":5,"previous":"residue-theorem--complex-analysis.html","next":"analytic-continuation.html"});

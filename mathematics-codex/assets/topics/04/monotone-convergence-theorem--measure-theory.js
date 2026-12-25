@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1239","number":1239,"title":"Monotone convergence theorem","section":"Pure Mathematics","depth":5,"previous":"measurable-function--measure-theory.html","next":"dominated-convergence-theorem--measure-theory.html"});

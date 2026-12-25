@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1269","number":1269,"title":"Uniform boundedness principle","section":"Pure Mathematics","depth":5,"previous":"open-mapping-theorem-functional-analysis.html","next":"weak-topology.html"});

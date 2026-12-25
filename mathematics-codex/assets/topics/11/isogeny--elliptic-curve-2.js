@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2777","number":2777,"title":"Isogeny","section":"Pure Mathematics","depth":6,"previous":"mordellweil-theorem--elliptic-curve-2.html","next":"torsion-point--elliptic-curve-2.html"});

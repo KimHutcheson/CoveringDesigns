@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3147","number":3147,"title":"Category logic and toposes","section":"Pure Mathematics","depth":4,"previous":"proof-by-construction.html","next":"categorical-logic.html"});

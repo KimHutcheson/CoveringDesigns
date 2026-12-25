@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0748","number":748,"title":"Configuration model","section":"Pure Mathematics","depth":5,"previous":"random-geometric-graph.html","next":"coupon-collector-s-problem.html"});

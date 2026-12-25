@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3801","number":3801,"title":"Strain (mechanics)","section":"Applied Mathematics","depth":4,"previous":"stress-mechanics.html","next":"constitutive-equation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3068","number":3068,"title":"Boolean-valued model","section":"Pure Mathematics","depth":5,"previous":"independence-mathematical-logic.html","next":"proper-forcing.html"});

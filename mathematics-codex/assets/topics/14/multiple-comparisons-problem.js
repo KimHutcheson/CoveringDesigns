@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3514","number":3514,"title":"Multiple comparisons problem","section":"Applied Mathematics","depth":5,"previous":"regularization-mathematics.html","next":"false-discovery-rate.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1715","number":1715,"title":"Hilbert's basis theorem","section":"Pure Mathematics","depth":5,"previous":"completion-ring-theory.html","next":"grobner-basis.html"});

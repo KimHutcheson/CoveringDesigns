@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3228","number":3228,"title":"Formal Axiom Systems","section":"Pure Mathematics","depth":5,"previous":"philosophy-of-mathematics.html","next":"consistency-and-completeness.html"});

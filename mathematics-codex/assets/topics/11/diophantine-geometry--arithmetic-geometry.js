@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2762","number":2762,"title":"Diophantine geometry","section":"Pure Mathematics","depth":5,"previous":"hasse-principle.html","next":"arithmetic-surface--arithmetic-geometry.html"});

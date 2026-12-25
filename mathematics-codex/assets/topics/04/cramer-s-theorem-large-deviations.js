@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1021","number":1021,"title":"Cramér's theorem (large deviations)","section":"Pure Mathematics","depth":5,"previous":"large-deviations-theory--large-deviations.html","next":"sanov-s-theorem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0631","number":631,"title":"Ramsey theory","section":"Pure Mathematics","depth":6,"previous":"ramsey-number--ramsey-s-theorem.html","next":"parisharrington-theorem--ramsey-s-theorem.html"});

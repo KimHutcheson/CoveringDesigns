@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1458","number":1458,"title":"Conservation law","section":"Pure Mathematics","depth":5,"previous":"nonlinear-partial-differential-equation.html","next":"shock-wave--nonlinear-pdes.html"});

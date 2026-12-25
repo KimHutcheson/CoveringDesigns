@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1082","number":1082,"title":"Maximum entropy principle","section":"Pure Mathematics","depth":5,"previous":"shannon-s-source-coding-theorem.html","next":"ratedistortion-theory.html"});

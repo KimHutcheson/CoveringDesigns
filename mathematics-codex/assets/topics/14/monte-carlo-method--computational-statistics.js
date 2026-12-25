@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3542","number":3542,"title":"Monte Carlo method","section":"Applied Mathematics","depth":5,"previous":"jackknife-resampling.html","next":"importance-sampling--monte-carlo-method.html"});

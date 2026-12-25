@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3659","number":3659,"title":"Reproducible research","section":"Applied Mathematics","depth":4,"previous":"computational-mathematics.html","next":"finite-element-methods.html"});

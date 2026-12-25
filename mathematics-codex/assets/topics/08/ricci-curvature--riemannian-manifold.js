@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2027","number":2027,"title":"Ricci curvature","section":"Pure Mathematics","depth":6,"previous":"sectional-curvature--riemannian-manifold.html","next":"riemannian-metric--riemannian-geometry.html"});

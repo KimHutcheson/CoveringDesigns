@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0190","number":190,"title":"Powerball: one from fourteen","section":"Pure Mathematics","depth":8,"previous":"bonus-ball-one-from-thirty-four.html","next":"ordered-strike-permutations.html"});

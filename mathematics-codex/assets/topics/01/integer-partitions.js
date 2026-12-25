@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0410","number":410,"title":"Integer Partitions","section":"Pure Mathematics","depth":5,"previous":"exponential-generating-functions.html","next":"bijection-methods.html"});

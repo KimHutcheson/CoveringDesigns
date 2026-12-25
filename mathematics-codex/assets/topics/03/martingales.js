@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0930","number":930,"title":"Martingales","section":"Pure Mathematics","depth":5,"previous":"local-martingale--martingale-theory.html","next":"stopping-times.html"});

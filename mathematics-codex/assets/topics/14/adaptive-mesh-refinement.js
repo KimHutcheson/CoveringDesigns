@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3645","number":3645,"title":"Adaptive mesh refinement","section":"Applied Mathematics","depth":4,"previous":"method-of-lines.html","next":"courantfriedrichslewy-condition.html"});

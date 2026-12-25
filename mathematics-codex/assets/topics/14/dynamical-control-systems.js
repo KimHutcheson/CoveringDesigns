@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3750","number":3750,"title":"Dynamical Control Systems","section":"Applied Mathematics","depth":4,"previous":"robust-control.html","next":"optimal-control--control-theory.html"});

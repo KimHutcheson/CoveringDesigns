@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3920","number":3920,"title":"Game theory and decision science","section":"Applied Mathematics","depth":3,"previous":"radon-transform--inverse-problems-and-imaging.html","next":"game-theory.html"});

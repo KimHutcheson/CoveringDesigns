@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3391","number":3391,"title":"Factor analysis","section":"Applied Mathematics","depth":5,"previous":"principal-component-analysis.html","next":"canonical-correlation.html"});

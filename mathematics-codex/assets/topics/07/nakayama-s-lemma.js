@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1761","number":1761,"title":"Nakayama's lemma","section":"Pure Mathematics","depth":5,"previous":"tensor-product-of-modules.html","next":"structure-theorem-for-finitely-generated-modules-over-a-principal-ideal-domain.html"});

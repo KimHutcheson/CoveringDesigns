@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3118","number":3118,"title":"Simply typed lambda calculus","section":"Pure Mathematics","depth":5,"previous":"type-theory--type-theory.html","next":"dependent-type.html"});

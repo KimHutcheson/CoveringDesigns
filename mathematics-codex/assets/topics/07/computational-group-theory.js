@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1902","number":1902,"title":"Computational group theory","section":"Pure Mathematics","depth":5,"previous":"elimination-theory.html","next":"toddcoxeter-algorithm.html"});

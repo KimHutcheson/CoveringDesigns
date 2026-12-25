@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0408","number":408,"title":"Ordinary Generating Functions","section":"Pure Mathematics","depth":6,"previous":"generating-functions--enumerative-combinatorics.html","next":"exponential-generating-functions.html"});

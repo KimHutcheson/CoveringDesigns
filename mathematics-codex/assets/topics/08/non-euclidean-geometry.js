@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2193","number":2193,"title":"Non-Euclidean geometry","section":"Pure Mathematics","depth":4,"previous":"desarguesian-plane--finite-geometry.html","next":"hyperbolic-geometry.html"});

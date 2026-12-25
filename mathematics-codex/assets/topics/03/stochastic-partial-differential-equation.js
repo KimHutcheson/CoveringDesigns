@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0973","number":973,"title":"Stochastic partial differential equation","section":"Pure Mathematics","depth":5,"previous":"backward-stochastic-differential-equation.html","next":"stochastic-heat-equation.html"});

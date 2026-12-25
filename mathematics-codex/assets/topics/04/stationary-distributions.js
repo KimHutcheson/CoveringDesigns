@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1113","number":1113,"title":"Stationary Distributions","section":"Pure Mathematics","depth":5,"previous":"transition-kernels.html","next":"ergodic-markov-processes.html"});

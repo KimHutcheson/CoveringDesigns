@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3050","number":3050,"title":"Analytic set","section":"Pure Mathematics","depth":5,"previous":"projective-hierarchy--descriptive-set-theory.html","next":"polish-space--descriptive-set-theory.html"});

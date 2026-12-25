@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2931","number":2931,"title":"Integer factorization","section":"Pure Mathematics","depth":5,"previous":"primality-test--cryptographic-number-theory.html","next":"quadratic-residuosity-problem.html"});

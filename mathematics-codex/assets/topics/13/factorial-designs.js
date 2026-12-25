@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3460","number":3460,"title":"Factorial Designs","section":"Applied Mathematics","depth":5,"previous":"split-plot-design.html","next":"block-designs-in-experiments.html"});

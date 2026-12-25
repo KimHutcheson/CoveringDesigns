@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1205","number":1205,"title":"Partial derivative","section":"Pure Mathematics","depth":5,"previous":"multivariable-calculus--analysis.html","next":"gradient.html"});

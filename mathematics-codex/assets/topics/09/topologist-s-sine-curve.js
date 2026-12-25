@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2360","number":2360,"title":"Topologist's sine curve","section":"Pure Mathematics","depth":5,"previous":"continuum-topology.html","next":"algebraic-topology.html"});

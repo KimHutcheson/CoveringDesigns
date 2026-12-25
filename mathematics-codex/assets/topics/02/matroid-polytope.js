@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0618","number":618,"title":"Matroid polytope","section":"Pure Mathematics","depth":5,"previous":"matroid-intersection--matroid-theory.html","next":"oriented-matroid.html"});

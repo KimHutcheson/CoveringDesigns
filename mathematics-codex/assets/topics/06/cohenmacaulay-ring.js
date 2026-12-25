@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1713","number":1713,"title":"Cohen–Macaulay ring","section":"Pure Mathematics","depth":5,"previous":"regular-local-ring.html","next":"completion-ring-theory.html"});

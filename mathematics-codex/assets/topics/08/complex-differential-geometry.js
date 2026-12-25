@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2106","number":2106,"title":"Complex differential geometry","section":"Pure Mathematics","depth":5,"previous":"hermitian-manifold.html","next":"dolbeault-cohomology--complex-geometry.html"});

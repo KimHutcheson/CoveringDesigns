@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0274","number":274,"title":"Comparison metrics","section":"Pure Mathematics","depth":7,"previous":"computational-complexity--probability-statistics-and-evaluation.html","next":"probability-of-at-least-one-prize.html"});

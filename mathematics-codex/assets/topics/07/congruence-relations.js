@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1881","number":1881,"title":"Congruence Relations","section":"Pure Mathematics","depth":5,"previous":"free-algebras.html","next":"lattices-and-ordered-algebras.html"});

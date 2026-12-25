@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3427","number":3427,"title":"Randomized controlled trial","section":"Applied Mathematics","depth":6,"previous":"instrumental-variable.html","next":"back-door-criterion.html"});

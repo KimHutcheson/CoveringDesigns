@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2601","number":2601,"title":"Locale (mathematics)","section":"Pure Mathematics","depth":5,"previous":"sheaf-mathematics--categorical-topology.html","next":"pointless-topology.html"});

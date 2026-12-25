@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2011","number":2011,"title":"Levi-Civita connection","section":"Pure Mathematics","depth":6,"previous":"riemannian-metric.html","next":"riemann-curvature-tensor.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0786","number":786,"title":"Projective Planes","section":"Pure Mathematics","depth":6,"previous":"finite-geometries--geometric-combinatorics.html","next":"affine-planes--finite-geometries.html"});

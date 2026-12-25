@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3648","number":3648,"title":"Discontinuous Galerkin method","section":"Applied Mathematics","depth":4,"previous":"multigrid-method.html","next":"scientific-computing.html"});

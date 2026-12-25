@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3853","number":3853,"title":"Mathematical biology","section":"Applied Mathematics","depth":4,"previous":"mathematical-biology.html","next":"population-dynamics.html"});

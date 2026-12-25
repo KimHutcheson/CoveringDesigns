@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2929","number":2929,"title":"Modular exponentiation","section":"Pure Mathematics","depth":5,"previous":"discrete-logarithm--cryptographic-number-theory.html","next":"primality-test--cryptographic-number-theory.html"});

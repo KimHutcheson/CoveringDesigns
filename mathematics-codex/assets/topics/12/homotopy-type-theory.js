@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3123","number":3123,"title":"Homotopy type theory","section":"Pure Mathematics","depth":6,"previous":"curryhoward-correspondence.html","next":"proof-assistant.html"});

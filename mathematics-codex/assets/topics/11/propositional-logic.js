@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2971","number":2971,"title":"Propositional logic","section":"Pure Mathematics","depth":4,"previous":"mathematical-logic.html","next":"propositional-calculus.html"});

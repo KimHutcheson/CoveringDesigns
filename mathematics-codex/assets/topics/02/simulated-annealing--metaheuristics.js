@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0699","number":699,"title":"Simulated Annealing","section":"Pure Mathematics","depth":6,"previous":"metaheuristics.html","next":"tabu-search--metaheuristics.html"});

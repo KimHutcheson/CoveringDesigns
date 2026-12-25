@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1967","number":1967,"title":"Cross-ratio","section":"Pure Mathematics","depth":5,"previous":"projective-transformation.html","next":"duality-projective-geometry.html"});

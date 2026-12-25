@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1905","number":1905,"title":"Computer Algebra Systems","section":"Pure Mathematics","depth":5,"previous":"computational-commutative-algebra.html","next":"groebner-bases.html"});

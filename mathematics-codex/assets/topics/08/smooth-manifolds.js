@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2001","number":2001,"title":"Smooth Manifolds","section":"Pure Mathematics","depth":5,"previous":"differential-geometry-of-curves.html","next":"tangent-and-cotangent-bundles.html"});

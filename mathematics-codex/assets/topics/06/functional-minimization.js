@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1564","number":1564,"title":"Functional Minimization","section":"Pure Mathematics","depth":5,"previous":"euler-lagrange-equations.html","next":"convex-analysis.html"});

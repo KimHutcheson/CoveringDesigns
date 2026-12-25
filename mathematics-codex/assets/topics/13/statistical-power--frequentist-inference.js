@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3329","number":3329,"title":"Statistical power","section":"Applied Mathematics","depth":5,"previous":"confidence-interval.html","next":"type-i-and-type-ii-errors--frequentist-inference.html"});

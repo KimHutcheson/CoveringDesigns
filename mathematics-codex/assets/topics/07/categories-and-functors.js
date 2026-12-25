@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1805","number":1805,"title":"Categories And Functors","section":"Pure Mathematics","depth":5,"previous":"higher-category-theory.html","next":"natural-transformations.html"});

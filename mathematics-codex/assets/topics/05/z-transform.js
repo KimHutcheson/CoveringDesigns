@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1364","number":1364,"title":"Z-transform","section":"Pure Mathematics","depth":5,"previous":"discrete-fourier-transform--fourier-transform.html","next":"mellin-transform.html"});

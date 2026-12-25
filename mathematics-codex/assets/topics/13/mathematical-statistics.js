@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3290","number":3290,"title":"Mathematical statistics","section":"Applied Mathematics","depth":5,"previous":"statistical-foundations.html","next":"statistical-model.html"});

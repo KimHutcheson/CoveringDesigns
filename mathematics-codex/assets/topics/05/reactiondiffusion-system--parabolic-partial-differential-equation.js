@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1427","number":1427,"title":"Reaction–diffusion system","section":"Pure Mathematics","depth":6,"previous":"parabolic-regularity--parabolic-partial-differential-equation.html","next":"hyperbolic-partial-differential-equation--partial-differential-equations.html"});

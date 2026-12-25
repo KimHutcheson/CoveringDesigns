@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0197","number":197,"title":"Sample space","section":"Pure Mathematics","depth":7,"previous":"mathematical-foundations--the-lottery-coverage-problems.html","next":"match-geometry.html"});

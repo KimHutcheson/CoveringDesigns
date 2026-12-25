@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1565","number":1565,"title":"Convex Analysis","section":"Pure Mathematics","depth":5,"previous":"functional-minimization.html","next":"optimal-control-connections.html"});

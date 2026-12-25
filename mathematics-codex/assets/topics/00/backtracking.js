@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0243","number":243,"title":"Backtracking","section":"Pure Mathematics","depth":8,"previous":"depth-first-search--search-and-optimization.html","next":"simulated-annealing--search-and-optimization.html"});

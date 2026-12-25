@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2586","number":2586,"title":"Stable homotopy category","section":"Pure Mathematics","depth":5,"previous":"homological-and-stable-topology.html","next":"spectrum-algebraic-topology.html"});

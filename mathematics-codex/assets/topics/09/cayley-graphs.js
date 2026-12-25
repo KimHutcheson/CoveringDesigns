@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2309","number":2309,"title":"Cayley Graphs","section":"Pure Mathematics","depth":5,"previous":"geometric-group-theory--geometry.html","next":"group-actions-on-spaces.html"});

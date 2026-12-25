@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1684","number":1684,"title":"Peter–Weyl theorem","section":"Pure Mathematics","depth":5,"previous":"tensor-representation.html","next":"group-representations.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2841","number":2841,"title":"Global class field theory","section":"Pure Mathematics","depth":5,"previous":"local-class-field-theory.html","next":"artin-reciprocity.html"});

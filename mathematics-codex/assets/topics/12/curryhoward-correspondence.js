@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3122","number":3122,"title":"Curry–Howard correspondence","section":"Pure Mathematics","depth":6,"previous":"dependent-sum-type.html","next":"homotopy-type-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0295","number":295,"title":"Randomness versus prediction","section":"Pure Mathematics","depth":8,"previous":"hot-and-cold-numbers.html","next":"software-and-interactive-laboratories.html"});

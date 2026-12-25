@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3298","number":3298,"title":"Interval estimation","section":"Applied Mathematics","depth":5,"previous":"point-estimation.html","next":"statistical-inference.html"});

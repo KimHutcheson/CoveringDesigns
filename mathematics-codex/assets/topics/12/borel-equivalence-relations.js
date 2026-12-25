@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3060","number":3060,"title":"Borel Equivalence Relations","section":"Pure Mathematics","depth":5,"previous":"analytic-sets.html","next":"forcing-and-independence.html"});

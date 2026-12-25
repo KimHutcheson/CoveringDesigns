@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3631","number":3631,"title":"Singular value decomposition","section":"Applied Mathematics","depth":4,"previous":"power-iteration.html","next":"numerical-pdes.html"});

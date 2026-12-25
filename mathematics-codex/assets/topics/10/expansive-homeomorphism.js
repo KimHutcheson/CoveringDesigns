@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2559","number":2559,"title":"Expansive homeomorphism","section":"Pure Mathematics","depth":5,"previous":"subshift-of-finite-type.html","next":"equicontinuity.html"});

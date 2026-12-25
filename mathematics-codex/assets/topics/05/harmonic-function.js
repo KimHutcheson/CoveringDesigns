@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1344","number":1344,"title":"Harmonic function","section":"Pure Mathematics","depth":5,"previous":"discrete-fourier-transform.html","next":"fourier-inversion-theorem--harmonic-analysis.html"});

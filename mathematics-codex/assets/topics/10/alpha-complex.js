@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2610","number":2610,"title":"Alpha complex","section":"Pure Mathematics","depth":5,"previous":"simplicial-complex--computational-topology.html","next":"discrete-morse-theory.html"});

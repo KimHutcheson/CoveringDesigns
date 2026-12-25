@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3700","number":3700,"title":"Combinatorial optimization","section":"Applied Mathematics","depth":5,"previous":"local-search-optimization.html","next":"genetic-algorithm.html"});

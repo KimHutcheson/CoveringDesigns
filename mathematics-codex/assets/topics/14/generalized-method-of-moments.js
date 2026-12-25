@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3575","number":3575,"title":"Generalized method of moments","section":"Applied Mathematics","depth":5,"previous":"vector-autoregression--econometrics.html","next":"regression-discontinuity-design--econometrics.html"});

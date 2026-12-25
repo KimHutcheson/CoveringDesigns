@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2866","number":2866,"title":"Cauchy–Davenport theorem","section":"Pure Mathematics","depth":5,"previous":"schnirelmann-density.html","next":"freiman-s-theorem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3540","number":3540,"title":"Bootstrap (statistics)","section":"Applied Mathematics","depth":5,"previous":"computational-statistics--computational-statistics.html","next":"jackknife-resampling.html"});

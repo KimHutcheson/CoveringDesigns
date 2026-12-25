@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3121","number":3121,"title":"Dependent sum type","section":"Pure Mathematics","depth":6,"previous":"dependent-product-type.html","next":"curryhoward-correspondence.html"});

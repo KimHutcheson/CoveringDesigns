@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0146","number":146,"title":"Parallel simulation","section":"Pure Mathematics","depth":9,"previous":"random-sampling-without-replacement.html","next":"multithreading.html"});

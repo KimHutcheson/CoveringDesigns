@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3934","number":3934,"title":"Nonlinear Optimization","section":"Applied Mathematics","depth":4,"previous":"integer-programming--mathematical-optimization.html","next":"convex-optimization--mathematical-optimization.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1914","number":1914,"title":"Modules","section":"Pure Mathematics","depth":5,"previous":"ideals-and-quotient-rings.html","next":"free-and-projective-modules.html"});

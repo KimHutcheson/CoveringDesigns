@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1416","number":1416,"title":"Poisson's equation","section":"Pure Mathematics","depth":6,"previous":"laplace-s-equation--elliptic-partial-differential-equation.html","next":"maximum-principle--elliptic-partial-differential-equation.html"});

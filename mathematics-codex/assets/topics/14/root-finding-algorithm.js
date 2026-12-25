@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3611","number":3611,"title":"Root-finding algorithm","section":"Applied Mathematics","depth":4,"previous":"numerical-differentiation.html","next":"newton-s-method.html"});

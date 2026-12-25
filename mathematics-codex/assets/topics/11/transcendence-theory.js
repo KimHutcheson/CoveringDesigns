@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2902","number":2902,"title":"Transcendence theory","section":"Pure Mathematics","depth":4,"previous":"diophantine-algorithms.html","next":"transcendental-number--transcendence-theory.html"});

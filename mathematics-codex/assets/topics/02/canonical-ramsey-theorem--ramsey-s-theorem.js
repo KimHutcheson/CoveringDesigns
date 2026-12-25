@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0633","number":633,"title":"Canonical Ramsey theorem","section":"Pure Mathematics","depth":6,"previous":"parisharrington-theorem--ramsey-s-theorem.html","next":"ramsey-number--ramsey-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1438","number":1438,"title":"Navier–Stokes equations","section":"Pure Mathematics","depth":5,"previous":"laplace-s-equation--partial-differential-equations.html","next":"weak-solution--partial-differential-equations.html"});

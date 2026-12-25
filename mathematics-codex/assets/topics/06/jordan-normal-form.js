@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1599","number":1599,"title":"Jordan normal form","section":"Pure Mathematics","depth":5,"previous":"rank-linear-algebra.html","next":"singular-value-decomposition.html"});

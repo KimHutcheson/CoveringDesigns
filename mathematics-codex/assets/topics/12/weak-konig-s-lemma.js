@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3241","number":3241,"title":"Weak König's lemma","section":"Pure Mathematics","depth":5,"previous":"konig-s-lemma.html","next":"big-five-subsystems-of-second-order-arithmetic.html"});

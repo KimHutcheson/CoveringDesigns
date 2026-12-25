@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0758","number":758,"title":"Geometric transversal","section":"Pure Mathematics","depth":5,"previous":"helly-s-theorem.html","next":"incidence-geometry--extremal-set-theory-and-geometry.html"});

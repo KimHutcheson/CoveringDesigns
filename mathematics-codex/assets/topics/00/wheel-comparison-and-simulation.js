@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0120","number":120,"title":"Wheel comparison and simulation","section":"Pure Mathematics","depth":7,"previous":"proof-of-minimality.html","next":"probability.html"});

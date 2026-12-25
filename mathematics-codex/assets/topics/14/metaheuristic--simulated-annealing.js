@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3698","number":3698,"title":"Metaheuristic","section":"Applied Mathematics","depth":5,"previous":"global-optimization--simulated-annealing.html","next":"local-search-optimization.html"});

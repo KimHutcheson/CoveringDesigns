@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3998","number":3998,"title":"Mathematical Communication","section":"History And Education","depth":3,"previous":"educational-technology.html","next":"expository-mathematics.html"});

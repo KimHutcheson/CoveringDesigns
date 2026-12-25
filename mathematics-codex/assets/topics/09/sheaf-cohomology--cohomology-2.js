@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2410","number":2410,"title":"Sheaf cohomology","section":"Pure Mathematics","depth":6,"previous":"universal-coefficient-theorem--cohomology.html","next":"de-rham-cohomology--cohomology.html"});

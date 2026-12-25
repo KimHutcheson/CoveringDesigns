@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3458","number":3458,"title":"Plackett–Burman design","section":"Applied Mathematics","depth":5,"previous":"optimal-design--experimental-design.html","next":"split-plot-design.html"});

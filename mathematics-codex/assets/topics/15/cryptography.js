@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3954","number":3954,"title":"Cryptography","section":"Applied Mathematics","depth":4,"previous":"communication-networks.html","next":"theoretical-computer-science.html"});

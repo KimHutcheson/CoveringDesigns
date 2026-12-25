@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1562","number":1562,"title":"Calculus Of Variations","section":"Pure Mathematics","depth":5,"previous":"variational-analysis.html","next":"euler-lagrange-equations.html"});

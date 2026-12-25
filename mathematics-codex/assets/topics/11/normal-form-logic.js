@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2976","number":2976,"title":"Normal form (logic)","section":"Pure Mathematics","depth":5,"previous":"tautology-logic.html","next":"boolean-satisfiability-problem.html"});

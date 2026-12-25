@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3999","number":3999,"title":"Expository Mathematics","section":"History And Education","depth":4,"previous":"mathematical-communication.html","next":"mathematical-writing.html"});

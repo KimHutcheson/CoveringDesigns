@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3216","number":3216,"title":"Gödel's incompleteness theorems","section":"Pure Mathematics","depth":5,"previous":"axiomatic-system.html","next":"godel-numbering.html"});

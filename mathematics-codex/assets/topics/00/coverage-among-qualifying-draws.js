@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0059","number":59,"title":"Coverage among qualifying draws","section":"Pure Mathematics","depth":9,"previous":"if-x-then-y.html","next":"conditional-probability.html"});

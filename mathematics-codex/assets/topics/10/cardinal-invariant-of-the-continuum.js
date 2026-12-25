@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2522","number":2522,"title":"Cardinal invariant of the continuum","section":"Pure Mathematics","depth":5,"previous":"martin-s-axiom.html","next":"stationary-set.html"});

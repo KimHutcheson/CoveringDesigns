@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1488","number":1488,"title":"Weak derivative","section":"Pure Mathematics","depth":6,"previous":"sobolev-space--distribution-theory.html","next":"sobolev-embedding-theorem--sobolev-space.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3073","number":3073,"title":"Large cardinal","section":"Pure Mathematics","depth":5,"previous":"large-cardinals--mathematical-logic.html","next":"inaccessible-cardinal.html"});

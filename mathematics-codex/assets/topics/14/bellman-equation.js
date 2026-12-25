@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3732","number":3732,"title":"Bellman equation","section":"Applied Mathematics","depth":4,"previous":"dynamic-programming.html","next":"linearquadratic-regulator.html"});

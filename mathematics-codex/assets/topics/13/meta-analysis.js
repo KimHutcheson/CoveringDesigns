@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3485","number":3485,"title":"Meta-analysis","section":"Applied Mathematics","depth":5,"previous":"cohort-study.html","next":"survival-and-reliability-analysis.html"});

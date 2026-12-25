@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0827","number":827,"title":"Probability measure","section":"Pure Mathematics","depth":5,"previous":"event-probability-theory--probability-foundations.html","next":"conditional-probability--probability-foundations.html"});

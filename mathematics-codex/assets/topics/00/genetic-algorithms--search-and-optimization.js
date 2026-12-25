@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0246","number":246,"title":"Genetic algorithms","section":"Pure Mathematics","depth":8,"previous":"tabu-search--search-and-optimization.html","next":"particle-swarm-optimization--search-and-optimization.html"});

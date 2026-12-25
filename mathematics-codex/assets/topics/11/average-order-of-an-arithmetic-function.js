@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2885","number":2885,"title":"Average order of an arithmetic function","section":"Pure Mathematics","depth":5,"previous":"dirichlet-series--multiplicative-number-theory.html","next":"liouville-function.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1912","number":1912,"title":"Associative Rings","section":"Pure Mathematics","depth":5,"previous":"ring-and-module-theory.html","next":"ideals-and-quotient-rings.html"});

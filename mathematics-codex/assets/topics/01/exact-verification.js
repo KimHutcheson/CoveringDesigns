@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0251","number":251,"title":"Exact verification","section":"Pure Mathematics","depth":8,"previous":"exact-certification--verification-and-certification.html","next":"bitset-incidence-matrices.html"});

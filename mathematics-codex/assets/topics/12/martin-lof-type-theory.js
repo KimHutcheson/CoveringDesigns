@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3127","number":3127,"title":"Martin-Löf type theory","section":"Pure Mathematics","depth":5,"previous":"intuitionistic-type-theory.html","next":"homotopy-type-theory--type-theory.html"});

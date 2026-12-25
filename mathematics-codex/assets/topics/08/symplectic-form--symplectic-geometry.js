@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2054","number":2054,"title":"Symplectic form","section":"Pure Mathematics","depth":5,"previous":"floer-homology.html","next":"hamiltonian-vector-field--symplectic-geometry.html"});

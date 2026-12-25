@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0353","number":353,"title":"Latin square","section":"Pure Mathematics","depth":5,"previous":"orthogonal-array--combinatorial-design.html","next":"research-focus.html"});

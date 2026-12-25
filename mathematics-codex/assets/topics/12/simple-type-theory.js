@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3133","number":3133,"title":"Simple Type Theory","section":"Pure Mathematics","depth":5,"previous":"cubical-type-theory.html","next":"dependent-type-theory.html"});

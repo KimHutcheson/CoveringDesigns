@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0035","number":35,"title":"Definitions and terminology","section":"Pure Mathematics","depth":7,"previous":"lottery-wheel-design-theory.html","next":"lottery-universe.html"});

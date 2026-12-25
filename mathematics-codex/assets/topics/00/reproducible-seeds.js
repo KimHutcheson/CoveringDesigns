@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0149","number":149,"title":"Reproducible seeds","section":"Pure Mathematics","depth":9,"previous":"vectorized-simulation.html","next":"performance-benchmarks.html"});

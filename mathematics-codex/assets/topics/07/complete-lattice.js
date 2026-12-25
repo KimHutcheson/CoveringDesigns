@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1888","number":1888,"title":"Complete lattice","section":"Pure Mathematics","depth":5,"previous":"distributive-lattice--order-and-lattice-theory.html","next":"heyting-algebra.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1547","number":1547,"title":"Measurable Functions","section":"Pure Mathematics","depth":5,"previous":"sigma-algebras.html","next":"lebesgue-measure--measure-and-integration.html"});

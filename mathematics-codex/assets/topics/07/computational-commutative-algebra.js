@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1904","number":1904,"title":"Computational commutative algebra","section":"Pure Mathematics","depth":5,"previous":"toddcoxeter-algorithm.html","next":"computer-algebra-systems.html"});

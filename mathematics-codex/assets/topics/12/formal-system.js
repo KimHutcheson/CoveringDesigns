@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3214","number":3214,"title":"Formal system","section":"Pure Mathematics","depth":5,"previous":"mathematical-logic--foundations-of-mathematics.html","next":"axiomatic-system.html"});

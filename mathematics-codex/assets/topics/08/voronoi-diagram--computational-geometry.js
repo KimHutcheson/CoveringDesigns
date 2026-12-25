@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2241","number":2241,"title":"Voronoi diagram","section":"Pure Mathematics","depth":5,"previous":"line-segment-intersection.html","next":"delaunay-triangulation--computational-geometry.html"});

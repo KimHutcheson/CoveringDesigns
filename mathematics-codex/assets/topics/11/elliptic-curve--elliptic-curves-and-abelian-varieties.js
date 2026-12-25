@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2774","number":2774,"title":"Elliptic curve","section":"Pure Mathematics","depth":5,"previous":"elliptic-curves-and-abelian-varieties.html","next":"group-law-on-an-elliptic-curve--elliptic-curve-2.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2824","number":2824,"title":"p-adic number theory","section":"Pure Mathematics","depth":4,"previous":"l-function--modular-form-2.html","next":"p-adic-number.html"});

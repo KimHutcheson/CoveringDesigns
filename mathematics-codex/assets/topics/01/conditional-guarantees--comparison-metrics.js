@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0282","number":282,"title":"Conditional guarantees","section":"Pure Mathematics","depth":8,"previous":"coverage-percentage.html","next":"historical-draw-analysis.html"});

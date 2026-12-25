@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2657","number":2657,"title":"Modular arithmetic","section":"Pure Mathematics","depth":5,"previous":"least-common-multiple.html","next":"chinese-remainder-theorem.html"});

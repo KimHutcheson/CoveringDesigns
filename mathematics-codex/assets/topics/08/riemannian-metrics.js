@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2043","number":2043,"title":"Riemannian Metrics","section":"Pure Mathematics","depth":5,"previous":"sectional-curvature--riemannian-geometry.html","next":"geodesic-flow.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1217","number":1217,"title":"Measure (mathematics)","section":"Pure Mathematics","depth":5,"previous":"sigma-algebra--measure-theory.html","next":"outer-measure.html"});

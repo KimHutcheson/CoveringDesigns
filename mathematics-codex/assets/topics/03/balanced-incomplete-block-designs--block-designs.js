@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0769","number":769,"title":"Balanced Incomplete Block Designs","section":"Pure Mathematics","depth":6,"previous":"block-designs.html","next":"steiner-systems--block-designs.html"});

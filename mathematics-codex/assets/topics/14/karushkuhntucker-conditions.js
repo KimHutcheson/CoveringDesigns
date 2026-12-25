@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3669","number":3669,"title":"Karush–Kuhn–Tucker conditions","section":"Applied Mathematics","depth":5,"previous":"lagrange-multiplier--mathematical-optimization.html","next":"duality-optimization.html"});

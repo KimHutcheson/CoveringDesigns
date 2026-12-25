@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2963","number":2963,"title":"Diophantine Approximation Theory","section":"Pure Mathematics","depth":5,"previous":"transcendence-measures.html","next":"number-theoretic-structures.html"});

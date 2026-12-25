@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0277","number":277,"title":"Expected value","section":"Pure Mathematics","depth":8,"previous":"number-of-prizes-per-division.html","next":"variance-and-covariance.html"});

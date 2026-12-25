@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3996","number":3996,"title":"Mathematical Assessment","section":"History And Education","depth":4,"previous":"misconceptions-and-learning.html","next":"educational-technology.html"});

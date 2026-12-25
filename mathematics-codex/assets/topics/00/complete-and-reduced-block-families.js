@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0061","number":61,"title":"Complete and reduced block families","section":"Pure Mathematics","depth":9,"previous":"conditional-probability.html","next":"optimization-objectives.html"});

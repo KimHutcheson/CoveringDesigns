@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3130","number":3130,"title":"Curry–Howard correspondence","section":"Pure Mathematics","depth":5,"previous":"univalent-foundations.html","next":"calculus-of-constructions--type-theory.html"});

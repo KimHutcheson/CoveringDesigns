@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0809","number":809,"title":"Dice sum probabilities","section":"Pure Mathematics","depth":5,"previous":"exact-probability-of-at-least-one-run.html","next":"dice-sliding-and-rigid-body-motion.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3622","number":3622,"title":"Numerical linear algebra","section":"Applied Mathematics","depth":4,"previous":"numerical-linear-algebra--applied-mathematics.html","next":"lu-decomposition.html"});

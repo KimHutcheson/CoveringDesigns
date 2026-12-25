@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1579","number":1579,"title":"Algebra","section":"Pure Mathematics","depth":3,"previous":"geometric-evolution-equations.html","next":"research-focus--algebra.html"});

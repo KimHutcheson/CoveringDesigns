@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1358","number":1358,"title":"Fourier inversion theorem","section":"Pure Mathematics","depth":6,"previous":"fourier-transform--fourier-and-integral-transforms.html","next":"plancherel-theorem--fourier-transform.html"});

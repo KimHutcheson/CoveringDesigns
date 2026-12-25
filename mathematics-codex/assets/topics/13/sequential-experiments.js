@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3463","number":3463,"title":"Sequential Experiments","section":"Applied Mathematics","depth":5,"previous":"response-surface-methods.html","next":"survey-sampling.html"});

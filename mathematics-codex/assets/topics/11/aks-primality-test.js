@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2893","number":2893,"title":"AKS primality test","section":"Pure Mathematics","depth":5,"previous":"millerrabin-primality-test.html","next":"discrete-logarithm.html"});

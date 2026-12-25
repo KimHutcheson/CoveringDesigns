@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3357","number":3357,"title":"Regression analysis","section":"Applied Mathematics","depth":5,"previous":"regression-analysis.html","next":"linear-regression.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0615","number":615,"title":"Graphic matroid","section":"Pure Mathematics","depth":5,"previous":"matroid-minor--matroid-theory.html","next":"representable-matroid.html"});

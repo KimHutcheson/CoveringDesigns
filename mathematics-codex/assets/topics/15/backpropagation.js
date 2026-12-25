@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3893","number":3893,"title":"Backpropagation","section":"Applied Mathematics","depth":5,"previous":"neural-network-machine-learning.html","next":"activation-function.html"});

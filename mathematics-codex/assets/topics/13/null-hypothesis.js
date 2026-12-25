@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3321","number":3321,"title":"Null hypothesis","section":"Applied Mathematics","depth":6,"previous":"hypothesis-testing--frequentist-inference.html","next":"alternative-hypothesis.html"});

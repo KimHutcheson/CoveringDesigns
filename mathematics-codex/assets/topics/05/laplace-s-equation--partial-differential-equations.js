@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1437","number":1437,"title":"Laplace's equation","section":"Pure Mathematics","depth":5,"previous":"wave-equation--partial-differential-equations.html","next":"navierstokes-equations.html"});

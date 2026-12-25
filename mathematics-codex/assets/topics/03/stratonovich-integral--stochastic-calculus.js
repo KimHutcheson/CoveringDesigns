@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0956","number":956,"title":"Stratonovich integral","section":"Pure Mathematics","depth":5,"previous":"ito-integral--stochastic-calculus.html","next":"stochastic-differential-equation--stochastic-calculus.html"});

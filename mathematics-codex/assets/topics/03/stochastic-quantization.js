@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0992","number":992,"title":"Stochastic quantization","section":"Pure Mathematics","depth":5,"previous":"kardarparisizhang-equation.html","next":"regularity-structure--stochastic-pdes.html"});

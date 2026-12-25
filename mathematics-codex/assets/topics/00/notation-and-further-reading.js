@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0218","number":218,"title":"Notation and further reading","section":"Pure Mathematics","depth":7,"previous":"wheels-versus-quick-picks.html","next":"wheel-design-and-construction.html"});

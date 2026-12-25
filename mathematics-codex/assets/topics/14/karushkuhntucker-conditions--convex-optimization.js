@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3673","number":3673,"title":"Karush–Kuhn–Tucker conditions","section":"Applied Mathematics","depth":5,"previous":"convex-function--convex-optimization.html","next":"convex-duality.html"});

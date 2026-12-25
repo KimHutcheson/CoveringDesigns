@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0360","number":360,"title":"Clique number","section":"Pure Mathematics","depth":5,"previous":"turans-theorem--research-focus.html","next":"hypergraph-covering--research-focus.html"});

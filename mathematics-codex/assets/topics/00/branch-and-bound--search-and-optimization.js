@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0238","number":238,"title":"Branch and bound","section":"Pure Mathematics","depth":8,"previous":"optimization-and-greedy-search.html","next":"constraint-programming--search-and-optimization.html"});

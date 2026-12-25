@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3598","number":3598,"title":"Mixed Effects Models","section":"Applied Mathematics","depth":5,"previous":"nonlinear-regression--regression-and-modeling.html","next":"regularization.html"});

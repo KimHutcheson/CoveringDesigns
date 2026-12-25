@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2626","number":2626,"title":"Classification Problems","section":"Pure Mathematics","depth":5,"previous":"topological-manifolds.html","next":"surgery-theory--manifold-theory.html"});

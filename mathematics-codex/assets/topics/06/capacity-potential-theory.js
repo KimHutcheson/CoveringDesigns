@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1516","number":1516,"title":"Capacity (potential theory)","section":"Pure Mathematics","depth":5,"previous":"newtonian-potential.html","next":"dynamical-systems-and-ergodic-analysis.html"});

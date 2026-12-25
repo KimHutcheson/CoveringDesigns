@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0507","number":507,"title":"Hypergraph container method","section":"Pure Mathematics","depth":5,"previous":"hypergraph-regularity-lemma.html","next":"uniform-hypergraphs.html"});

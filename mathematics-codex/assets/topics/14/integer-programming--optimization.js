@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3681","number":3681,"title":"Integer programming","section":"Applied Mathematics","depth":4,"previous":"quadratic-programming.html","next":"mixed-integer-programming--integer-programming-5.html"});

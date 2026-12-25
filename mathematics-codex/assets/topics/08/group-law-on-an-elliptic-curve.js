@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2088","number":2088,"title":"Group law on an elliptic curve","section":"Pure Mathematics","depth":6,"previous":"elliptic-curve.html","next":"mordellweil-theorem.html"});

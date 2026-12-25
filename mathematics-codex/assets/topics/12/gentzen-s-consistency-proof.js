@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3005","number":3005,"title":"Gentzen's consistency proof","section":"Pure Mathematics","depth":5,"previous":"proof-calculus.html","next":"structural-proof-theory.html"});

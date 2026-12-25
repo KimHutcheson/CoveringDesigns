@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0985","number":985,"title":"Space–time white noise","section":"Pure Mathematics","depth":6,"previous":"stochastic-burgers-equation--stochastic-partial-differential-equation.html","next":"regularity-structure--stochastic-partial-differential-equation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2127","number":2127,"title":"Incidence Geometry","section":"Pure Mathematics","depth":5,"previous":"configuration-geometry.html","next":"geometric-transversals.html"});

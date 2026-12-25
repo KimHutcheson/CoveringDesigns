@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0161","number":161,"title":"Binary sequence raster plots","section":"Pure Mathematics","depth":8,"previous":"randomness-tests.html","next":"lottery-systems-and-examples.html"});

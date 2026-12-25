@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3970","number":3970,"title":"Medieval Mathematics","section":"History And Education","depth":4,"previous":"ancient-mathematics.html","next":"early-modern-mathematics.html"});

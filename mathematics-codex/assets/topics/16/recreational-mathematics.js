@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n4005","number":4005,"title":"Recreational Mathematics","section":"History And Education","depth":4,"previous":"general-and-recreational.html","next":"mathematical-puzzles.html"});

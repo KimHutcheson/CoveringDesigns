@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3296","number":3296,"title":"Sampling distribution","section":"Applied Mathematics","depth":5,"previous":"likelihood-function.html","next":"point-estimation.html"});

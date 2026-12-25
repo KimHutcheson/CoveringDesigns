@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3892","number":3892,"title":"Neural network (machine learning)","section":"Applied Mathematics","depth":4,"previous":"gradient-descent.html","next":"backpropagation.html"});

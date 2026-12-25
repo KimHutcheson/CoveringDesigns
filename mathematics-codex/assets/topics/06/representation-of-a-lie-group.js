@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1681","number":1681,"title":"Representation of a Lie group","section":"Pure Mathematics","depth":5,"previous":"induced-representation.html","next":"modular-representation-theory.html"});

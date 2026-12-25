@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2978","number":2978,"title":"Resolution (logic)","section":"Pure Mathematics","depth":5,"previous":"boolean-satisfiability-problem.html","next":"logical-equivalence.html"});

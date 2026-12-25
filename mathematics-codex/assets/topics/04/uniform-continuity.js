@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1177","number":1177,"title":"Uniform continuity","section":"Pure Mathematics","depth":5,"previous":"differentiable-function.html","next":"uniform-convergence.html"});

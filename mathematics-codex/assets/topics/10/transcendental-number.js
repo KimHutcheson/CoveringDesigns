@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2750","number":2750,"title":"Transcendental number","section":"Pure Mathematics","depth":5,"previous":"badly-approximable-number.html","next":"arithmetic-geometry--number-theory.html"});

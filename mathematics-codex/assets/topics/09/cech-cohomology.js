@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2412","number":2412,"title":"Čech cohomology","section":"Pure Mathematics","depth":5,"previous":"de-rham-cohomology--cohomology.html","next":"de-rham-cohomology--cohomology-theories.html"});

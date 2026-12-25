@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1357","number":1357,"title":"Fourier transform","section":"Pure Mathematics","depth":5,"previous":"laplace-transform.html","next":"fourier-inversion-theorem--fourier-transform.html"});

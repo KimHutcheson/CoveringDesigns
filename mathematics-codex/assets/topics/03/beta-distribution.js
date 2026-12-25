@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0852","number":852,"title":"Beta distribution","section":"Pure Mathematics","depth":5,"previous":"gamma-distribution.html","next":"uniform-distribution-continuous.html"});

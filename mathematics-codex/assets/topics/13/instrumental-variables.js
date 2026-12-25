@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3441","number":3441,"title":"Instrumental Variables","section":"Applied Mathematics","depth":5,"previous":"propensity-scores.html","next":"randomized-controlled-trials.html"});

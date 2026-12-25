@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1433","number":1433,"title":"Hyperbolic conservation law","section":"Pure Mathematics","depth":6,"previous":"shock-wave--hyperbolic-partial-differential-equation.html","next":"riemann-problem--hyperbolic-partial-differential-equation.html"});

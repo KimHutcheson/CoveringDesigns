@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3246","number":3246,"title":"Separation logic","section":"Pure Mathematics","depth":5,"previous":"hoare-logic--logic-in-computer-science.html","next":"program-logic.html"});

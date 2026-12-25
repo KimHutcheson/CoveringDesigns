@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2692","number":2692,"title":"Explicit formulae for L-functions","section":"Pure Mathematics","depth":5,"previous":"prime-number-theorem--analytic-number-theory.html","next":"tauberian-theorem.html"});

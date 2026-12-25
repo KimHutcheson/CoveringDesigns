@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1248","number":1248,"title":"Simple function","section":"Pure Mathematics","depth":6,"previous":"measurable-function--lebesgue-integral.html","next":"fatou-s-lemma--lebesgue-integral.html"});

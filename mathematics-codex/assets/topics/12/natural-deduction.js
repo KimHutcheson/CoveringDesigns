@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3001","number":3001,"title":"Natural deduction","section":"Pure Mathematics","depth":5,"previous":"proof-theory--proof-theory.html","next":"sequent-calculus.html"});

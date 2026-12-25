@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1226","number":1226,"title":"Lebesgue integral","section":"Pure Mathematics","depth":6,"previous":"lebesgue-integration.html","next":"lebesgue-measure--lebesgue-integral.html"});

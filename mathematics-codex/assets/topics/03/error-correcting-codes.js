@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0792","number":792,"title":"Error Correcting Codes","section":"Pure Mathematics","depth":5,"previous":"coding-and-finite-structures.html","next":"linear-codes.html"});

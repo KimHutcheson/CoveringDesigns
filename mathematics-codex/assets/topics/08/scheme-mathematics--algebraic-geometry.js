@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2066","number":2066,"title":"Scheme (mathematics)","section":"Pure Mathematics","depth":5,"previous":"algebraic-curve--algebraic-geometry.html","next":"affine-scheme--scheme-mathematics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1165","number":1165,"title":"Integration of x to the power x","section":"Pure Mathematics","depth":5,"previous":"non-elementary-integrals.html","next":"residue-theorem.html"});

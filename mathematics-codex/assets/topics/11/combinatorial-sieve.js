@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2854","number":2854,"title":"Combinatorial sieve","section":"Pure Mathematics","depth":5,"previous":"large-sieve--sieve-methods.html","next":"eratosthenes-sieve.html"});

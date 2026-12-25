@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0580","number":580,"title":"Matroid","section":"Pure Mathematics","depth":6,"previous":"blocking-set--fano-plane.html","next":"rank-function-matroid--matroid.html"});

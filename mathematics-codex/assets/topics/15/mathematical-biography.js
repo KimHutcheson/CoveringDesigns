@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3974","number":3974,"title":"Mathematical Biography","section":"History And Education","depth":3,"previous":"modern-mathematical-history.html","next":"history-of-mathematicians.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0031","number":31,"title":"Worked examples and claims","section":"Pure Mathematics","depth":7,"previous":"exact-certification.html","next":"seven-number-ticket-anatomy.html"});

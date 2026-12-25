@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1072","number":1072,"title":"Kendall's notation","section":"Pure Mathematics","depth":5,"previous":"birthdeath-process--queueing-and-renewal-theory.html","next":"waiting-time.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1963","number":1963,"title":"Projective plane","section":"Pure Mathematics","depth":5,"previous":"projective-geometry--projective-geometry.html","next":"projective-space.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2733","number":2733,"title":"Diophantine Approximation","section":"Pure Mathematics","depth":5,"previous":"elliptic-curves.html","next":"diophantine-approximation--number-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0986","number":986,"title":"Regularity structure","section":"Pure Mathematics","depth":6,"previous":"spacetime-white-noise--stochastic-partial-differential-equation.html","next":"martingale-solution--stochastic-partial-differential-equation.html"});

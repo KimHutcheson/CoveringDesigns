@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1259","number":1259,"title":"Stochastic integral","section":"Pure Mathematics","depth":5,"previous":"surface-integral.html","next":"integration-on-manifolds.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0718","number":718,"title":"Partially ordered set","section":"Pure Mathematics","depth":5,"previous":"posets-and-lattice-combinatorics.html","next":"dilworth-s-theorem.html"});

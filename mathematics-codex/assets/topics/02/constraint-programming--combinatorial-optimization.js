@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0689","number":689,"title":"Constraint programming","section":"Pure Mathematics","depth":5,"previous":"branch-and-bound--combinatorial-optimization.html","next":"metaheuristic.html"});

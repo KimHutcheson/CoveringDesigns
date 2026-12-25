@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2121","number":2121,"title":"Delaunay triangulation","section":"Pure Mathematics","depth":5,"previous":"voronoi-diagram.html","next":"helly-s-theorem--discrete-geometry.html"});

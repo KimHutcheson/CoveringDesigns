@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3227","number":3227,"title":"Philosophy of mathematics","section":"Pure Mathematics","depth":5,"previous":"reverse-mathematics.html","next":"formal-axiom-systems.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0018","number":18,"title":"Full and reduced systems","section":"Pure Mathematics","depth":8,"previous":"ticket-and-wheel-anatomy.html","next":"covering-designs.html"});

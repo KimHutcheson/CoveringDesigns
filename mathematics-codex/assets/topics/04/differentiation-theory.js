@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1185","number":1185,"title":"Differentiation Theory","section":"Pure Mathematics","depth":5,"previous":"sequences-and-series.html","next":"riemann-and-lebesgue-integrals.html"});

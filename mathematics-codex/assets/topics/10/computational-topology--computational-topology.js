@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2608","number":2608,"title":"Computational topology","section":"Pure Mathematics","depth":5,"previous":"computational-topology.html","next":"simplicial-complex--computational-topology.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3262","number":3262,"title":"Internal Logic","section":"Pure Mathematics","depth":5,"previous":"topos-theory--categorical-logic.html","next":"categorical-semantics.html"});

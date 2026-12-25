@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0034","number":34,"title":"Lottery wheel design theory","section":"Pure Mathematics","depth":6,"previous":"reading-winning-claims.html","next":"definitions-and-terminology.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0223","number":223,"title":"IF X THEN Y guarantees","section":"Pure Mathematics","depth":7,"previous":"covering-designs--wheel-design-and-construction.html","next":"coverage-measures--wheel-design-and-construction.html"});

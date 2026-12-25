@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1954","number":1954,"title":"Affine combination","section":"Pure Mathematics","depth":5,"previous":"affine-transformation.html","next":"barycentric-coordinate-system.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3619","number":3619,"title":"Numerical Differential Equations","section":"Applied Mathematics","depth":4,"previous":"numerical-linear-algebra.html","next":"error-and-stability-analysis.html"});

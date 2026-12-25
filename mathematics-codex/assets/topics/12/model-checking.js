@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3196","number":3196,"title":"Model checking","section":"Pure Mathematics","depth":6,"previous":"formal-verification--formal-verification.html","next":"theorem-prover.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2397","number":2397,"title":"Postnikov system","section":"Pure Mathematics","depth":5,"previous":"spectral-sequence--homotopy-theory.html","next":"loop-space--homotopy-theory.html"});

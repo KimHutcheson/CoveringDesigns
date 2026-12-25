@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3379","number":3379,"title":"Kruskal–Wallis test","section":"Applied Mathematics","depth":5,"previous":"kolmogorovsmirnov-test.html","next":"spearman-s-rank-correlation-coefficient.html"});

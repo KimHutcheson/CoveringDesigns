@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2414","number":2414,"title":"Alexander–Spanier cohomology","section":"Pure Mathematics","depth":5,"previous":"de-rham-cohomology--cohomology-theories.html","next":"sheaf-cohomology--cohomology-theories.html"});

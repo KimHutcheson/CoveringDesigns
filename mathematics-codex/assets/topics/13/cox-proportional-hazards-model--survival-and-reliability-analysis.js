@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3491","number":3491,"title":"Cox proportional hazards model","section":"Applied Mathematics","depth":5,"previous":"censoring-statistics.html","next":"accelerated-failure-time-model.html"});

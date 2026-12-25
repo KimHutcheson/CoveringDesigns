@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2612","number":2612,"title":"Persistent homology","section":"Pure Mathematics","depth":5,"previous":"discrete-morse-theory.html","next":"persistence-module--persistent-homology.html"});

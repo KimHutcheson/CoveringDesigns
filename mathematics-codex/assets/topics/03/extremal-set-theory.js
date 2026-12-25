@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0751","number":751,"title":"Extremal set theory","section":"Pure Mathematics","depth":5,"previous":"extremal-set-theory-and-geometry.html","next":"erdoskorado-theorem--extremal-set-theory-and-geometry.html"});

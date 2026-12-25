@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1162","number":1162,"title":"Liouville’s theorem on elementary antiderivatives","section":"Pure Mathematics","depth":5,"previous":"fundamental-theorem-of-calculus.html","next":"risch-algorithm.html"});

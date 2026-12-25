@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0370","number":370,"title":"Enumerative combinatorics","section":"Pure Mathematics","depth":4,"previous":"combinatorial-optimization.html","next":"enumerative-combinatorics--enumerative-combinatorics.html"});

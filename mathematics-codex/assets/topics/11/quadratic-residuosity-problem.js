@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2932","number":2932,"title":"Quadratic residuosity problem","section":"Pure Mathematics","depth":5,"previous":"integer-factorization--cryptographic-number-theory.html","next":"lattice-based-cryptography.html"});

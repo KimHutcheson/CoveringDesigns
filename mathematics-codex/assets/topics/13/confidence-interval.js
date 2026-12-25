@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3328","number":3328,"title":"Confidence interval","section":"Applied Mathematics","depth":5,"previous":"p-value--frequentist-inference.html","next":"statistical-power--frequentist-inference.html"});

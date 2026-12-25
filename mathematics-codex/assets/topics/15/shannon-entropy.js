@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3879","number":3879,"title":"Shannon entropy","section":"Applied Mathematics","depth":4,"previous":"information-theory--information-theory-and-communications.html","next":"channel-capacity.html"});

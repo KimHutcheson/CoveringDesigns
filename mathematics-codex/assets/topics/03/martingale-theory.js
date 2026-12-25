@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0913","number":913,"title":"Martingale theory","section":"Pure Mathematics","depth":4,"previous":"coupling-probability.html","next":"martingale-probability-theory.html"});

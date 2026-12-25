@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3606","number":3606,"title":"Numerical analysis","section":"Applied Mathematics","depth":3,"previous":"survey-sampling-and-biostatistics.html","next":"numerical-analysis--numerical-analysis.html"});

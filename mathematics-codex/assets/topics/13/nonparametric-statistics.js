@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3373","number":3373,"title":"Nonparametric statistics","section":"Applied Mathematics","depth":4,"previous":"robust-regression.html","next":"nonparametric-statistics--nonparametric-statistics.html"});

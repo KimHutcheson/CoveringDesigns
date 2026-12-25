@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3131","number":3131,"title":"Calculus of constructions","section":"Pure Mathematics","depth":5,"previous":"curryhoward-correspondence--type-theory.html","next":"cubical-type-theory.html"});

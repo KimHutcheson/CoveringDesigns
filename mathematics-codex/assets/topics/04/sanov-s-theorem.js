@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1022","number":1022,"title":"Sanov's theorem","section":"Pure Mathematics","depth":5,"previous":"cramer-s-theorem-large-deviations.html","next":"rate-function.html"});

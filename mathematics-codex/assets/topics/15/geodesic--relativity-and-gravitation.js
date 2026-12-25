@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3831","number":3831,"title":"Geodesic","section":"Applied Mathematics","depth":4,"previous":"schwarzschild-metric--relativity-and-gravitation.html","next":"geodesic-equation--geodesic-2.html"});

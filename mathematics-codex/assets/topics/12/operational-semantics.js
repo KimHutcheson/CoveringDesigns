@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3249","number":3249,"title":"Operational semantics","section":"Pure Mathematics","depth":5,"previous":"denotational-semantics.html","next":"abstract-interpretation.html"});

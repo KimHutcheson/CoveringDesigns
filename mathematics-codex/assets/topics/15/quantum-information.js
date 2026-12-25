@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3845","number":3845,"title":"Quantum information","section":"Applied Mathematics","depth":4,"previous":"schrodinger-equation.html","next":"quantum-computing.html"});

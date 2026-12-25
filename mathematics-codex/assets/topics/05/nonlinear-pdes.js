@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1456","number":1456,"title":"Nonlinear PDEs","section":"Pure Mathematics","depth":4,"previous":"nonlinear-pde.html","next":"nonlinear-partial-differential-equation.html"});

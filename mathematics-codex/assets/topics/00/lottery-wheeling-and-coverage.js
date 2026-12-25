@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0016","number":16,"title":"Lottery wheeling and coverage","section":"Pure Mathematics","depth":7,"previous":"separate-and-ordered-draws.html","next":"ticket-and-wheel-anatomy.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0244","number":244,"title":"Simulated annealing","section":"Pure Mathematics","depth":8,"previous":"backtracking.html","next":"tabu-search--search-and-optimization.html"});

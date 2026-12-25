@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2282","number":2282,"title":"Dehn surgery","section":"Pure Mathematics","depth":5,"previous":"thurston-geometrization-conjecture.html","next":"knot-complement.html"});

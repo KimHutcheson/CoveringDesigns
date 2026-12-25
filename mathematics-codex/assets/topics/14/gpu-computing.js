@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3656","number":3656,"title":"GPU computing","section":"Applied Mathematics","depth":4,"previous":"floating-point-arithmetic.html","next":"scientific-visualization.html"});

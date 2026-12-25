@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2944","number":2944,"title":"Canonical height","section":"Pure Mathematics","depth":5,"previous":"strange-attractor--dynamical-system.html","next":"mahler-measure.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0889","number":889,"title":"Branching process","section":"Pure Mathematics","depth":5,"previous":"birthdeath-process.html","next":"stochastic-differential-equation.html"});

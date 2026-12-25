@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n4000","number":4000,"title":"Mathematical Writing","section":"History And Education","depth":4,"previous":"expository-mathematics.html","next":"mathematical-visualization.html"});

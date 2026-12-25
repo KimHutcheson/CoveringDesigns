@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1750","number":1750,"title":"Étale fundamental group","section":"Pure Mathematics","depth":5,"previous":"differential-galois-theory.html","next":"field-automorphism.html"});

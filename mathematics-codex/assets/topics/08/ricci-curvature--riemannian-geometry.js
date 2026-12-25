@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2037","number":2037,"title":"Ricci curvature","section":"Pure Mathematics","depth":5,"previous":"curvature-operator--riemann-curvature-tensor.html","next":"scalar-curvature--riemannian-geometry.html"});

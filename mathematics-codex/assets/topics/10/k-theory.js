@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2592","number":2592,"title":"K-theory","section":"Pure Mathematics","depth":5,"previous":"adams-spectral-sequence.html","next":"stable-homotopy-groups-of-spheres.html"});

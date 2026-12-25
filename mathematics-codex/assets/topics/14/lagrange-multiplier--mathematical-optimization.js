@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3668","number":3668,"title":"Lagrange multiplier","section":"Applied Mathematics","depth":5,"previous":"constraint-mathematics.html","next":"karushkuhntucker-conditions.html"});

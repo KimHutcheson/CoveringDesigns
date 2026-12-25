@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1499","number":1499,"title":"Chebyshev polynomial","section":"Pure Mathematics","depth":5,"previous":"polynomial-approximation.html","next":"rational-approximation.html"});

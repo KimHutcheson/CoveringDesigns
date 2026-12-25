@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0181","number":181,"title":"Combinations and permutations","section":"Pure Mathematics","depth":7,"previous":"the-twelvefold-way.html","next":"binomial-coefficients.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3287","number":3287,"title":"Incidence heatmaps","section":"Applied Mathematics","depth":5,"previous":"autocorrelation--research-focus.html","next":"streaks-and-randomness.html"});

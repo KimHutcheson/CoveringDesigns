@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0500","number":500,"title":"Hypergraph transversal","section":"Pure Mathematics","depth":5,"previous":"uniform-hypergraph--hypergraph-theory.html","next":"hypergraph-matching--hypergraph-theory.html"});

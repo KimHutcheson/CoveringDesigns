@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3924","number":3924,"title":"Non-cooperative game theory","section":"Applied Mathematics","depth":4,"previous":"cooperative-game-theory.html","next":"evolutionary-game-theory--game-theory-and-decision-science.html"});

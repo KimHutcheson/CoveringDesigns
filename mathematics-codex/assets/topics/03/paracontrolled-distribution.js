@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0994","number":994,"title":"Paracontrolled distribution","section":"Pure Mathematics","depth":5,"previous":"regularity-structure--stochastic-pdes.html","next":"interacting-particle-system.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1342","number":1342,"title":"Short-time Fourier transform","section":"Pure Mathematics","depth":6,"previous":"fourier-multiplier.html","next":"discrete-fourier-transform.html"});

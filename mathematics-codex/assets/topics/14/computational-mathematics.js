@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3658","number":3658,"title":"Computational mathematics","section":"Applied Mathematics","depth":4,"previous":"scientific-visualization.html","next":"reproducible-research.html"});

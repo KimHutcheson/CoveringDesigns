@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3445","number":3445,"title":"Randomized block design","section":"Applied Mathematics","depth":6,"previous":"design-of-experiments.html","next":"factorial-experiment.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2458","number":2458,"title":"Topology Of Manifolds","section":"Pure Mathematics","depth":5,"previous":"heegaard-splitting--geometric-topology.html","next":"low-dimensional-topology.html"});

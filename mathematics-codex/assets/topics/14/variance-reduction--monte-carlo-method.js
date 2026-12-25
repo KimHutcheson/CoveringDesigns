@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3545","number":3545,"title":"Variance reduction","section":"Applied Mathematics","depth":6,"previous":"rejection-sampling--monte-carlo-method.html","next":"markov-chain-monte-carlo--monte-carlo-method-2.html"});

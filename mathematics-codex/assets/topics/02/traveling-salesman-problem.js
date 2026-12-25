@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0684","number":684,"title":"Traveling salesman problem","section":"Pure Mathematics","depth":5,"previous":"hitting-set--set-cover-problem-3.html","next":"knapsack-problem--combinatorial-optimization.html"});

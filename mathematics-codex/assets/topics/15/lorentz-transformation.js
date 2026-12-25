@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3828","number":3828,"title":"Lorentz transformation","section":"Applied Mathematics","depth":4,"previous":"minkowski-spacetime.html","next":"einstein-field-equations--relativity-and-gravitation.html"});

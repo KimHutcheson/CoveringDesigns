@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3527","number":3527,"title":"Decision tree learning","section":"Applied Mathematics","depth":5,"previous":"classification-statistics.html","next":"support-vector-machine.html"});

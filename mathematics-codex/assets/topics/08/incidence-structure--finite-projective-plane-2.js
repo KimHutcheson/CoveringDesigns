@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2169","number":2169,"title":"Incidence structure","section":"Pure Mathematics","depth":6,"previous":"order-of-a-projective-plane--finite-projective-plane.html","next":"projective-plane--finite-projective-plane-2.html"});

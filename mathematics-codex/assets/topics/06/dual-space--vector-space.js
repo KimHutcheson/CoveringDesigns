@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1592","number":1592,"title":"Dual space","section":"Pure Mathematics","depth":6,"previous":"span-linear-algebra.html","next":"quotient-space-linear-algebra.html"});

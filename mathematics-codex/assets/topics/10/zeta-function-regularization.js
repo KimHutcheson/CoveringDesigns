@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2688","number":2688,"title":"Zeta function regularization","section":"Pure Mathematics","depth":6,"previous":"functional-equation-l-function.html","next":"analytic-continuation--riemann-zeta-function.html"});

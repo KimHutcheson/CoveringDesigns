@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2188","number":2188,"title":"Incidence structure","section":"Pure Mathematics","depth":5,"previous":"generalized-quadrangle--finite-geometry.html","next":"blocking-set--finite-geometry.html"});

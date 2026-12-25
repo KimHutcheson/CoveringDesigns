@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1004","number":1004,"title":"Random walk in random environment","section":"Pure Mathematics","depth":5,"previous":"recurrence-mathematics.html","next":"self-avoiding-walk.html"});

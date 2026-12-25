@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2527","number":2527,"title":"Metric space","section":"Pure Mathematics","depth":5,"previous":"point-set-topology--point-set-topology.html","next":"metrizable-space.html"});

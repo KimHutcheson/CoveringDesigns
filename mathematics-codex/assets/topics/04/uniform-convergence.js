@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1178","number":1178,"title":"Uniform convergence","section":"Pure Mathematics","depth":5,"previous":"uniform-continuity.html","next":"intermediate-value-theorem.html"});

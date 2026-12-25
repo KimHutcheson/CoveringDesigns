@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1016","number":1016,"title":"Ising model","section":"Pure Mathematics","depth":5,"previous":"interacting-particle-system--percolation-and-interacting-particles.html","next":"random-cluster-model.html"});

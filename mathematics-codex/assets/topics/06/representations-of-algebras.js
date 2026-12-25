@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1687","number":1687,"title":"Representations Of Algebras","section":"Pure Mathematics","depth":5,"previous":"lie-algebra-representations.html","next":"quiver-representations.html"});

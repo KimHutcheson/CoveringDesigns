@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3289","number":3289,"title":"Statistical foundations","section":"Applied Mathematics","depth":4,"previous":"streaks-and-randomness.html","next":"mathematical-statistics.html"});

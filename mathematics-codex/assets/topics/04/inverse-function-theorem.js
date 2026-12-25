@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1212","number":1212,"title":"Inverse function theorem","section":"Pure Mathematics","depth":5,"previous":"implicit-function-theorem.html","next":"lagrange-multiplier.html"});

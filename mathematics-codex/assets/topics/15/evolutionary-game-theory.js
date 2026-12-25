@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3858","number":3858,"title":"Evolutionary game theory","section":"Applied Mathematics","depth":4,"previous":"compartmental-models-in-epidemiology.html","next":"reactiondiffusion-system--mathematical-biology.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3490","number":3490,"title":"Censoring (statistics)","section":"Applied Mathematics","depth":5,"previous":"hazard-function.html","next":"cox-proportional-hazards-model--survival-and-reliability-analysis.html"});

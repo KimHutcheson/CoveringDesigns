@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3821","number":3821,"title":"Sectional curvature","section":"Applied Mathematics","depth":6,"previous":"ricci-scalar--riemann-curvature-tensor-3.html","next":"bianchi-identity--riemann-curvature-tensor-3.html"});

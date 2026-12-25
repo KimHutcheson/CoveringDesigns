@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3597","number":3597,"title":"Nonlinear Regression","section":"Applied Mathematics","depth":5,"previous":"generalized-linear-models.html","next":"mixed-effects-models.html"});

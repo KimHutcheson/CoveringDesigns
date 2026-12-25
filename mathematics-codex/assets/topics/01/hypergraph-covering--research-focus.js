@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0361","number":361,"title":"Hypergraph covering","section":"Pure Mathematics","depth":5,"previous":"clique-number.html","next":"covering-and-packing-designs.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2882","number":2882,"title":"Euler's totient function","section":"Pure Mathematics","depth":5,"previous":"divisor-function.html","next":"arithmetic-function--multiplicative-number-theory.html"});

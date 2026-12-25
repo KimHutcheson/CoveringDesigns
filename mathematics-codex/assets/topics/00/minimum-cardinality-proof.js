@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0206","number":206,"title":"Minimum cardinality proof","section":"Pure Mathematics","depth":8,"previous":"johnson-graph-domination.html","next":"conditional-coverage-clcp.html"});

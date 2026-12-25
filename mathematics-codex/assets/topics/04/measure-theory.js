@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1215","number":1215,"title":"Measure theory","section":"Pure Mathematics","depth":4,"previous":"divergence-theorem.html","next":"sigma-algebra--measure-theory.html"});

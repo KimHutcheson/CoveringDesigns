@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1070","number":1070,"title":"Poisson process","section":"Pure Mathematics","depth":5,"previous":"renewal-reward-process.html","next":"birthdeath-process--queueing-and-renewal-theory.html"});

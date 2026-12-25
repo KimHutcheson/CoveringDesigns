@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0860","number":860,"title":"Berry–Esseen theorem","section":"Pure Mathematics","depth":5,"previous":"continuous-mapping-theorem.html","next":"law-of-the-iterated-logarithm.html"});

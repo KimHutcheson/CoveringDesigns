@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3202","number":3202,"title":"Interactive theorem proving","section":"Pure Mathematics","depth":5,"previous":"satisfiability-modulo-theories.html","next":"automated-theorem-proving.html"});

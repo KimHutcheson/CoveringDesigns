@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1163","number":1163,"title":"Risch algorithm","section":"Pure Mathematics","depth":5,"previous":"liouvilles-theorem-on-elementary-antiderivatives.html","next":"non-elementary-integrals.html"});

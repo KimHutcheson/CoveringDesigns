@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2584","number":2584,"title":"Computational Homology","section":"Pure Mathematics","depth":5,"previous":"topological-network-analysis.html","next":"homological-and-stable-topology.html"});

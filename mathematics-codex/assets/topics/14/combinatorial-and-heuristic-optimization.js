@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3692","number":3692,"title":"Combinatorial and heuristic optimization","section":"Applied Mathematics","depth":3,"previous":"lagrange-multiplier--optimization.html","next":"combinatorial-optimization--combinatorial-and-heuristic-optimization.html"});

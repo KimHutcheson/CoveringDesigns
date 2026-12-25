@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2738","number":2738,"title":"Generalized continued fraction","section":"Pure Mathematics","depth":6,"previous":"simple-continued-fraction.html","next":"periodic-continued-fraction.html"});

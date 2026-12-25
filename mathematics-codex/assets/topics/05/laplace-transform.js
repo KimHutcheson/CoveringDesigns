@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1356","number":1356,"title":"Laplace transform","section":"Pure Mathematics","depth":5,"previous":"fourier-and-integral-transforms.html","next":"fourier-transform--fourier-and-integral-transforms.html"});

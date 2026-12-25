@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1104","number":1104,"title":"Continuous Distributions","section":"Pure Mathematics","depth":5,"previous":"discrete-distributions.html","next":"joint-distributions.html"});

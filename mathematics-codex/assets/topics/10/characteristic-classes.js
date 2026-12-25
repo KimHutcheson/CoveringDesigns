@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2628","number":2628,"title":"Characteristic Classes","section":"Pure Mathematics","depth":5,"previous":"surgery-theory--manifold-theory.html","next":"exotic-smooth-structures.html"});

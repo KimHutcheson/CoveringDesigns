@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0202","number":202,"title":"Worked universal design","section":"Pure Mathematics","depth":8,"previous":"counting-bounds.html","next":"exact-four-match-design.html"});

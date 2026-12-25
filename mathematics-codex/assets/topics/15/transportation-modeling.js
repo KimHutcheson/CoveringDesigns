@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3963","number":3963,"title":"Transportation Modeling","section":"Applied Mathematics","depth":4,"previous":"climate-and-earth-systems.html","next":"medical-modeling.html"});

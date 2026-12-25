@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0253","number":253,"title":"Exhaustive enumeration","section":"Pure Mathematics","depth":8,"previous":"bitset-incidence-matrices.html","next":"coverage-density--verification-and-certification.html"});

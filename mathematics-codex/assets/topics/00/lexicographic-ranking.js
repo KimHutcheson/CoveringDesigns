@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0184","number":184,"title":"Lexicographic ranking","section":"Pure Mathematics","depth":7,"previous":"combinatorial-number-system.html","next":"falling-factorials.html"});

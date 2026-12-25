@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3454","number":3454,"title":"Analysis of variance","section":"Applied Mathematics","depth":5,"previous":"factorial-experiment--experimental-design.html","next":"latin-square--experimental-design.html"});

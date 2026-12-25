@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3731","number":3731,"title":"Dynamic programming","section":"Applied Mathematics","depth":4,"previous":"pontryagin-s-maximum-principle.html","next":"bellman-equation.html"});

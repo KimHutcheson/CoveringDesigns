@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2419","number":2419,"title":"Cup product","section":"Pure Mathematics","depth":5,"previous":"cohomology-operation.html","next":"poincare-duality--cohomology-theories.html"});

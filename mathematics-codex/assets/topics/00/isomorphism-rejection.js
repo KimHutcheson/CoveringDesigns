@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0088","number":88,"title":"Isomorphism rejection","section":"Pure Mathematics","depth":9,"previous":"automorphism-groups.html","next":"extremal-combinatorics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2059","number":2059,"title":"Poisson manifold","section":"Pure Mathematics","depth":5,"previous":"lagrangian-submanifold--symplectic-geometry.html","next":"symplectomorphism.html"});

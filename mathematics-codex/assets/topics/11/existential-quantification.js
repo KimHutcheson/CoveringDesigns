@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2986","number":2986,"title":"Existential quantification","section":"Pure Mathematics","depth":6,"previous":"universal-quantification.html","next":"logical-connective--first-order-logic.html"});

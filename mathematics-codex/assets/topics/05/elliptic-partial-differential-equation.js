@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1390","number":1390,"title":"Elliptic partial differential equation","section":"Pure Mathematics","depth":6,"previous":"partial-differential-equation.html","next":"laplace-s-equation.html"});

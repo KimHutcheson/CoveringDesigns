@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2595","number":2595,"title":"Chromatic homotopy theory","section":"Pure Mathematics","depth":5,"previous":"thom-spectrum.html","next":"categorical-topology.html"});

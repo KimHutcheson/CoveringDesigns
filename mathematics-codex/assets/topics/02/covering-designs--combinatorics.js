@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0512","number":512,"title":"Covering designs","section":"Pure Mathematics","depth":4,"previous":"hypergraph-transversals.html","next":"covering-design--covering-designs.html"});

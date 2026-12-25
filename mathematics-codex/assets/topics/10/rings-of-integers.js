@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2714","number":2714,"title":"Rings Of Integers","section":"Pure Mathematics","depth":5,"previous":"algebraic-number-fields.html","next":"ideal-class-groups.html"});

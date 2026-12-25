@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1840","number":1840,"title":"Algebraic K theory","section":"Pure Mathematics","depth":4,"previous":"moduli-space.html","next":"algebraic-k-theory--algebraic-k-theory.html"});

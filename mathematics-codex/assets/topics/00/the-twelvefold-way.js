@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0180","number":180,"title":"The twelvefold way","section":"Pure Mathematics","depth":7,"previous":"separate-and-ordered-draws--mathematical-foundations.html","next":"combinations-and-permutations.html"});

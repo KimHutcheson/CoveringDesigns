@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3452","number":3452,"title":"Blocking (statistics)","section":"Applied Mathematics","depth":5,"previous":"randomization.html","next":"factorial-experiment--experimental-design.html"});

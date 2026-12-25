@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0166","number":166,"title":"Reduced eight number wheels","section":"Pure Mathematics","depth":8,"previous":"full-wheel-from-seven-numbers.html","next":"ten-number-systems.html"});

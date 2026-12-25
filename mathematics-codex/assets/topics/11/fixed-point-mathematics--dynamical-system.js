@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2940","number":2940,"title":"Fixed point (mathematics)","section":"Pure Mathematics","depth":6,"previous":"orbit-dynamics--dynamical-system.html","next":"limit-cycle--dynamical-system.html"});

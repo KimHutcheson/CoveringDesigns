@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1040","number":1040,"title":"Sub-Gaussian distribution","section":"Pure Mathematics","depth":5,"previous":"logarithmic-sobolev-inequality.html","next":"random-matrices.html"});

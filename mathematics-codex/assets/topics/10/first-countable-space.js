@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2529","number":2529,"title":"First-countable space","section":"Pure Mathematics","depth":5,"previous":"metrizable-space.html","next":"second-countable-space.html"});

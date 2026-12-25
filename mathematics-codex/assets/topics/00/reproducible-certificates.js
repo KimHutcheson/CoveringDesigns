@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0118","number":118,"title":"Reproducible certificates","section":"Pure Mathematics","depth":9,"previous":"counterexample-detection.html","next":"proof-of-minimality.html"});

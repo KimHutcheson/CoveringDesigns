@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3797","number":3797,"title":"Continuum mechanics","section":"Applied Mathematics","depth":4,"previous":"continuum-mechanics.html","next":"elasticity-physics.html"});

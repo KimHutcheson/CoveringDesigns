@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2666","number":2666,"title":"Prime number theorem","section":"Pure Mathematics","depth":5,"previous":"prime-number-theory.html","next":"sieve-of-eratosthenes.html"});

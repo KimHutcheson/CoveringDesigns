@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2743","number":2743,"title":"Dirichlet's approximation theorem","section":"Pure Mathematics","depth":5,"previous":"lagrange-s-theorem-number-theory.html","next":"liouville-number.html"});

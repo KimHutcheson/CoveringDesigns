@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0702","number":702,"title":"Algebraic combinatorics","section":"Pure Mathematics","depth":5,"previous":"algebraic-combinatorics.html","next":"young-tableau.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2966","number":2966,"title":"Quadratic Forms","section":"Pure Mathematics","depth":5,"previous":"continued-fractions.html","next":"dynamics-in-number-theory.html"});

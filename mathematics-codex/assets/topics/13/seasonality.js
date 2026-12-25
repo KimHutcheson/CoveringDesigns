@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3403","number":3403,"title":"Seasonality","section":"Applied Mathematics","depth":6,"previous":"trend-statistics.html","next":"autocorrelation--time-series.html"});

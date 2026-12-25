@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1190","number":1190,"title":"Integral calculus","section":"Pure Mathematics","depth":5,"previous":"differential-calculus.html","next":"fundamental-theorem-of-calculus--calculus.html"});

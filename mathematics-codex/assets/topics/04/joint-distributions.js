@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1105","number":1105,"title":"Joint Distributions","section":"Pure Mathematics","depth":5,"previous":"continuous-distributions.html","next":"expectation-and-variance.html"});

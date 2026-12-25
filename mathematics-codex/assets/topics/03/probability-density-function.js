@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0837","number":837,"title":"Probability density function","section":"Pure Mathematics","depth":6,"previous":"cumulative-distribution-function.html","next":"moment-generating-function.html"});

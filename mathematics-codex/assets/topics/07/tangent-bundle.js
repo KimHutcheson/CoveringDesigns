@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1982","number":1982,"title":"Tangent bundle","section":"Pure Mathematics","depth":5,"previous":"tangent-space--differential-geometry.html","next":"differential-form.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2867","number":2867,"title":"Freiman's theorem","section":"Pure Mathematics","depth":5,"previous":"cauchydavenport-theorem.html","next":"hardylittlewood-circle-method.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0252","number":252,"title":"Bitset incidence matrices","section":"Pure Mathematics","depth":8,"previous":"exact-verification.html","next":"exhaustive-enumeration.html"});

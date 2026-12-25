@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3714","number":3714,"title":"Greedy algorithm","section":"Applied Mathematics","depth":4,"previous":"ant-colony-optimization-algorithms.html","next":"operations-research.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0173","number":173,"title":"MERLIN mathematics guide","section":"Pure Mathematics","depth":6,"previous":"lottery-science-chapter-1.html","next":"mathematical-foundations--lottery-mathematics.html"});

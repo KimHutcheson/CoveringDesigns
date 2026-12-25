@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3480","number":3480,"title":"Kaplan–Meier estimator","section":"Applied Mathematics","depth":5,"previous":"hazard-ratio.html","next":"cox-proportional-hazards-model.html"});

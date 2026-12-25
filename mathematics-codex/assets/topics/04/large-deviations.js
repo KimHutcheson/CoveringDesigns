@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1019","number":1019,"title":"Large deviations","section":"Pure Mathematics","depth":4,"previous":"directed-percolation.html","next":"large-deviations-theory--large-deviations.html"});

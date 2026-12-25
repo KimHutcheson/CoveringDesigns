@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1257","number":1257,"title":"Line integral","section":"Pure Mathematics","depth":5,"previous":"improper-integral--integration-theory.html","next":"surface-integral.html"});

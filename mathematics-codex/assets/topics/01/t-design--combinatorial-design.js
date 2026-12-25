@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0348","number":348,"title":"t-design","section":"Pure Mathematics","depth":5,"previous":"steiner-system--combinatorial-design-2.html","next":"pairwise-balanced-design--combinatorial-design.html"});

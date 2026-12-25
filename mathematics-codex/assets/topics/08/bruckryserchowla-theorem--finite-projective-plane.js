@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2172","number":2172,"title":"Bruck–Ryser–Chowla theorem","section":"Pure Mathematics","depth":6,"previous":"desarguesian-plane--finite-projective-plane.html","next":"fano-plane--finite-geometry.html"});

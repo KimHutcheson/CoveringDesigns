@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n4004","number":4004,"title":"General And Recreational","section":"History And Education","depth":3,"previous":"mathematical-outreach.html","next":"recreational-mathematics.html"});

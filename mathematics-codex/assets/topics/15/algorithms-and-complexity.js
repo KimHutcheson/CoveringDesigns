@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3956","number":3956,"title":"Algorithms And Complexity","section":"Applied Mathematics","depth":4,"previous":"theoretical-computer-science.html","next":"automata-theory.html"});

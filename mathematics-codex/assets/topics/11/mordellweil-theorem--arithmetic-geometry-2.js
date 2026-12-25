@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2760","number":2760,"title":"Mordell–Weil theorem","section":"Pure Mathematics","depth":5,"previous":"hasse-s-theorem-on-elliptic-curves--elliptic-curve.html","next":"hasse-principle.html"});

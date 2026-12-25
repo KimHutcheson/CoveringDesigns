@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3814","number":3814,"title":"General relativity","section":"Applied Mathematics","depth":4,"previous":"special-relativity.html","next":"einstein-field-equations--general-relativity.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0155","number":155,"title":"Pair cooccurrence heatmap","section":"Pure Mathematics","depth":8,"previous":"number-frequency-distribution.html","next":"gap-vectors.html"});

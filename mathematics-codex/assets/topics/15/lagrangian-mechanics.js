@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3773","number":3773,"title":"Lagrangian mechanics","section":"Applied Mathematics","depth":4,"previous":"classical-mechanics.html","next":"hamiltonian-mechanics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2242","number":2242,"title":"Delaunay triangulation","section":"Pure Mathematics","depth":5,"previous":"voronoi-diagram--computational-geometry.html","next":"polygon-triangulation.html"});

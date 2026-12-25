@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0996","number":996,"title":"Stochastic Burgers' equation","section":"Pure Mathematics","depth":5,"previous":"interacting-particle-system.html","next":"random-walks--probability.html"});

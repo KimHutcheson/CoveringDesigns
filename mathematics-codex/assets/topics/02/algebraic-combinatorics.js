@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0701","number":701,"title":"Algebraic combinatorics","section":"Pure Mathematics","depth":4,"previous":"tabu-search--metaheuristics.html","next":"algebraic-combinatorics--algebraic-combinatorics.html"});

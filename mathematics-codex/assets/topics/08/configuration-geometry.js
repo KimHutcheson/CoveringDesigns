@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2126","number":2126,"title":"Configuration Geometry","section":"Pure Mathematics","depth":5,"previous":"tiling-problems.html","next":"incidence-geometry--discrete-geometry.html"});

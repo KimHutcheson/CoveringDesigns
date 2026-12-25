@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0918","number":918,"title":"Quadratic variation","section":"Pure Mathematics","depth":6,"previous":"optional-stopping-theorem.html","next":"doob-s-martingale-inequality.html"});

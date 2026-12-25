@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0199","number":199,"title":"Universal coverage (ULCP)","section":"Pure Mathematics","depth":7,"previous":"match-geometry.html","next":"universal-lottery-coverage-problem.html"});

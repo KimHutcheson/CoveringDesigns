@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0469","number":469,"title":"Algorithmic graph theory","section":"Pure Mathematics","depth":4,"previous":"forbidden-subgraph-problem.html","next":"graph-algorithm.html"});

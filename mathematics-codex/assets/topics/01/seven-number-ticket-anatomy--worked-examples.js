@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0267","number":267,"title":"Seven number ticket anatomy","section":"Pure Mathematics","depth":8,"previous":"worked-examples.html","next":"reading-winning-claims--worked-examples.html"});

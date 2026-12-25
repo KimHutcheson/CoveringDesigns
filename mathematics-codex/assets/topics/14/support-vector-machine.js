@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3528","number":3528,"title":"Support vector machine","section":"Applied Mathematics","depth":5,"previous":"decision-tree-learning.html","next":"random-forest.html"});

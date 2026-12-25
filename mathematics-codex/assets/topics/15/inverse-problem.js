@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3910","number":3910,"title":"Inverse problem","section":"Applied Mathematics","depth":4,"previous":"inverse-problems-and-imaging.html","next":"regularization-mathematics--inverse-problems-and-imaging.html"});

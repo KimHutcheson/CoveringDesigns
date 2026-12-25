@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0534","number":534,"title":"Set cover problem","section":"Pure Mathematics","depth":5,"previous":"covering-array--covering-designs.html","next":"greedy-set-cover-algorithm--set-cover-problem-2.html"});

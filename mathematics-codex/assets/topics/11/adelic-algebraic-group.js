@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2811","number":2811,"title":"Adelic algebraic group","section":"Pure Mathematics","depth":5,"previous":"langlands-program.html","next":"hecke-algebra--automorphic-forms.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2862","number":2862,"title":"Waring's problem","section":"Pure Mathematics","depth":5,"previous":"additive-number-theory--additive-number-theory.html","next":"goldbach-s-conjecture--additive-number-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0387","number":387,"title":"Inclusion–exclusion principle","section":"Pure Mathematics","depth":5,"previous":"binomial-coefficient--enumerative-combinatorics.html","next":"generating-function.html"});

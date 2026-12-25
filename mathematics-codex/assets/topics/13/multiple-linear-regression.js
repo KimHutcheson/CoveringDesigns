@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3365","number":3365,"title":"Multiple linear regression","section":"Applied Mathematics","depth":5,"previous":"linear-regression--regression-analysis.html","next":"generalized-linear-model--regression-analysis.html"});

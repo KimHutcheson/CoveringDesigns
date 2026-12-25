@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1999","number":1999,"title":"Exterior derivative","section":"Pure Mathematics","depth":5,"previous":"hopfrinow-theorem.html","next":"differential-geometry-of-curves.html"});

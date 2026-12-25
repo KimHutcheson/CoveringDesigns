@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1848","number":1848,"title":"Waldhausen K-theory","section":"Pure Mathematics","depth":5,"previous":"quillen-s-q-construction.html","next":"milnor-k-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3859","number":3859,"title":"Reaction–diffusion system","section":"Applied Mathematics","depth":4,"previous":"evolutionary-game-theory.html","next":"biostatistics--mathematical-biology.html"});

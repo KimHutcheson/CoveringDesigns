@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2317","number":2317,"title":"Kaehler Geometry","section":"Pure Mathematics","depth":5,"previous":"non-euclidean-geometry--additional-geometric-theories.html","next":"tropical-geometry.html"});

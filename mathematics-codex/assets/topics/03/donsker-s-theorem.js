@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0865","number":865,"title":"Donsker's theorem","section":"Pure Mathematics","depth":5,"previous":"levy-s-continuity-theorem.html","next":"convergence-in-distribution.html"});

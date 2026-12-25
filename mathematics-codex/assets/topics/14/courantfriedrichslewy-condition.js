@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3646","number":3646,"title":"Courant–Friedrichs–Lewy condition","section":"Applied Mathematics","depth":4,"previous":"adaptive-mesh-refinement.html","next":"multigrid-method.html"});

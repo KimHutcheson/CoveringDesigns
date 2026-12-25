@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3141","number":3141,"title":"Bishop's constructive mathematics","section":"Pure Mathematics","depth":5,"previous":"constructive-analysis.html","next":"realizability.html"});

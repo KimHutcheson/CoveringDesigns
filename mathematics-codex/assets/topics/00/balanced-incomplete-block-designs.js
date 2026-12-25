@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0081","number":81,"title":"Balanced incomplete block designs","section":"Pure Mathematics","depth":9,"previous":"steiner-triple-systems.html","next":"algebraic-constructions.html"});

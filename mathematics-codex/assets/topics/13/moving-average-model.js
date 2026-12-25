@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3409","number":3409,"title":"Moving-average model","section":"Applied Mathematics","depth":5,"previous":"autoregressive-model--time-series-analysis.html","next":"arima--time-series-analysis.html"});

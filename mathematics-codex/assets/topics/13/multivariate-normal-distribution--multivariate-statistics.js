@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3398","number":3398,"title":"Multivariate normal distribution","section":"Applied Mathematics","depth":5,"previous":"covariance-matrix.html","next":"principal-components.html"});

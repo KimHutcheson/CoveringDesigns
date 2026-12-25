@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0453","number":453,"title":"Mantel's theorem","section":"Pure Mathematics","depth":6,"previous":"extremal-graph-theory--turan-s-theorem.html","next":"erdosstone-theorem.html"});

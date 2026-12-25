@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3666","number":3666,"title":"Feasible region","section":"Applied Mathematics","depth":5,"previous":"objective-function.html","next":"constraint-mathematics.html"});

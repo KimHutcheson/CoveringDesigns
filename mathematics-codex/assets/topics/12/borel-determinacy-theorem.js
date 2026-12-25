@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3052","number":3052,"title":"Borel determinacy theorem","section":"Pure Mathematics","depth":5,"previous":"polish-space--descriptive-set-theory.html","next":"borel-equivalence-relation--descriptive-set-theory.html"});

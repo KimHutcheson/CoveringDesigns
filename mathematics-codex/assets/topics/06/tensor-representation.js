@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1683","number":1683,"title":"Tensor representation","section":"Pure Mathematics","depth":5,"previous":"modular-representation-theory.html","next":"peterweyl-theorem.html"});

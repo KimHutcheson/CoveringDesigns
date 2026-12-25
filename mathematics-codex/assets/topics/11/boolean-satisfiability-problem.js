@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2977","number":2977,"title":"Boolean satisfiability problem","section":"Pure Mathematics","depth":5,"previous":"normal-form-logic.html","next":"resolution-logic.html"});

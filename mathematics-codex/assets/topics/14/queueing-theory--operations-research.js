@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3722","number":3722,"title":"Queueing theory","section":"Applied Mathematics","depth":4,"previous":"inventory-theory.html","next":"scheduling-production-processes.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2839","number":2839,"title":"Class field theory","section":"Pure Mathematics","depth":5,"previous":"algebraic-and-local-class-field-theory.html","next":"local-class-field-theory.html"});

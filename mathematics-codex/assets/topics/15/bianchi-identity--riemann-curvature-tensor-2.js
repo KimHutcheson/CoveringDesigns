@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3787","number":3787,"title":"Bianchi identity","section":"Applied Mathematics","depth":6,"previous":"sectional-curvature--riemann-curvature-tensor-3.html","next":"curvature-operator--riemann-curvature-tensor-2.html"});

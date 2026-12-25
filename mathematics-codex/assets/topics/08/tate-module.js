@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2099","number":2099,"title":"Tate module","section":"Pure Mathematics","depth":5,"previous":"mordellweil-theorem--arithmetic-geometry.html","next":"etale-cohomology.html"});

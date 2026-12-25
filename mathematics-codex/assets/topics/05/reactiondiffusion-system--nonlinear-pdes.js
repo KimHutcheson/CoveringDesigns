@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1464","number":1464,"title":"Reaction–diffusion system","section":"Pure Mathematics","depth":5,"previous":"kortewegde-vries-equation.html","next":"free-boundary-problem.html"});

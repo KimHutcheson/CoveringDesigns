@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3716","number":3716,"title":"Operations research","section":"Applied Mathematics","depth":4,"previous":"operations-research.html","next":"transportation-problem.html"});

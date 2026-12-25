@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0539","number":539,"title":"Integer programming","section":"Pure Mathematics","depth":6,"previous":"linear-programming-relaxation--set-cover-problem-2.html","next":"mixed-integer-programming--integer-programming-2.html"});

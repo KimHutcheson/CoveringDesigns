@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2820","number":2820,"title":"q-expansion","section":"Pure Mathematics","depth":6,"previous":"cusp-form--modular-form.html","next":"modular-curve--modular-form.html"});

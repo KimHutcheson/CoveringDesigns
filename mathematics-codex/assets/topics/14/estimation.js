@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3589","number":3589,"title":"Estimation","section":"Applied Mathematics","depth":5,"previous":"statistical-inference--statistics.html","next":"hypothesis-testing--statistical-inference.html"});

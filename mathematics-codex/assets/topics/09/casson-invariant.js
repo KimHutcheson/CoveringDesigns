@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2484","number":2484,"title":"Casson invariant","section":"Pure Mathematics","depth":5,"previous":"kirby-calculus.html","next":"hyperbolic-3-manifold--low-dimensional-topology.html"});

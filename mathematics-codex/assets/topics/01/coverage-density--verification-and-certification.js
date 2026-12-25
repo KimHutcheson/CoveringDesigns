@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0254","number":254,"title":"Coverage density","section":"Pure Mathematics","depth":8,"previous":"exhaustive-enumeration.html","next":"lower-and-upper-bounds.html"});

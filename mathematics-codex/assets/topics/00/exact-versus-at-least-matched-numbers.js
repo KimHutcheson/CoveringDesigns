@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0193","number":193,"title":"Exact versus at least matched numbers","section":"Pure Mathematics","depth":8,"previous":"prize-division-probabilities.html","next":"the-lottery-coverage-problems.html"});

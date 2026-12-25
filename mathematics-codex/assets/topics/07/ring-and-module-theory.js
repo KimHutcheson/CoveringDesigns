@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1911","number":1911,"title":"Ring And Module Theory","section":"Pure Mathematics","depth":4,"previous":"exact-algebraic-computation.html","next":"associative-rings.html"});

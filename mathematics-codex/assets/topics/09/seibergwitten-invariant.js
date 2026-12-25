@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2482","number":2482,"title":"Seiberg–Witten invariant","section":"Pure Mathematics","depth":5,"previous":"heegaard-floer-homology.html","next":"kirby-calculus.html"});

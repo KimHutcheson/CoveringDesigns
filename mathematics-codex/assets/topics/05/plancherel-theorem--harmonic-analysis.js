@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1346","number":1346,"title":"Plancherel theorem","section":"Pure Mathematics","depth":5,"previous":"fourier-inversion-theorem--harmonic-analysis.html","next":"littlewoodpaley-theory.html"});

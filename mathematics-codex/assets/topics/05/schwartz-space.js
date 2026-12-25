@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1482","number":1482,"title":"Schwartz space","section":"Pure Mathematics","depth":5,"previous":"weak-derivative--distribution-theory.html","next":"tempered-distribution.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2933","number":2933,"title":"Lattice-based cryptography","section":"Pure Mathematics","depth":5,"previous":"quadratic-residuosity-problem.html","next":"number-theoretic-transform.html"});

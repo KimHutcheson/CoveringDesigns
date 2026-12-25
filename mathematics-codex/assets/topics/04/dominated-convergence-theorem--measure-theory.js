@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1240","number":1240,"title":"Dominated convergence theorem","section":"Pure Mathematics","depth":5,"previous":"monotone-convergence-theorem--measure-theory.html","next":"fubini-s-theorem--measure-theory.html"});

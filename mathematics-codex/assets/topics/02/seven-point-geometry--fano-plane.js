@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0575","number":575,"title":"Seven-point geometry","section":"Pure Mathematics","depth":6,"previous":"fano-plane--finite-incidence-structures.html","next":"steiner-system--fano-plane-2.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3590","number":3590,"title":"Hypothesis Testing","section":"Applied Mathematics","depth":5,"previous":"estimation.html","next":"confidence-intervals--statistical-inference.html"});

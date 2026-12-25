@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1077","number":1077,"title":"Kullback–Leibler divergence","section":"Pure Mathematics","depth":5,"previous":"entropy-information-theory.html","next":"mutual-information.html"});

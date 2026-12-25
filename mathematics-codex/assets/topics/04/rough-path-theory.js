@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1124","number":1124,"title":"Rough Path Theory","section":"Pure Mathematics","depth":5,"previous":"stochastic-differential-equations--stochastic-analysis.html","next":"malliavin-calculus--stochastic-analysis.html"});

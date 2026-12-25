@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3889","number":3889,"title":"Machine learning","section":"Applied Mathematics","depth":4,"previous":"machine-learning-mathematics.html","next":"statistical-learning-theory--machine-learning-mathematics.html"});

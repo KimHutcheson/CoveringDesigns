@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2160","number":2160,"title":"Blocking set","section":"Pure Mathematics","depth":7,"previous":"incidence-geometry--fano-plane-2.html","next":"matroid--fano-plane-2.html"});

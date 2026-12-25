@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0547","number":547,"title":"Set covering","section":"Pure Mathematics","depth":5,"previous":"hitting-set--set-cover-problem-2.html","next":"covering-code--covering-designs.html"});

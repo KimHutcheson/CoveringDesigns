@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0997","number":997,"title":"Random walks","section":"Pure Mathematics","depth":4,"previous":"stochastic-burgers-equation--stochastic-pdes.html","next":"random-walk--random-walks.html"});

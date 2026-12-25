@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3900","number":3900,"title":"Kernel method","section":"Applied Mathematics","depth":4,"previous":"backpropagation--machine-learning-mathematics.html","next":"gaussian-process--machine-learning-mathematics.html"});

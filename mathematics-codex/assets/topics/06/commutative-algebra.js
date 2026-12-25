@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1706","number":1706,"title":"Commutative algebra","section":"Pure Mathematics","depth":4,"previous":"artinian-ring.html","next":"noetherian-ring--commutative-algebra.html"});

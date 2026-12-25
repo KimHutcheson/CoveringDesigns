@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1576","number":1576,"title":"Global Inverse Theorems","section":"Pure Mathematics","depth":5,"previous":"nonlinear-operators.html","next":"analysis-on-manifolds.html"});

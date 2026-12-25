@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3760","number":3760,"title":"Strange attractor","section":"Applied Mathematics","depth":5,"previous":"bifurcation--dynamical-system-2.html","next":"nonlinear-system.html"});

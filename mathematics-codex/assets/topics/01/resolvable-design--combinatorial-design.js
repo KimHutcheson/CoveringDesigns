@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0350","number":350,"title":"Resolvable design","section":"Pure Mathematics","depth":5,"previous":"pairwise-balanced-design--combinatorial-design.html","next":"difference-set.html"});

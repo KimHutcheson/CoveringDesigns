@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0167","number":167,"title":"Ten number systems","section":"Pure Mathematics","depth":8,"previous":"reduced-eight-number-wheels.html","next":"thirteen-number-systems.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2025","number":2025,"title":"Hopf–Rinow theorem","section":"Pure Mathematics","depth":7,"previous":"jacobi-field--geodesic.html","next":"sectional-curvature--riemannian-manifold.html"});

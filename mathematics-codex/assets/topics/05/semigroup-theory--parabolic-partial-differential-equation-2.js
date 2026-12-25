@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1425","number":1425,"title":"Semigroup theory","section":"Pure Mathematics","depth":6,"previous":"maximum-principle--parabolic-partial-differential-equation-2.html","next":"parabolic-regularity--parabolic-partial-differential-equation.html"});

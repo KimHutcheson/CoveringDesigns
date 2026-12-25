@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1296","number":1296,"title":"Holomorphic function","section":"Pure Mathematics","depth":5,"previous":"complex-analysis.html","next":"cauchyriemann-equations.html"});

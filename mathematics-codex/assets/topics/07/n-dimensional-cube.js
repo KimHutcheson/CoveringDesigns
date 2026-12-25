@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1930","number":1930,"title":"n dimensional cube","section":"Pure Mathematics","depth":5,"previous":"coin-rotation-paradox.html","next":"projective-planes--research-focus.html"});

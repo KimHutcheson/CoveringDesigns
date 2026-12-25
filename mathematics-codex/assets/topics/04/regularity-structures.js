@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1148","number":1148,"title":"Regularity Structures","section":"Pure Mathematics","depth":5,"previous":"stochastic-wave-equation--stochastic-partial-differential-equations.html","next":"singular-spde.html"});

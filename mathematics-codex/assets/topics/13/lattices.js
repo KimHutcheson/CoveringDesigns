@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3268","number":3268,"title":"Lattices","section":"Pure Mathematics","depth":5,"previous":"partial-orders.html","next":"domain-theory--order-and-domain-theory.html"});

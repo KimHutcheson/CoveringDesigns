@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2874","number":2874,"title":"Zero Sum Problems","section":"Pure Mathematics","depth":5,"previous":"waring-problem.html","next":"additive-combinatorics--additive-number-theory.html"});

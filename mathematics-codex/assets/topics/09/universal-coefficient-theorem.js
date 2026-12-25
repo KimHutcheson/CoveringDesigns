@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2378","number":2378,"title":"Universal coefficient theorem","section":"Pure Mathematics","depth":6,"previous":"poincare-duality.html","next":"sheaf-cohomology--cohomology.html"});

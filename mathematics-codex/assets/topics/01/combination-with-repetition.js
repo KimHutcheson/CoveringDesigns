@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0383","number":383,"title":"Combination with repetition","section":"Pure Mathematics","depth":6,"previous":"multiset.html","next":"combinatorial-number-system--combination.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3897","number":3897,"title":"Transformer (deep learning architecture)","section":"Applied Mathematics","depth":5,"previous":"convolutional-neural-network.html","next":"universal-approximation-theorem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2149","number":2149,"title":"Support Functions","section":"Pure Mathematics","depth":5,"previous":"polytopes-and-polyhedra.html","next":"minkowski-geometry.html"});

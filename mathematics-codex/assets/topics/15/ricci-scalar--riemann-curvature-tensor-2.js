@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3785","number":3785,"title":"Ricci scalar","section":"Applied Mathematics","depth":6,"previous":"ricci-tensor--riemann-curvature-tensor-2.html","next":"sectional-curvature--riemann-curvature-tensor-3.html"});

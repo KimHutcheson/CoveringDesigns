@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1412","number":1412,"title":"Initial value problem","section":"Pure Mathematics","depth":6,"previous":"boundary-condition.html","next":"weak-solution--partial-differential-equation.html"});

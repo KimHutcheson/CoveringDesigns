@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0086","number":86,"title":"Difference families","section":"Pure Mathematics","depth":9,"previous":"orbits-and-stabilizers.html","next":"automorphism-groups.html"});

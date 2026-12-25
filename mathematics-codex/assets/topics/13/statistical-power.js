@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3326","number":3326,"title":"Statistical power","section":"Applied Mathematics","depth":6,"previous":"significance-level.html","next":"p-value--frequentist-inference.html"});

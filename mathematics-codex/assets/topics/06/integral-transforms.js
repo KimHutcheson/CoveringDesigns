@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1572","number":1572,"title":"Integral Transforms","section":"Pure Mathematics","depth":5,"previous":"special-functions.html","next":"nonlinear-and-global-analysis.html"});

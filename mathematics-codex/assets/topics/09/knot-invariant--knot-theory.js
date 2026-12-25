@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2467","number":2467,"title":"Knot invariant","section":"Pure Mathematics","depth":5,"previous":"knot-mathematics.html","next":"jones-polynomial--knot-theory.html"});

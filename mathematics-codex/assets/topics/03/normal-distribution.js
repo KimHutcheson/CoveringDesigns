@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0849","number":849,"title":"Normal distribution","section":"Pure Mathematics","depth":5,"previous":"poisson-distribution.html","next":"exponential-distribution.html"});

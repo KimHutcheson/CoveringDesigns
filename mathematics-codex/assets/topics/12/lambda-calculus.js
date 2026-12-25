@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3184","number":3184,"title":"Lambda calculus","section":"Pure Mathematics","depth":5,"previous":"lambda-calculus-and-combinators.html","next":"untyped-lambda-calculus.html"});

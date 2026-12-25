@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2018","number":2018,"title":"Curvature operator","section":"Pure Mathematics","depth":7,"previous":"bianchi-identity.html","next":"geodesic--riemannian-manifold.html"});

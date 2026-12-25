@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0681","number":681,"title":"Binary integer programming","section":"Pure Mathematics","depth":7,"previous":"branch-and-cut--integer-programming-4.html","next":"knapsack-problem--integer-programming-4.html"});

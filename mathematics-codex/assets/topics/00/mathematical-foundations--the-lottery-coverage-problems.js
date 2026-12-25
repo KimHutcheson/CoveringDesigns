@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0196","number":196,"title":"Mathematical foundations","section":"Pure Mathematics","depth":7,"previous":"lottery-coverage-theory.html","next":"sample-space.html"});

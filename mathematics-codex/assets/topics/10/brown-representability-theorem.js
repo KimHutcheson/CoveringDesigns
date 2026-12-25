@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2589","number":2589,"title":"Brown representability theorem","section":"Pure Mathematics","depth":5,"previous":"generalized-cohomology-theory.html","next":"steenrod-algebra.html"});

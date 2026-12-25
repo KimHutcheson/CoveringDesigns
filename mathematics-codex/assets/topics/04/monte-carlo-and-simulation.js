@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1085","number":1085,"title":"Monte Carlo and simulation","section":"Pure Mathematics","depth":4,"previous":"conditional-entropy.html","next":"monte-carlo-method.html"});

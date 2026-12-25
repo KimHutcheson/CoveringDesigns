@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2036","number":2036,"title":"Curvature operator","section":"Pure Mathematics","depth":6,"previous":"bianchi-identity--riemann-curvature-tensor.html","next":"ricci-curvature--riemannian-geometry.html"});

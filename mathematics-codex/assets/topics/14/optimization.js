@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3663","number":3663,"title":"Optimization","section":"Applied Mathematics","depth":3,"previous":"computational-model-validation.html","next":"mathematical-optimization.html"});

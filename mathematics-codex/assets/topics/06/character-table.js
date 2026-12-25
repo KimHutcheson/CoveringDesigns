@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1666","number":1666,"title":"Character table","section":"Pure Mathematics","depth":5,"previous":"composition-series.html","next":"permutation-group--finite-group-theory.html"});

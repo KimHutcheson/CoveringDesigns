@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3603","number":3603,"title":"Functional Data Analysis","section":"Applied Mathematics","depth":5,"previous":"spatial-statistics--additional-statistical-fields.html","next":"topological-data-analysis--additional-statistical-fields.html"});

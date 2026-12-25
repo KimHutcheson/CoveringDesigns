@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0270","number":270,"title":"Statistics and expected value","section":"Pure Mathematics","depth":7,"previous":"probability-statistics-and-evaluation.html","next":"monte-carlo-verification--probability-statistics-and-evaluation.html"});

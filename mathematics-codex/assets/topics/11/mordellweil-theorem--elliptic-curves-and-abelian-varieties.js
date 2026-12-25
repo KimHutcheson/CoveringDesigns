@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2782","number":2782,"title":"Mordell–Weil theorem","section":"Pure Mathematics","depth":5,"previous":"elliptic-curve-group.html","next":"torsion-point--elliptic-curves-and-abelian-varieties.html"});

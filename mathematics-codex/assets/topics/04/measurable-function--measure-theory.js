@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1238","number":1238,"title":"Measurable function","section":"Pure Mathematics","depth":5,"previous":"fubini-s-theorem.html","next":"monotone-convergence-theorem--measure-theory.html"});

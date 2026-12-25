@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1341","number":1341,"title":"Fourier multiplier","section":"Pure Mathematics","depth":6,"previous":"convolution-theorem.html","next":"short-time-fourier-transform.html"});

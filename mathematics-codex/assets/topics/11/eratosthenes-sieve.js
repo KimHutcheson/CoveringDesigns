@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2855","number":2855,"title":"Eratosthenes sieve","section":"Pure Mathematics","depth":5,"previous":"combinatorial-sieve.html","next":"bombierivinogradov-theorem.html"});

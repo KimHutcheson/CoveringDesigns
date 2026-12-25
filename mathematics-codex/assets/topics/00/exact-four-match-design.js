@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0203","number":203,"title":"Exact four match design","section":"Pure Mathematics","depth":8,"previous":"worked-universal-design.html","next":"global-guarantee.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0451","number":451,"title":"Clique (graph theory)","section":"Pure Mathematics","depth":6,"previous":"complete-graph--turan-s-theorem.html","next":"extremal-graph-theory--turan-s-theorem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3543","number":3543,"title":"Importance sampling","section":"Applied Mathematics","depth":6,"previous":"monte-carlo-method--computational-statistics.html","next":"rejection-sampling--monte-carlo-method.html"});

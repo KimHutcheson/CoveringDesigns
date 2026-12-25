@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3256","number":3256,"title":"Sat Solving","section":"Pure Mathematics","depth":5,"previous":"automated-theorem-proving--computational-logic.html","next":"smt-solving.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0423","number":423,"title":"Graph theory","section":"Pure Mathematics","depth":4,"previous":"partition-function-number-theory.html","next":"graph-discrete-mathematics.html"});

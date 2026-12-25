@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3891","number":3891,"title":"Gradient descent","section":"Applied Mathematics","depth":4,"previous":"statistical-learning-theory--machine-learning-mathematics.html","next":"neural-network-machine-learning.html"});

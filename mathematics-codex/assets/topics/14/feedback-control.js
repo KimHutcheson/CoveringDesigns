@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3742","number":3742,"title":"Feedback control","section":"Applied Mathematics","depth":4,"previous":"state-space-representation--control-theory.html","next":"stability-theory--control-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3736","number":3736,"title":"Calculus of variations","section":"Applied Mathematics","depth":4,"previous":"bangbang-control.html","next":"hamiltonjacobibellman-equation.html"});

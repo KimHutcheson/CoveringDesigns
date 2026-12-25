@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0549","number":549,"title":"Lotto design","section":"Pure Mathematics","depth":5,"previous":"covering-code--covering-designs.html","next":"lottery-wheel--covering-designs.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2167","number":2167,"title":"Matroid minor","section":"Pure Mathematics","depth":8,"previous":"matroid-intersection--matroid-3.html","next":"order-of-a-projective-plane--finite-projective-plane.html"});

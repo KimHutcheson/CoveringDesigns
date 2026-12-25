@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1415","number":1415,"title":"Laplace's equation","section":"Pure Mathematics","depth":6,"previous":"elliptic-partial-differential-equation--partial-differential-equations.html","next":"poisson-s-equation--elliptic-partial-differential-equation.html"});

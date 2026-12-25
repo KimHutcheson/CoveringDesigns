@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3107","number":3107,"title":"Complexity class","section":"Pure Mathematics","depth":5,"previous":"computational-complexity-theory.html","next":"p-complexity.html"});

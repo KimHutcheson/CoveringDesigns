@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3849","number":3849,"title":"Quantum entanglement","section":"Applied Mathematics","depth":4,"previous":"density-matrix.html","next":"operator-algebra--quantum-mathematics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2786","number":2786,"title":"Isogeny","section":"Pure Mathematics","depth":5,"previous":"complex-multiplication.html","next":"abelian-variety--elliptic-curves-and-abelian-varieties.html"});

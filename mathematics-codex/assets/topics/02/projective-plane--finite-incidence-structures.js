@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0593","number":593,"title":"Projective plane","section":"Pure Mathematics","depth":5,"previous":"bruckryserchowla-theorem--finite-incidence-structures.html","next":"coding-theory.html"});

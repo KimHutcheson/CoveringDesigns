@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1444","number":1444,"title":"Sobolev inequality","section":"Pure Mathematics","depth":6,"previous":"poincare-inequality.html","next":"weak-solution--sobolev-space.html"});

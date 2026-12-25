@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3640","number":3640,"title":"Adaptive finite element method","section":"Applied Mathematics","depth":5,"previous":"stiffness-matrix.html","next":"finite-volume-method.html"});

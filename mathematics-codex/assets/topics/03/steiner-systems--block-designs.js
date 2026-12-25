@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0770","number":770,"title":"Steiner Systems","section":"Pure Mathematics","depth":6,"previous":"balanced-incomplete-block-designs--block-designs.html","next":"covering-designs--combinatorial-design-theory.html"});

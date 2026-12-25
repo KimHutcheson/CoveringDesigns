@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2920","number":2920,"title":"Balog–Szemerédi–Gowers theorem","section":"Pure Mathematics","depth":5,"previous":"freiman-s-theorem--arithmetic-combinatorics.html","next":"sum-product-phenomenon.html"});

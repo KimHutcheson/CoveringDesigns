@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3258","number":3258,"title":"Logic Programming","section":"Pure Mathematics","depth":5,"previous":"smt-solving.html","next":"formal-verification--computational-logic.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0241","number":241,"title":"Integer programming","section":"Pure Mathematics","depth":8,"previous":"cp-sat--search-and-optimization.html","next":"depth-first-search--search-and-optimization.html"});

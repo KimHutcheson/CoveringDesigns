@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0862","number":862,"title":"Large deviations theory","section":"Pure Mathematics","depth":5,"previous":"law-of-the-iterated-logarithm.html","next":"ergodic-theorem.html"});

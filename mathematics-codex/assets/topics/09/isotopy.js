@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2434","number":2434,"title":"Isotopy","section":"Pure Mathematics","depth":5,"previous":"cobordism.html","next":"immersion-mathematics--differential-topology.html"});

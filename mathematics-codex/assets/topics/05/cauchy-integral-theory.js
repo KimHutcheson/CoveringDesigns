@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1319","number":1319,"title":"Cauchy Integral Theory","section":"Pure Mathematics","depth":5,"previous":"holomorphic-functions.html","next":"conformal-mappings.html"});

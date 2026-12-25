@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1818","number":1818,"title":"Universal enveloping algebra","section":"Pure Mathematics","depth":5,"previous":"cartan-subalgebra.html","next":"semisimple-lie-algebra.html"});

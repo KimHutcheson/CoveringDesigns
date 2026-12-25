@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2492","number":2492,"title":"Principal bundle","section":"Pure Mathematics","depth":5,"previous":"vector-bundle.html","next":"fiber-bundle--manifolds-and-bundles.html"});

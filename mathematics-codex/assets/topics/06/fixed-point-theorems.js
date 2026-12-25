@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1574","number":1574,"title":"Fixed Point Theorems","section":"Pure Mathematics","depth":5,"previous":"nonlinear-and-global-analysis.html","next":"nonlinear-operators.html"});

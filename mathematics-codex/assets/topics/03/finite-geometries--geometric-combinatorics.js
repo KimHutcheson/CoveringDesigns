@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0785","number":785,"title":"Finite Geometries","section":"Pure Mathematics","depth":5,"previous":"incidence-configurations.html","next":"projective-planes--finite-geometries.html"});

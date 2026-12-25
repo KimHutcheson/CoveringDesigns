@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1525","number":1525,"title":"Ergodic theory","section":"Pure Mathematics","depth":5,"previous":"strange-attractor.html","next":"ergodic-theorem--dynamical-systems-and-ergodic-analysis.html"});

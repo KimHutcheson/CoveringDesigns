@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1397","number":1397,"title":"Parabolic partial differential equation","section":"Pure Mathematics","depth":6,"previous":"schauder-estimates.html","next":"heat-equation.html"});

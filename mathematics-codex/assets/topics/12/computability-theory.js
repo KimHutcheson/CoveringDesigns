@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3083","number":3083,"title":"Computability theory","section":"Pure Mathematics","depth":4,"previous":"elementary-embedding--large-cardinals.html","next":"computability-theory--computability-theory.html"});

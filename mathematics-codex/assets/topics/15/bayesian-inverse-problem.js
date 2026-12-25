@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3918","number":3918,"title":"Bayesian inverse problem","section":"Applied Mathematics","depth":4,"previous":"compressed-sensing--inverse-problems-and-imaging.html","next":"radon-transform--inverse-problems-and-imaging.html"});

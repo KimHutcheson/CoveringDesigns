@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2693","number":2693,"title":"Tauberian theorem","section":"Pure Mathematics","depth":5,"previous":"explicit-formulae-for-l-functions.html","next":"sieve-theory.html"});

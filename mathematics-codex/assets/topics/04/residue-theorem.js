@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1166","number":1166,"title":"Residue theorem","section":"Pure Mathematics","depth":5,"previous":"integration-of-x-to-the-power-x.html","next":"cauchy-integral-formula.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1134","number":1134,"title":"Concentration Inequalities","section":"Pure Mathematics","depth":5,"previous":"large-deviations--advanced-probability.html","next":"coupling.html"});

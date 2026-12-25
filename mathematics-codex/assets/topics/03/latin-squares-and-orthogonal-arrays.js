@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0777","number":777,"title":"Latin Squares And Orthogonal Arrays","section":"Pure Mathematics","depth":5,"previous":"packing-designs.html","next":"lottery-wheels.html"});

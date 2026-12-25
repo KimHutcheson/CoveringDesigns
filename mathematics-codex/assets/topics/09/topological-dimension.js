@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2358","number":2358,"title":"Topological dimension","section":"Pure Mathematics","depth":5,"previous":"inductive-dimension.html","next":"continuum-topology.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1497","number":1497,"title":"Weierstrass approximation theorem","section":"Pure Mathematics","depth":5,"previous":"approximation-theory--approximation-theory.html","next":"polynomial-approximation.html"});

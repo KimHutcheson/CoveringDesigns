@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1181","number":1181,"title":"Extreme value theorem","section":"Pure Mathematics","depth":5,"previous":"mean-value-theorem.html","next":"real-analytic-function.html"});

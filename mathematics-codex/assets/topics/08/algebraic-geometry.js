@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2063","number":2063,"title":"Algebraic geometry","section":"Pure Mathematics","depth":4,"previous":"gromov-s-nonsqueezing-theorem.html","next":"algebraic-variety.html"});

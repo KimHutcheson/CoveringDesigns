@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1927","number":1927,"title":"Disappearing square puzzle","section":"Pure Mathematics","depth":5,"previous":"research-focus--geometry.html","next":"collapsing-triangles.html"});

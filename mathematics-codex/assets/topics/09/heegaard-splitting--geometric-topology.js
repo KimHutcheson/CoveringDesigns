@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2457","number":2457,"title":"Heegaard splitting","section":"Pure Mathematics","depth":5,"previous":"dehn-surgery--geometric-topology.html","next":"topology-of-manifolds.html"});

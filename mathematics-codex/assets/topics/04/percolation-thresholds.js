@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1130","number":1130,"title":"Percolation Thresholds","section":"Pure Mathematics","depth":5,"previous":"random-walks-on-graphs.html","next":"interacting-particle-systems.html"});

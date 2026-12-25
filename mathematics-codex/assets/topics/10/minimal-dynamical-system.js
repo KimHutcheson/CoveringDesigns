@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2555","number":2555,"title":"Minimal dynamical system","section":"Pure Mathematics","depth":5,"previous":"topological-entropy.html","next":"symbolic-dynamics.html"});

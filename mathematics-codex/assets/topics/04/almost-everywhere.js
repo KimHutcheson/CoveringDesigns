@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1234","number":1234,"title":"Almost everywhere","section":"Pure Mathematics","depth":6,"previous":"simple-function--lebesgue-integration.html","next":"dominated-convergence-theorem.html"});

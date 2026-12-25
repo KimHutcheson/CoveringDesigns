@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2904","number":2904,"title":"Algebraic number","section":"Pure Mathematics","depth":5,"previous":"transcendental-number--transcendence-theory.html","next":"lindemannweierstrass-theorem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3559","number":3559,"title":"Peaks over threshold","section":"Applied Mathematics","depth":5,"previous":"generalized-pareto-distribution.html","next":"block-maxima-method.html"});

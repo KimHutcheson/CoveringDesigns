@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3803","number":3803,"title":"Navier–Stokes equations","section":"Applied Mathematics","depth":4,"previous":"constitutive-equation.html","next":"reynolds-number.html"});

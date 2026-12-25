@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2783","number":2783,"title":"Torsion point","section":"Pure Mathematics","depth":5,"previous":"mordellweil-theorem--elliptic-curves-and-abelian-varieties.html","next":"elliptic-curve-cryptography--elliptic-curves-and-abelian-varieties.html"});

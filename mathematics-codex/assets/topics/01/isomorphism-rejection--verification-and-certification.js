@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0257","number":257,"title":"Isomorphism rejection","section":"Pure Mathematics","depth":8,"previous":"optimality-certificates.html","next":"lottery-wheel-examples.html"});

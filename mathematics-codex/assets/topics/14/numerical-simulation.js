@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3654","number":3654,"title":"Numerical simulation","section":"Applied Mathematics","depth":4,"previous":"distributed-computing.html","next":"floating-point-arithmetic.html"});

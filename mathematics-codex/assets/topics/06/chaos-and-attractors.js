@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1557","number":1557,"title":"Chaos And Attractors","section":"Pure Mathematics","depth":5,"previous":"bifurcation-theory--dynamical-systems.html","next":"lyapunov-exponents.html"});

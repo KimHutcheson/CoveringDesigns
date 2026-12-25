@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3088","number":3088,"title":"Turing completeness","section":"Pure Mathematics","depth":6,"previous":"halting-problem.html","next":"computability-theory--turing-machine.html"});

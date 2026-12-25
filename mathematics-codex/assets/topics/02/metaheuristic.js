@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0690","number":690,"title":"Metaheuristic","section":"Pure Mathematics","depth":5,"previous":"constraint-programming--combinatorial-optimization.html","next":"set-cover.html"});

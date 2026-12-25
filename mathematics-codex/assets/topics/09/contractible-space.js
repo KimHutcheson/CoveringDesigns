@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2368","number":2368,"title":"Contractible space","section":"Pure Mathematics","depth":6,"previous":"loop-space.html","next":"homotopy-group--algebraic-topology.html"});

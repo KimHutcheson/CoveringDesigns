@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3697","number":3697,"title":"Global optimization","section":"Applied Mathematics","depth":5,"previous":"cooling-schedule.html","next":"metaheuristic--simulated-annealing.html"});

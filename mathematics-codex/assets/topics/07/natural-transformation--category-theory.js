@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1797","number":1797,"title":"Natural transformation","section":"Pure Mathematics","depth":5,"previous":"exact-functor--functor.html","next":"adjunction-category-theory.html"});

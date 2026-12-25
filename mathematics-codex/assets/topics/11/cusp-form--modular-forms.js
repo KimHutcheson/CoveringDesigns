@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2798","number":2798,"title":"Cusp form","section":"Pure Mathematics","depth":5,"previous":"l-function--modular-form.html","next":"eisenstein-series--modular-forms.html"});

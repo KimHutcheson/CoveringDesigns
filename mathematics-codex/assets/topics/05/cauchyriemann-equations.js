@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1297","number":1297,"title":"Cauchy–Riemann equations","section":"Pure Mathematics","depth":6,"previous":"holomorphic-function.html","next":"analytic-function.html"});

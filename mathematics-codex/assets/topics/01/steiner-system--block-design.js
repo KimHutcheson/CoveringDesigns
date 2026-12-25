@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0344","number":344,"title":"Steiner system","section":"Pure Mathematics","depth":6,"previous":"pairwise-balanced-design--block-design.html","next":"fisher-s-inequality--block-design.html"});

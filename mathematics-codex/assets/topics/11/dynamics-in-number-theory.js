@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2967","number":2967,"title":"Dynamics In Number Theory","section":"Pure Mathematics","depth":5,"previous":"quadratic-forms.html","next":"arithmetic-statistics.html"});

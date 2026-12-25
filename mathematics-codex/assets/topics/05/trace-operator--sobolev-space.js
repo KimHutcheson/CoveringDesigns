@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1493","number":1493,"title":"Trace operator","section":"Pure Mathematics","depth":6,"previous":"weak-solution--sobolev-space-2.html","next":"fourier-transform-of-distributions.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0589","number":589,"title":"Partial geometry","section":"Pure Mathematics","depth":5,"previous":"generalized-quadrangle.html","next":"symmetric-design--finite-incidence-structures.html"});

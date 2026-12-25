@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1442","number":1442,"title":"Sobolev embedding theorem","section":"Pure Mathematics","depth":6,"previous":"weak-derivative.html","next":"poincare-inequality.html"});

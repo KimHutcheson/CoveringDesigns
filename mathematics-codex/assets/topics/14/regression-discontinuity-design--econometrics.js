@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3576","number":3576,"title":"Regression discontinuity design","section":"Applied Mathematics","depth":5,"previous":"generalized-method-of-moments.html","next":"information-and-decision-statistics.html"});

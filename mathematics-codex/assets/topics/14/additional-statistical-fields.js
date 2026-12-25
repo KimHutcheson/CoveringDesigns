@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3600","number":3600,"title":"Additional Statistical Fields","section":"Applied Mathematics","depth":4,"previous":"regularization.html","next":"survival-analysis--additional-statistical-fields.html"});

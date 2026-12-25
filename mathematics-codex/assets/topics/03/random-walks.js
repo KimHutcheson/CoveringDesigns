@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0811","number":811,"title":"Random walks","section":"Pure Mathematics","depth":5,"previous":"dice-sliding-and-rigid-body-motion.html","next":"conditional-probability--research-focus.html"});

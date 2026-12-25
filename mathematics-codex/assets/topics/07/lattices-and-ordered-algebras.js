@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1882","number":1882,"title":"Lattices And Ordered Algebras","section":"Pure Mathematics","depth":5,"previous":"congruence-relations.html","next":"order-and-lattice-theory.html"});

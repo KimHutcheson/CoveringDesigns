@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3765","number":3765,"title":"Attractor","section":"Applied Mathematics","depth":4,"previous":"lyapunov-exponent--dynamical-systems.html","next":"limit-cycle--dynamical-systems.html"});

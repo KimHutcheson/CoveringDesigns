@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2478","number":2478,"title":"3-manifold","section":"Pure Mathematics","depth":5,"previous":"low-dimensional-topology--low-dimensional-topology.html","next":"4-manifold--low-dimensional-topology.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2274","number":2274,"title":"Contact geometry","section":"Pure Mathematics","depth":5,"previous":"statistical-manifold.html","next":"geometric-topology-and-low-dimensions.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1686","number":1686,"title":"Lie Algebra Representations","section":"Pure Mathematics","depth":5,"previous":"group-representations.html","next":"representations-of-algebras.html"});

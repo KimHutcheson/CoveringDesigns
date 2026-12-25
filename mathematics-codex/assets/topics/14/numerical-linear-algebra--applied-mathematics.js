@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3621","number":3621,"title":"Numerical linear algebra","section":"Applied Mathematics","depth":3,"previous":"error-and-stability-analysis.html","next":"numerical-linear-algebra--numerical-linear-algebra.html"});

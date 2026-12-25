@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0532","number":532,"title":"Covering number","section":"Pure Mathematics","depth":5,"previous":"turan-system--covering-design.html","next":"covering-array--covering-designs.html"});

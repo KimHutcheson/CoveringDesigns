@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3158","number":3158,"title":"Modal and temporal logic","section":"Pure Mathematics","depth":4,"previous":"sheaf-mathematics--category-logic-and-toposes.html","next":"modal-logic.html"});

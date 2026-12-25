@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2266","number":2266,"title":"Spectral triple","section":"Pure Mathematics","depth":5,"previous":"noncommutative-geometry.html","next":"connes-embedding-problem.html"});

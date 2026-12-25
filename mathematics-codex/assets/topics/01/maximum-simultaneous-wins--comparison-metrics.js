@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0279","number":279,"title":"Maximum simultaneous wins","section":"Pure Mathematics","depth":8,"previous":"variance-and-covariance.html","next":"probability-of-breaking-even--comparison-metrics.html"});

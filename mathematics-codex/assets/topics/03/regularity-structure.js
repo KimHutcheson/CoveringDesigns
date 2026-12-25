@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0978","number":978,"title":"Regularity structure","section":"Pure Mathematics","depth":6,"previous":"spacetime-white-noise.html","next":"martingale-solution.html"});

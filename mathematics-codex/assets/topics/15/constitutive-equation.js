@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3802","number":3802,"title":"Constitutive equation","section":"Applied Mathematics","depth":4,"previous":"strain-mechanics.html","next":"navierstokes-equations--continuum-mechanics.html"});

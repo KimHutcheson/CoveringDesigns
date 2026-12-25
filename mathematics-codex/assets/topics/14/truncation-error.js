@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3615","number":3615,"title":"Truncation error","section":"Applied Mathematics","depth":4,"previous":"finite-difference-method.html","next":"condition-number.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2439","number":2439,"title":"Transversality","section":"Pure Mathematics","depth":5,"previous":"smooth-manifolds--differential-topology.html","next":"handle-decompositions.html"});

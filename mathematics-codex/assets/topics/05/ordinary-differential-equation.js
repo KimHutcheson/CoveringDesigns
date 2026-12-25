@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1373","number":1373,"title":"Ordinary differential equation","section":"Pure Mathematics","depth":5,"previous":"ordinary-differential-equations.html","next":"initial-value-problem.html"});

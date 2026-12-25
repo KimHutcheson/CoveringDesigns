@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0989","number":989,"title":"Stochastic wave equation","section":"Pure Mathematics","depth":5,"previous":"stochastic-heat-equation--stochastic-pdes.html","next":"spacetime-white-noise--stochastic-pdes.html"});

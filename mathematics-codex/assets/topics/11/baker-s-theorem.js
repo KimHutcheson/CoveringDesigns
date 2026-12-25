@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2907","number":2907,"title":"Baker's theorem","section":"Pure Mathematics","depth":5,"previous":"gelfondschneider-theorem.html","next":"schanuel-s-conjecture.html"});

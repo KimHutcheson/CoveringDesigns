@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2905","number":2905,"title":"Lindemann–Weierstrass theorem","section":"Pure Mathematics","depth":5,"previous":"algebraic-number--transcendence-theory.html","next":"gelfondschneider-theorem.html"});

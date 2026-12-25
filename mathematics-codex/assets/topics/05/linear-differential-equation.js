@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1376","number":1376,"title":"Linear differential equation","section":"Pure Mathematics","depth":5,"previous":"picardlindelof-theorem.html","next":"boundary-value-problem.html"});

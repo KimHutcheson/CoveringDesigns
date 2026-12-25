@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3082","number":3082,"title":"Elementary embedding","section":"Pure Mathematics","depth":5,"previous":"reinhardt-cardinal.html","next":"computability-theory.html"});

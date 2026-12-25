@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0212","number":212,"title":"Two stage selection","section":"Pure Mathematics","depth":8,"previous":"worked-conditional-design.html","next":"conditional-guarantees.html"});

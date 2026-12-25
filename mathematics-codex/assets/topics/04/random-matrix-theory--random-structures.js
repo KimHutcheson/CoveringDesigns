@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1139","number":1139,"title":"Random Matrix Theory","section":"Pure Mathematics","depth":5,"previous":"random-structures.html","next":"random-graphs--random-structures.html"});

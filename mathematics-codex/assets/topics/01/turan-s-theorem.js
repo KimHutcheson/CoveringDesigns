@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0448","number":448,"title":"Turán's theorem","section":"Pure Mathematics","depth":5,"previous":"extremal-graph-theory--extremal-graph-theory.html","next":"turan-graph.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1348","number":1348,"title":"Singular integral","section":"Pure Mathematics","depth":5,"previous":"littlewoodpaley-theory.html","next":"calderonzygmund-theory.html"});

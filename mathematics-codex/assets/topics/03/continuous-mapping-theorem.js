@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0859","number":859,"title":"Continuous mapping theorem","section":"Pure Mathematics","depth":5,"previous":"slutsky-s-theorem.html","next":"berryesseen-theorem.html"});

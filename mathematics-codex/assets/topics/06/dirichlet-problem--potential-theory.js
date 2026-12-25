@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1511","number":1511,"title":"Dirichlet problem","section":"Pure Mathematics","depth":5,"previous":"green-s-function--potential-theory.html","next":"neumann-boundary-condition.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2313","number":2313,"title":"Geometric Decompositions","section":"Pure Mathematics","depth":5,"previous":"coarse-geometry.html","next":"additional-geometric-theories.html"});

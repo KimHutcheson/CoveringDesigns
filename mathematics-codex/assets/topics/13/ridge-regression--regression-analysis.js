@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3369","number":3369,"title":"Ridge regression","section":"Applied Mathematics","depth":5,"previous":"poisson-regression.html","next":"lasso-statistics--regression-analysis.html"});

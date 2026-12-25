@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2460","number":2460,"title":"Knot And Link Theory","section":"Pure Mathematics","depth":5,"previous":"low-dimensional-topology.html","next":"knot-polynomials.html"});

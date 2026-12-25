@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1909","number":1909,"title":"Symbolic Linear Algebra","section":"Pure Mathematics","depth":5,"previous":"monomial-orders.html","next":"exact-algebraic-computation.html"});

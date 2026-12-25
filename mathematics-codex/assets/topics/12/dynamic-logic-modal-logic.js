@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3164","number":3164,"title":"Dynamic logic (modal logic)","section":"Pure Mathematics","depth":5,"previous":"computation-tree-logic.html","next":"epistemic-logic.html"});

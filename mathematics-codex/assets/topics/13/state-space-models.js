@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3419","number":3419,"title":"State Space Models","section":"Applied Mathematics","depth":5,"previous":"moving-average-models.html","next":"spectral-time-series.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0800","number":800,"title":"Combinatorial Species","section":"Pure Mathematics","depth":5,"previous":"topological-combinatorics.html","next":"asymptotic-combinatorics.html"});

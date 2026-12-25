@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1543","number":1543,"title":"WKB approximation","section":"Pure Mathematics","depth":5,"previous":"saddle-point-method.html","next":"stationary-phase-approximation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3737","number":3737,"title":"Hamilton–Jacobi–Bellman equation","section":"Applied Mathematics","depth":4,"previous":"calculus-of-variations--optimal-control.html","next":"stochastic-control.html"});

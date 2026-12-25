@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1509","number":1509,"title":"Subharmonic function","section":"Pure Mathematics","depth":5,"previous":"harmonic-function--potential-theory.html","next":"green-s-function--potential-theory.html"});

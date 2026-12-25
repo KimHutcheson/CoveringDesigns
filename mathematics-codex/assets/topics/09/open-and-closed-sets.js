@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2332","number":2332,"title":"Open And Closed Sets","section":"Pure Mathematics","depth":5,"previous":"quotient-space-topology.html","next":"topological-spaces.html"});

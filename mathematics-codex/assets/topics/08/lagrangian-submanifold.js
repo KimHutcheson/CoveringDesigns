@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2049","number":2049,"title":"Lagrangian submanifold","section":"Pure Mathematics","depth":6,"previous":"symplectic-form.html","next":"hamiltonian-vector-field.html"});

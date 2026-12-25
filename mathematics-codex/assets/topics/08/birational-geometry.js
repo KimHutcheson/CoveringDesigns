@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2079","number":2079,"title":"Birational geometry","section":"Pure Mathematics","depth":5,"previous":"moduli-space--algebraic-geometry.html","next":"algebraic-varieties.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0790","number":790,"title":"Erdos Distance Problems","section":"Pure Mathematics","depth":5,"previous":"geometric-hypergraphs.html","next":"coding-and-finite-structures.html"});

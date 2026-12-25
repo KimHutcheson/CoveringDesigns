@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2800","number":2800,"title":"Hecke operator","section":"Pure Mathematics","depth":5,"previous":"eisenstein-series--modular-forms.html","next":"modular-curve--modular-forms.html"});

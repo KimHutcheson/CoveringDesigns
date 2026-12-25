@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1709","number":1709,"title":"Krull dimension","section":"Pure Mathematics","depth":5,"previous":"localization-commutative-algebra.html","next":"prime-ideal.html"});

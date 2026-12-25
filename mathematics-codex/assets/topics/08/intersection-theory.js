@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2075","number":2075,"title":"Intersection theory","section":"Pure Mathematics","depth":5,"previous":"sheaf-cohomology.html","next":"algebraic-surface--algebraic-geometry.html"});

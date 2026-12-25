@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1138","number":1138,"title":"Random Structures","section":"Pure Mathematics","depth":4,"previous":"extreme-value-theory.html","next":"random-matrix-theory--random-structures.html"});

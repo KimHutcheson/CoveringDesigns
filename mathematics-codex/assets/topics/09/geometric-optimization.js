@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2252","number":2252,"title":"Geometric Optimization","section":"Pure Mathematics","depth":5,"previous":"geometric-algorithms.html","next":"fractal-geometry--geometry.html"});

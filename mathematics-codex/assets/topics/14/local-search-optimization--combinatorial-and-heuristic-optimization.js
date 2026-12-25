@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3710","number":3710,"title":"Local search (optimization)","section":"Applied Mathematics","depth":4,"previous":"tabu-search--combinatorial-and-heuristic-optimization.html","next":"branch-and-bound--combinatorial-and-heuristic-optimization.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3958","number":3958,"title":"Computational Geometry","section":"Applied Mathematics","depth":4,"previous":"automata-theory.html","next":"randomized-algorithms.html"});

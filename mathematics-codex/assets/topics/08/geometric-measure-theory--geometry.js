@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2226","number":2226,"title":"Geometric measure theory","section":"Pure Mathematics","depth":4,"previous":"geometric-measure-theory.html","next":"hausdorff-measure.html"});

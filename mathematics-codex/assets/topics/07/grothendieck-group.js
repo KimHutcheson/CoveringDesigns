@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1842","number":1842,"title":"Grothendieck group","section":"Pure Mathematics","depth":5,"previous":"algebraic-k-theory--algebraic-k-theory.html","next":"k0-group.html"});

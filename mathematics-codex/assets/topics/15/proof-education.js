@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3994","number":3994,"title":"Proof Education","section":"History And Education","depth":4,"previous":"mathematical-reasoning.html","next":"misconceptions-and-learning.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1675","number":1675,"title":"Character theory","section":"Pure Mathematics","depth":5,"previous":"irreducible-representation.html","next":"irreducible-characters.html"});

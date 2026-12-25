@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3552","number":3552,"title":"Variational Bayesian methods","section":"Applied Mathematics","depth":5,"previous":"approximate-bayesian-computation.html","next":"sequential-monte-carlo--computational-statistics.html"});

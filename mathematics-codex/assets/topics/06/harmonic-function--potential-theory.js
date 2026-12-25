@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1508","number":1508,"title":"Harmonic function","section":"Pure Mathematics","depth":5,"previous":"potential-theory--potential-theory.html","next":"subharmonic-function.html"});

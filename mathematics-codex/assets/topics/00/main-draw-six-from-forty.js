@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0188","number":188,"title":"Main draw: six from forty","section":"Pure Mathematics","depth":8,"previous":"nz-lotto-sample-spaces.html","next":"bonus-ball-one-from-thirty-four.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0513","number":513,"title":"Covering design","section":"Pure Mathematics","depth":5,"previous":"covering-designs--combinatorics.html","next":"covering-number--covering-design.html"});

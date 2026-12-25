@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3399","number":3399,"title":"Principal Components","section":"Applied Mathematics","depth":5,"previous":"multivariate-normal-distribution--multivariate-statistics.html","next":"time-series-analysis.html"});

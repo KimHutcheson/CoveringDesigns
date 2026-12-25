@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2417","number":2417,"title":"Extraordinary cohomology theory","section":"Pure Mathematics","depth":5,"previous":"group-cohomology.html","next":"cohomology-operation.html"});

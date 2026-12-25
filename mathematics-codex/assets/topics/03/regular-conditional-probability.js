@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0872","number":872,"title":"Regular conditional probability","section":"Pure Mathematics","depth":5,"previous":"law-of-total-expectation.html","next":"conditional-distribution.html"});

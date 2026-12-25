@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2654","number":2654,"title":"Wilson's theorem","section":"Pure Mathematics","depth":6,"previous":"sophie-germain-prime.html","next":"greatest-common-divisor.html"});

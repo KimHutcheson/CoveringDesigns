@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0009","number":9,"title":"Lottery Science · Book and overview","section":"Pure Mathematics","depth":7,"previous":"lottery-coverage-theory-merlin-help.html","next":"mathematical-foundations.html"});

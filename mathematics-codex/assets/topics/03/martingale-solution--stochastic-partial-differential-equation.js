@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0987","number":987,"title":"Martingale solution","section":"Pure Mathematics","depth":6,"previous":"regularity-structure--stochastic-partial-differential-equation.html","next":"stochastic-heat-equation--stochastic-pdes.html"});

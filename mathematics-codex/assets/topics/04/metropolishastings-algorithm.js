@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1099","number":1099,"title":"Metropolis–Hastings algorithm","section":"Pure Mathematics","depth":5,"previous":"bootstrap-particle-filter.html","next":"gibbs-sampling.html"});

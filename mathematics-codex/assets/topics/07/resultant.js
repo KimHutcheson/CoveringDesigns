@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1900","number":1900,"title":"Resultant","section":"Pure Mathematics","depth":5,"previous":"grobner-basis--computational-algebra.html","next":"elimination-theory.html"});

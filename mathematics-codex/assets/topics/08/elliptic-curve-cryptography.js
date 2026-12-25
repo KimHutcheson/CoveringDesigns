@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2092","number":2092,"title":"Elliptic curve cryptography","section":"Pure Mathematics","depth":6,"previous":"torsion-point.html","next":"hasse-s-theorem-on-elliptic-curves.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1504","number":1504,"title":"Orthogonal polynomial","section":"Pure Mathematics","depth":5,"previous":"best-uniform-approximation.html","next":"pade-approximant.html"});

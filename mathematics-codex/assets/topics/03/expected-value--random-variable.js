@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0834","number":834,"title":"Expected value","section":"Pure Mathematics","depth":6,"previous":"probability-distribution.html","next":"variance--random-variable.html"});

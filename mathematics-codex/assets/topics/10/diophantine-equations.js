@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2718","number":2718,"title":"Diophantine equations","section":"Pure Mathematics","depth":4,"previous":"class-field-theory.html","next":"diophantine-equation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3283","number":3283,"title":"Simulation based inference","section":"Applied Mathematics","depth":5,"previous":"hypothesis-testing.html","next":"expected-value-and-variance.html"});

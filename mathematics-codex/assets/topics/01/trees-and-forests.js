@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0441","number":441,"title":"Trees And Forests","section":"Pure Mathematics","depth":5,"previous":"graphs-and-digraphs.html","next":"connectivity-and-planarity.html"});

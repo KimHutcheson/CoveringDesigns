@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3232","number":3232,"title":"Reverse mathematics","section":"Pure Mathematics","depth":4,"previous":"constructive-mathematics--foundations-of-mathematics.html","next":"reverse-mathematics--reverse-mathematics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1100","number":1100,"title":"Gibbs sampling","section":"Pure Mathematics","depth":5,"previous":"metropolishastings-algorithm.html","next":"variance-reduction--monte-carlo-and-simulation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3299","number":3299,"title":"Statistical inference","section":"Applied Mathematics","depth":5,"previous":"interval-estimation.html","next":"descriptive-statistics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3730","number":3730,"title":"Pontryagin's maximum principle","section":"Applied Mathematics","depth":4,"previous":"optimal-control--optimal-control.html","next":"dynamic-programming.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2672","number":2672,"title":"Sophie Germain prime","section":"Pure Mathematics","depth":5,"previous":"bertrand-s-postulate.html","next":"mersenne-prime--prime-number-theory.html"});

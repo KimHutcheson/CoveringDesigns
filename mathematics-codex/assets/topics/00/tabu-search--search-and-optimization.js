@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0245","number":245,"title":"Tabu search","section":"Pure Mathematics","depth":8,"previous":"simulated-annealing--search-and-optimization.html","next":"genetic-algorithms--search-and-optimization.html"});

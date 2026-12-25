@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1608","number":1608,"title":"Rank And Nullity","section":"Pure Mathematics","depth":6,"previous":"matrix-decompositions--matrix-theory.html","next":"linear-transformations.html"});

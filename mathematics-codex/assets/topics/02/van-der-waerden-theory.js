@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0646","number":646,"title":"Van Der Waerden Theory","section":"Pure Mathematics","depth":5,"previous":"structural-ramsey-theory.html","next":"probabilistic-combinatorics.html"});

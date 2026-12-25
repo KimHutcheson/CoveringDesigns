@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1020","number":1020,"title":"Large deviations theory","section":"Pure Mathematics","depth":5,"previous":"large-deviations.html","next":"cramer-s-theorem-large-deviations.html"});

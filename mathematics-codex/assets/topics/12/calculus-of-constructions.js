@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3125","number":3125,"title":"Calculus of constructions","section":"Pure Mathematics","depth":6,"previous":"proof-assistant.html","next":"intuitionistic-type-theory.html"});

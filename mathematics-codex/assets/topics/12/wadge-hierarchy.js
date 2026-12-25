@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3055","number":3055,"title":"Wadge hierarchy","section":"Pure Mathematics","depth":5,"previous":"perfect-set-property--descriptive-set-theory.html","next":"effective-descriptive-set-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1094","number":1094,"title":"Importance sampling","section":"Pure Mathematics","depth":5,"previous":"markov-chain-monte-carlo--monte-carlo-and-simulation.html","next":"rejection-sampling--monte-carlo-and-simulation.html"});

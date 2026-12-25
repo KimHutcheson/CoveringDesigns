@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1347","number":1347,"title":"Littlewood–Paley theory","section":"Pure Mathematics","depth":5,"previous":"plancherel-theorem--harmonic-analysis.html","next":"singular-integral.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2985","number":2985,"title":"Universal quantification","section":"Pure Mathematics","depth":6,"previous":"predicate-mathematical-logic.html","next":"existential-quantification.html"});

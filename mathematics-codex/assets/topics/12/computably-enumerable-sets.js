@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3104","number":3104,"title":"Computably Enumerable Sets","section":"Pure Mathematics","depth":5,"previous":"decidability.html","next":"computational-complexity--mathematical-logic.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3212","number":3212,"title":"Foundations of mathematics","section":"Pure Mathematics","depth":5,"previous":"foundations-of-mathematics.html","next":"mathematical-logic--foundations-of-mathematics.html"});

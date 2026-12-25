@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3263","number":3263,"title":"Categorical Semantics","section":"Pure Mathematics","depth":5,"previous":"internal-logic--categorical-logic.html","next":"cartesian-closed-categories.html"});

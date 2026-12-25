@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0407","number":407,"title":"Generating Functions","section":"Pure Mathematics","depth":5,"previous":"permutations-and-combinations.html","next":"ordinary-generating-functions.html"});

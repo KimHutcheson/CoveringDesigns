@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1654","number":1654,"title":"Finite Simple Groups","section":"Pure Mathematics","depth":6,"previous":"sylow-theorems--finite-groups.html","next":"infinite-groups.html"});

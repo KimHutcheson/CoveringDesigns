@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0306","number":306,"title":"Exact verification engine","section":"Pure Mathematics","depth":7,"previous":"sql-server-draw-database--software-and-interactive-laboratories.html","next":"multithreaded-simulation.html"});

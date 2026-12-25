@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3682","number":3682,"title":"Mixed-integer programming","section":"Applied Mathematics","depth":5,"previous":"integer-programming--optimization.html","next":"branch-and-bound--integer-programming-6.html"});

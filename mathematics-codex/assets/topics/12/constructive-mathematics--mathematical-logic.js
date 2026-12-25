@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3136","number":3136,"title":"Constructive mathematics","section":"Pure Mathematics","depth":4,"previous":"proof-assistants.html","next":"constructivism-philosophy-of-mathematics.html"});

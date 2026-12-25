@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0269","number":269,"title":"Probability, statistics and evaluation","section":"Pure Mathematics","depth":6,"previous":"reading-winning-claims--worked-examples.html","next":"statistics-and-expected-value--probability-statistics-and-evaluation.html"});

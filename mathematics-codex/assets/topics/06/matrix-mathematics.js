@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1595","number":1595,"title":"Matrix (mathematics)","section":"Pure Mathematics","depth":5,"previous":"linear-map.html","next":"eigenvalues-and-eigenvectors.html"});

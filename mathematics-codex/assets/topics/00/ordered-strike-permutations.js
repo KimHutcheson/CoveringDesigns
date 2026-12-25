@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0191","number":191,"title":"Ordered Strike permutations","section":"Pure Mathematics","depth":8,"previous":"powerball-one-from-fourteen.html","next":"prize-division-probabilities.html"});

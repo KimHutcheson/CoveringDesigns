@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1146","number":1146,"title":"Stochastic Heat Equation","section":"Pure Mathematics","depth":5,"previous":"spde-well-posedness.html","next":"stochastic-wave-equation--stochastic-partial-differential-equations.html"});

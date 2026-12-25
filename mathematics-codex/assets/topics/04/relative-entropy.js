@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1080","number":1080,"title":"Relative entropy","section":"Pure Mathematics","depth":5,"previous":"cross-entropy.html","next":"shannon-s-source-coding-theorem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2000","number":2000,"title":"Differential geometry of curves","section":"Pure Mathematics","depth":5,"previous":"exterior-derivative.html","next":"smooth-manifolds.html"});

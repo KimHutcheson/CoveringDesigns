@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3772","number":3772,"title":"Classical mechanics","section":"Applied Mathematics","depth":4,"previous":"mathematical-physics--mathematical-physics.html","next":"lagrangian-mechanics.html"});

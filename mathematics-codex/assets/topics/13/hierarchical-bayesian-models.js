@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3353","number":3353,"title":"Hierarchical Bayesian Models","section":"Applied Mathematics","depth":5,"previous":"posterior-inference.html","next":"markov-chain-monte-carlo--bayesian-statistics.html"});

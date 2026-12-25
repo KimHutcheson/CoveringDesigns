@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2773","number":2773,"title":"Elliptic curves and abelian varieties","section":"Pure Mathematics","depth":4,"previous":"arithmetic-moduli.html","next":"elliptic-curve--elliptic-curves-and-abelian-varieties.html"});

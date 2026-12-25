@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2272","number":2272,"title":"Fisher information metric","section":"Pure Mathematics","depth":5,"previous":"information-geometry.html","next":"statistical-manifold.html"});

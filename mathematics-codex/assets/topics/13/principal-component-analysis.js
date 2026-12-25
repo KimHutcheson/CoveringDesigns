@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3390","number":3390,"title":"Principal component analysis","section":"Applied Mathematics","depth":5,"previous":"multivariate-statistics--multivariate-statistics.html","next":"factor-analysis.html"});

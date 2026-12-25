@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3473","number":3473,"title":"Finite population correction","section":"Applied Mathematics","depth":5,"previous":"horvitzthompson-estimator.html","next":"nonresponse-bias.html"});

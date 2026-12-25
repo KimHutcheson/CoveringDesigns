@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3878","number":3878,"title":"Information theory","section":"Applied Mathematics","depth":4,"previous":"information-theory-and-communications.html","next":"shannon-entropy.html"});

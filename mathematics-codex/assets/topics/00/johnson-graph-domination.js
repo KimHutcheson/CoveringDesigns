@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0205","number":205,"title":"Johnson graph domination","section":"Pure Mathematics","depth":8,"previous":"global-guarantee.html","next":"minimum-cardinality-proof.html"});

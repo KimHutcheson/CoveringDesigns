@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1798","number":1798,"title":"Adjunction (category theory)","section":"Pure Mathematics","depth":5,"previous":"natural-transformation--category-theory.html","next":"limit-category-theory.html"});

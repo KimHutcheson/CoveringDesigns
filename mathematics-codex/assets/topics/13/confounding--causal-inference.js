@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3433","number":3433,"title":"Confounding","section":"Applied Mathematics","depth":5,"previous":"directed-acyclic-graph.html","next":"instrumental-variables-estimation.html"});

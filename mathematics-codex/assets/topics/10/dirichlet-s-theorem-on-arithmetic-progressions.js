@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2670","number":2670,"title":"Dirichlet's theorem on arithmetic progressions","section":"Pure Mathematics","depth":5,"previous":"goldbach-s-conjecture.html","next":"bertrand-s-postulate.html"});

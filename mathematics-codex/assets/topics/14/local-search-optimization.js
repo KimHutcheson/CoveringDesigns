@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3699","number":3699,"title":"Local search (optimization)","section":"Applied Mathematics","depth":5,"previous":"metaheuristic--simulated-annealing.html","next":"combinatorial-optimization--simulated-annealing.html"});

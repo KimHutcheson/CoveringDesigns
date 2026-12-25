@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3322","number":3322,"title":"Alternative hypothesis","section":"Applied Mathematics","depth":6,"previous":"null-hypothesis.html","next":"type-i-and-type-ii-errors.html"});

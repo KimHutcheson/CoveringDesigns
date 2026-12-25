@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1039","number":1039,"title":"Logarithmic Sobolev inequality","section":"Pure Mathematics","depth":5,"previous":"gaussian-concentration-inequality.html","next":"sub-gaussian-distribution.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3930","number":3930,"title":"Social choice theory","section":"Applied Mathematics","depth":4,"previous":"markov-decision-process.html","next":"mathematical-optimization--applied-mathematics.html"});

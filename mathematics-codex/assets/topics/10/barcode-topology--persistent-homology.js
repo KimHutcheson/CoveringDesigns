@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2614","number":2614,"title":"Barcode (topology)","section":"Pure Mathematics","depth":6,"previous":"persistence-module--persistent-homology.html","next":"vietorisrips-complex--persistent-homology.html"});

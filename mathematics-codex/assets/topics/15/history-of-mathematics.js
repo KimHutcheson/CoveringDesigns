@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3968","number":3968,"title":"History Of Mathematics","section":"History And Education","depth":3,"previous":"history-and-education.html","next":"ancient-mathematics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1467","number":1467,"title":"Calculus of variations","section":"Pure Mathematics","depth":4,"previous":"blow-up-mathematics.html","next":"calculus-of-variations--calculus-of-variations.html"});

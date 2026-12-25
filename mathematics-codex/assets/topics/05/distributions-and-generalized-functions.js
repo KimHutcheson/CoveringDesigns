@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1276","number":1276,"title":"Distributions And Generalized Functions","section":"Pure Mathematics","depth":5,"previous":"functional-operators.html","next":"operator-theory.html"});

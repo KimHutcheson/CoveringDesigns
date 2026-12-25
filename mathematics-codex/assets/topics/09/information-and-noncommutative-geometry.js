@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2264","number":2264,"title":"Information and noncommutative geometry","section":"Pure Mathematics","depth":4,"previous":"sierpinski-triangle.html","next":"noncommutative-geometry.html"});

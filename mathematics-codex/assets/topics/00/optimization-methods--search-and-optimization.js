@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0236","number":236,"title":"Optimization methods","section":"Pure Mathematics","depth":8,"previous":"search-and-optimization.html","next":"optimization-and-greedy-search.html"});

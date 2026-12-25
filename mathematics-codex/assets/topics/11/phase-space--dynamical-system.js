@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2938","number":2938,"title":"Phase space","section":"Pure Mathematics","depth":6,"previous":"dynamical-system--arithmetic-dynamics-and-special-numbers.html","next":"orbit-dynamics--dynamical-system.html"});

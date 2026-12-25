@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3145","number":3145,"title":"Law of excluded middle","section":"Pure Mathematics","depth":5,"previous":"kleene-s-realizability-interpretation.html","next":"proof-by-construction.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3568","number":3568,"title":"Panel data","section":"Applied Mathematics","depth":5,"previous":"econometrics--econometrics.html","next":"instrumental-variables-estimation--econometrics.html"});

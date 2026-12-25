@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2184","number":2184,"title":"Matroid intersection","section":"Pure Mathematics","depth":7,"previous":"matroid-duality--matroid-4.html","next":"matroid-minor--matroid-4.html"});

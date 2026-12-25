@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0412","number":412,"title":"Advanced enumeration","section":"Pure Mathematics","depth":4,"previous":"bijection-methods.html","next":"exponential-generating-function--advanced-enumeration.html"});

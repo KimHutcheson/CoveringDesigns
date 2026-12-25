@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0258","number":258,"title":"Lottery wheel examples","section":"Pure Mathematics","depth":7,"previous":"isomorphism-rejection--verification-and-certification.html","next":"pick-6-from-7-full-wheel.html"});

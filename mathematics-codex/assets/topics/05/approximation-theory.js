@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1495","number":1495,"title":"Approximation theory","section":"Pure Mathematics","depth":4,"previous":"fourier-transform-of-distributions.html","next":"approximation-theory--approximation-theory.html"});

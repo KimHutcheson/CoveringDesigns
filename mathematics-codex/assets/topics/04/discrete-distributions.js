@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1103","number":1103,"title":"Discrete Distributions","section":"Pure Mathematics","depth":5,"previous":"random-variables.html","next":"continuous-distributions.html"});

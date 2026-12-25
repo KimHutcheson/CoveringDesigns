@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1302","number":1302,"title":"Open mapping theorem (complex analysis)","section":"Pure Mathematics","depth":6,"previous":"identity-theorem.html","next":"cauchy-s-integral-theorem.html"});

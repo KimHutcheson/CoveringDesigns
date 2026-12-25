@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3451","number":3451,"title":"Randomization","section":"Applied Mathematics","depth":5,"previous":"response-surface-methodology.html","next":"blocking-statistics.html"});

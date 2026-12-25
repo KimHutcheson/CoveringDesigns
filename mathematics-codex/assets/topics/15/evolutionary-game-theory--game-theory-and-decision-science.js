@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3925","number":3925,"title":"Evolutionary game theory","section":"Applied Mathematics","depth":4,"previous":"non-cooperative-game-theory.html","next":"mechanism-design.html"});

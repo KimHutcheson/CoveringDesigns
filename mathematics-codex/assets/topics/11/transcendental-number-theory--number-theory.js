@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2958","number":2958,"title":"Transcendental Number Theory","section":"Pure Mathematics","depth":4,"previous":"modularity-theorems.html","next":"irrationality.html"});

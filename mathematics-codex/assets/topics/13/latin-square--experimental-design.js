@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3455","number":3455,"title":"Latin square","section":"Applied Mathematics","depth":5,"previous":"analysis-of-variance--experimental-design.html","next":"response-surface-methodology--experimental-design.html"});

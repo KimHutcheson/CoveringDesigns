@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0749","number":749,"title":"Coupon collector's problem","section":"Pure Mathematics","depth":5,"previous":"configuration-model.html","next":"extremal-set-theory-and-geometry.html"});

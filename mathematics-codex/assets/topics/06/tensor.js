@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1614","number":1614,"title":"Tensor","section":"Pure Mathematics","depth":5,"previous":"multilinear-algebra--algebra.html","next":"exterior-algebra--multilinear-algebra.html"});

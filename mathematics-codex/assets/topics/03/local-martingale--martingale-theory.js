@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0929","number":929,"title":"Local martingale","section":"Pure Mathematics","depth":5,"previous":"filtration-probability-theory--martingale-theory.html","next":"martingales.html"});

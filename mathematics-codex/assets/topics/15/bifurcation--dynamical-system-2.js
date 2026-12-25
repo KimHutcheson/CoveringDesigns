@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3759","number":3759,"title":"Bifurcation","section":"Applied Mathematics","depth":5,"previous":"limit-cycle--dynamical-system-2.html","next":"strange-attractor--dynamical-system-2.html"});

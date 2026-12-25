@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0754","number":754,"title":"Sunflower lemma","section":"Pure Mathematics","depth":5,"previous":"sperner-s-theorem--extremal-set-theory-and-geometry.html","next":"vc-dimension.html"});

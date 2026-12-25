@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1211","number":1211,"title":"Implicit function theorem","section":"Pure Mathematics","depth":5,"previous":"change-of-variables.html","next":"inverse-function-theorem.html"});

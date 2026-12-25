@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1047","number":1047,"title":"Gaussian unitary ensemble","section":"Pure Mathematics","depth":5,"previous":"eigenvalue-distribution.html","next":"gaussian-orthogonal-ensemble.html"});

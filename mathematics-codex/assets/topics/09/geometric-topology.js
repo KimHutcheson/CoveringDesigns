@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2441","number":2441,"title":"Geometric topology","section":"Pure Mathematics","depth":4,"previous":"handle-decompositions.html","next":"geometric-topology--geometric-topology.html"});

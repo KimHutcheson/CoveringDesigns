@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0835","number":835,"title":"Variance","section":"Pure Mathematics","depth":6,"previous":"expected-value--random-variable.html","next":"cumulative-distribution-function.html"});

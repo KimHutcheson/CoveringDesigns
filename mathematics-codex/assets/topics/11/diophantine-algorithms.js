@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2901","number":2901,"title":"Diophantine Algorithms","section":"Pure Mathematics","depth":5,"previous":"computational-modular-forms.html","next":"transcendence-theory.html"});

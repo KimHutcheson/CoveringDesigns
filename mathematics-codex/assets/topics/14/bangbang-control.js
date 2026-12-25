@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3735","number":3735,"title":"Bang–bang control","section":"Applied Mathematics","depth":4,"previous":"model-predictive-control.html","next":"calculus-of-variations--optimal-control.html"});

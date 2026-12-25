@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3947","number":3947,"title":"Economic Dynamics","section":"Applied Mathematics","depth":4,"previous":"auction-theory--mathematical-economics.html","next":"financial-mathematics--mathematical-economics.html"});

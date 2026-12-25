@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1566","number":1566,"title":"Optimal Control Connections","section":"Pure Mathematics","depth":5,"previous":"convex-analysis.html","next":"approximation-and-asymptotics.html"});

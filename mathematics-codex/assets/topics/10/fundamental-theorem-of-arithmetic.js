@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2650","number":2650,"title":"Fundamental theorem of arithmetic","section":"Pure Mathematics","depth":6,"previous":"prime-factorization.html","next":"twin-prime.html"});

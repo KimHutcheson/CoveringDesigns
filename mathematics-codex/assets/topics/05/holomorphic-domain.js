@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1326","number":1326,"title":"Holomorphic domain","section":"Pure Mathematics","depth":5,"previous":"several-complex-variables--several-complex-variables.html","next":"domain-of-holomorphy.html"});

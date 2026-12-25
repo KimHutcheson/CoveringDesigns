@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1075","number":1075,"title":"Information theory","section":"Pure Mathematics","depth":5,"previous":"information-and-entropy.html","next":"entropy-information-theory.html"});

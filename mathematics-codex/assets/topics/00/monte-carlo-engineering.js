@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0143","number":143,"title":"Monte Carlo engineering","section":"Pure Mathematics","depth":8,"previous":"probability-of-breaking-even.html","next":"random-number-generators.html"});

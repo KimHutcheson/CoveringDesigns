@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1027","number":1027,"title":"Concentration inequality","section":"Pure Mathematics","depth":5,"previous":"freidlinwentzell-theorem.html","next":"chernoff-bound.html"});

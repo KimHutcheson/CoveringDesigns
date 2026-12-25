@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2128","number":2128,"title":"Geometric Transversals","section":"Pure Mathematics","depth":5,"previous":"incidence-geometry--discrete-geometry.html","next":"distance-geometry.html"});

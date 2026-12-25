@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1176","number":1176,"title":"Differentiable function","section":"Pure Mathematics","depth":5,"previous":"continuity-mathematics.html","next":"uniform-continuity.html"});

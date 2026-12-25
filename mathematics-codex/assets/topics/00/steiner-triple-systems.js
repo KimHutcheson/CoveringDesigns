@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0080","number":80,"title":"Steiner triple systems","section":"Pure Mathematics","depth":9,"previous":"incidence-structures.html","next":"balanced-incomplete-block-designs.html"});

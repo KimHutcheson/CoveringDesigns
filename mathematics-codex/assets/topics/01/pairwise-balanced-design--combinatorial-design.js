@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0349","number":349,"title":"Pairwise balanced design","section":"Pure Mathematics","depth":5,"previous":"t-design--combinatorial-design.html","next":"resolvable-design--combinatorial-design.html"});

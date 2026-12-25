@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0021","number":21,"title":"Coverage measures","section":"Pure Mathematics","depth":8,"previous":"if-x-then-y-guarantees.html","next":"overlap-between-lines.html"});

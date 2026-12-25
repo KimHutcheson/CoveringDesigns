@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2453","number":2453,"title":"Homeomorphism","section":"Pure Mathematics","depth":5,"previous":"link-knot-theory.html","next":"mapping-class-group--geometric-topology.html"});

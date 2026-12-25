@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2281","number":2281,"title":"Thurston geometrization conjecture","section":"Pure Mathematics","depth":5,"previous":"heegaard-splitting.html","next":"dehn-surgery.html"});

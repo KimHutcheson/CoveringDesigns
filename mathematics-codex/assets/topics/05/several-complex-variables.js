@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1321","number":1321,"title":"Several Complex Variables","section":"Pure Mathematics","depth":5,"previous":"conformal-mappings.html","next":"analytic-spaces.html"});

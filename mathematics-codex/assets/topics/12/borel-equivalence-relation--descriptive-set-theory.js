@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3053","number":3053,"title":"Borel equivalence relation","section":"Pure Mathematics","depth":5,"previous":"borel-determinacy-theorem.html","next":"perfect-set-property--descriptive-set-theory.html"});

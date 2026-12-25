@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3923","number":3923,"title":"Cooperative game theory","section":"Applied Mathematics","depth":4,"previous":"nash-equilibrium.html","next":"non-cooperative-game-theory.html"});

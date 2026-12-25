@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n4001","number":4001,"title":"Mathematical Visualization","section":"History And Education","depth":4,"previous":"mathematical-writing.html","next":"problem-solving.html"});

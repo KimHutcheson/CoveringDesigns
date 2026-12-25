@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2549","number":2549,"title":"Borel equivalence relation","section":"Pure Mathematics","depth":5,"previous":"cantor-space.html","next":"perfect-set-property.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2058","number":2058,"title":"Lagrangian submanifold","section":"Pure Mathematics","depth":5,"previous":"moment-map--symplectic-geometry.html","next":"poisson-manifold.html"});

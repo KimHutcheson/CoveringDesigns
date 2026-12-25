@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2122","number":2122,"title":"Helly's theorem","section":"Pure Mathematics","depth":5,"previous":"delaunay-triangulation.html","next":"packings-and-coverings.html"});

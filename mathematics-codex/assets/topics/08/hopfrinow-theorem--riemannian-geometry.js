@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2040","number":2040,"title":"Hopf–Rinow theorem","section":"Pure Mathematics","depth":5,"previous":"geodesic-completeness--riemannian-geometry.html","next":"comparison-geometry.html"});

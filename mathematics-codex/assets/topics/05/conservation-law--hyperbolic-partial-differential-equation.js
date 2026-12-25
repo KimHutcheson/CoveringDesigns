@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1430","number":1430,"title":"Conservation law","section":"Pure Mathematics","depth":6,"previous":"wave-equation--hyperbolic-partial-differential-equation.html","next":"characteristics-mathematics--hyperbolic-partial-differential-equation.html"});

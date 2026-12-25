@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1315","number":1315,"title":"Moduli space of curves","section":"Pure Mathematics","depth":6,"previous":"abelian-differential.html","next":"meromorphic-function--complex-analysis.html"});

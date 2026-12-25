@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0291","number":291,"title":"Monte Carlo null model","section":"Pure Mathematics","depth":8,"previous":"chi-squared-goodness-of-fit.html","next":"runs-and-consecutive-numbers.html"});

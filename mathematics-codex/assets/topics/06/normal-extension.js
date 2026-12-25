@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1733","number":1733,"title":"Normal extension","section":"Pure Mathematics","depth":5,"previous":"minimal-polynomial-field-theory.html","next":"separable-extension.html"});

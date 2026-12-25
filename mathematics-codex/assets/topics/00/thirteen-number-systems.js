@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0168","number":168,"title":"Thirteen number systems","section":"Pure Mathematics","depth":8,"previous":"ten-number-systems.html","next":"fifteen-number-systems.html"});

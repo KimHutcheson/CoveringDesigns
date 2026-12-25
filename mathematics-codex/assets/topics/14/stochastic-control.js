@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3738","number":3738,"title":"Stochastic control","section":"Applied Mathematics","depth":4,"previous":"hamiltonjacobibellman-equation.html","next":"control-theory.html"});

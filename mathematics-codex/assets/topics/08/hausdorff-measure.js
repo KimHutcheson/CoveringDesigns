@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2227","number":2227,"title":"Hausdorff measure","section":"Pure Mathematics","depth":5,"previous":"geometric-measure-theory--geometry.html","next":"hausdorff-dimension.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2084","number":2084,"title":"Arithmetic geometry","section":"Pure Mathematics","depth":4,"previous":"moduli-spaces.html","next":"arithmetic-geometry--arithmetic-geometry.html"});

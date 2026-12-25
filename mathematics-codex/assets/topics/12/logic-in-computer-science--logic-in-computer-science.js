@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3244","number":3244,"title":"Logic in computer science","section":"Pure Mathematics","depth":5,"previous":"logic-in-computer-science.html","next":"hoare-logic--logic-in-computer-science.html"});

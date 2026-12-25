@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1111","number":1111,"title":"Continuous Time Chains","section":"Pure Mathematics","depth":6,"previous":"discrete-time-chains.html","next":"transition-kernels.html"});

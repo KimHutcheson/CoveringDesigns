@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0482","number":482,"title":"Adjacency matrix","section":"Pure Mathematics","depth":5,"previous":"spectral-graph-theory--spectral-graph-theory.html","next":"laplacian-matrix.html"});

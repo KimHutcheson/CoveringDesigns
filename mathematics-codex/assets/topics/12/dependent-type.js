@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3119","number":3119,"title":"Dependent type","section":"Pure Mathematics","depth":5,"previous":"simply-typed-lambda-calculus.html","next":"dependent-product-type.html"});

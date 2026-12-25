@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3672","number":3672,"title":"Convex function","section":"Applied Mathematics","depth":5,"previous":"convex-optimization.html","next":"karushkuhntucker-conditions--convex-optimization.html"});

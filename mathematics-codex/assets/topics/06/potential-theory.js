@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1506","number":1506,"title":"Potential theory","section":"Pure Mathematics","depth":4,"previous":"pade-approximant.html","next":"potential-theory--potential-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0400","number":400,"title":"Indistinguishable objects","section":"Pure Mathematics","depth":6,"previous":"distinguishable-objects.html","next":"stirling-numbers-of-the-second-kind.html"});

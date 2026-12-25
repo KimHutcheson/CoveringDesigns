@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3450","number":3450,"title":"Response surface methodology","section":"Applied Mathematics","depth":6,"previous":"optimal-design.html","next":"randomization.html"});

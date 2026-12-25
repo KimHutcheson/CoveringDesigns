@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1584","number":1584,"title":"Integer valued expressions","section":"Pure Mathematics","depth":5,"previous":"nested-algebraic-radicals.html","next":"cyclic-group-actions.html"});

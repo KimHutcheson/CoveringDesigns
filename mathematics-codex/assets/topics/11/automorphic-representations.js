@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2956","number":2956,"title":"Automorphic Representations","section":"Pure Mathematics","depth":5,"previous":"modular-curves.html","next":"modularity-theorems.html"});

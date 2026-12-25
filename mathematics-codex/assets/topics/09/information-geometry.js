@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2271","number":2271,"title":"Information geometry","section":"Pure Mathematics","depth":5,"previous":"spectral-geometry.html","next":"fisher-information-metric.html"});

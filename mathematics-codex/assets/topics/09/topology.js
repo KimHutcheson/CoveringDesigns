@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2320","number":2320,"title":"Topology","section":"Pure Mathematics","depth":3,"previous":"complex-geometry--additional-geometric-theories.html","next":"general-topology.html"});

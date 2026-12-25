@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3642","number":3642,"title":"Finite difference method","section":"Applied Mathematics","depth":4,"previous":"finite-volume-method.html","next":"spectral-method.html"});

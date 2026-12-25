@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1714","number":1714,"title":"Completion (ring theory)","section":"Pure Mathematics","depth":5,"previous":"cohenmacaulay-ring.html","next":"hilbert-s-basis-theorem.html"});

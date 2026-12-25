@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3882","number":3882,"title":"Source coding","section":"Applied Mathematics","depth":4,"previous":"error-correcting-code.html","next":"ratedistortion-theory--information-theory-and-communications.html"});

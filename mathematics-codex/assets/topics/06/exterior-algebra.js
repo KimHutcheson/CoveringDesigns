@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1612","number":1612,"title":"Exterior Algebra","section":"Pure Mathematics","depth":6,"previous":"tensor-products.html","next":"multilinear-algebra--algebra.html"});

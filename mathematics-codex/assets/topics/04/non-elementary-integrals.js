@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1164","number":1164,"title":"Non elementary integrals","section":"Pure Mathematics","depth":5,"previous":"risch-algorithm.html","next":"integration-of-x-to-the-power-x.html"});

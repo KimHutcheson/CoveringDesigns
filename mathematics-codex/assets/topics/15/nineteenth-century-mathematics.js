@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3972","number":3972,"title":"Nineteenth Century Mathematics","section":"History And Education","depth":4,"previous":"early-modern-mathematics.html","next":"modern-mathematical-history.html"});

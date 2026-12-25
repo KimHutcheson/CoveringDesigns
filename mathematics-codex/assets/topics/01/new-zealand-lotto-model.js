@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0299","number":299,"title":"New Zealand Lotto model","section":"Pure Mathematics","depth":7,"previous":"interactive-coverage-laboratory.html","next":"applications.html"});

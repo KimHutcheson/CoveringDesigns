@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0385","number":385,"title":"Vandermonde's identity","section":"Pure Mathematics","depth":6,"previous":"combinatorial-number-system--combination.html","next":"binomial-coefficient--enumerative-combinatorics.html"});

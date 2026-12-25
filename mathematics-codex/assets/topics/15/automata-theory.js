@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3957","number":3957,"title":"Automata Theory","section":"Applied Mathematics","depth":4,"previous":"algorithms-and-complexity.html","next":"computational-geometry--theoretical-computer-science.html"});

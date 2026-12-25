@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2087","number":2087,"title":"Elliptic curve","section":"Pure Mathematics","depth":5,"previous":"diophantine-geometry.html","next":"group-law-on-an-elliptic-curve.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2221","number":2221,"title":"Cauchy's surface area formula","section":"Pure Mathematics","depth":5,"previous":"radon-transform--integral-geometry.html","next":"buffon-s-needle.html"});

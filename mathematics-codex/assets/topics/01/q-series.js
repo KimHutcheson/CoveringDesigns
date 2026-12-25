@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0393","number":393,"title":"q-series","section":"Pure Mathematics","depth":6,"previous":"multivariate-generating-function.html","next":"rational-generating-function.html"});

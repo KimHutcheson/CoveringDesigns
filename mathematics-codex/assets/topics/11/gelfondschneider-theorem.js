@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2906","number":2906,"title":"Gelfond–Schneider theorem","section":"Pure Mathematics","depth":5,"previous":"lindemannweierstrass-theorem.html","next":"baker-s-theorem.html"});

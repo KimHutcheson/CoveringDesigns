@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2621","number":2621,"title":"Topological simplification","section":"Pure Mathematics","depth":5,"previous":"mesh-generation.html","next":"reeb-graph--computational-topology.html"});

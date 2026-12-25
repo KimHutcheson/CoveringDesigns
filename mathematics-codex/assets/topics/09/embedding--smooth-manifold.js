@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2429","number":2429,"title":"Embedding","section":"Pure Mathematics","depth":6,"previous":"immersion-mathematics--smooth-manifold.html","next":"transversality-mathematics.html"});

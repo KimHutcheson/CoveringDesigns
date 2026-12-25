@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0417","number":417,"title":"Species (mathematics)","section":"Pure Mathematics","depth":5,"previous":"burnside-s-lemma.html","next":"lagrange-inversion-theorem.html"});

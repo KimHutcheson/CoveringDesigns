@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2137","number":2137,"title":"Carathéodory's theorem (convex hull)","section":"Pure Mathematics","depth":6,"previous":"separating-hyperplane-theorem.html","next":"convex-body.html"});

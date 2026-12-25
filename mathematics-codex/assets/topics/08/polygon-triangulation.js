@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2243","number":2243,"title":"Polygon triangulation","section":"Pure Mathematics","depth":5,"previous":"delaunay-triangulation--computational-geometry.html","next":"point-location.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0781","number":781,"title":"Conditional Match Coverage","section":"Pure Mathematics","depth":7,"previous":"ticket-coverage-strength.html","next":"reduced-wheels.html"});

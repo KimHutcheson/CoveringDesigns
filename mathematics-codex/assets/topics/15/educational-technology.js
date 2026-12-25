@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3997","number":3997,"title":"Educational Technology","section":"History And Education","depth":4,"previous":"mathematical-assessment.html","next":"mathematical-communication.html"});

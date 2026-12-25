@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1426","number":1426,"title":"Parabolic regularity","section":"Pure Mathematics","depth":6,"previous":"semigroup-theory--parabolic-partial-differential-equation-2.html","next":"reactiondiffusion-system--parabolic-partial-differential-equation.html"});

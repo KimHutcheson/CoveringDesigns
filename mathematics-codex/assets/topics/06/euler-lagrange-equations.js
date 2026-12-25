@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1563","number":1563,"title":"Euler Lagrange Equations","section":"Pure Mathematics","depth":5,"previous":"calculus-of-variations--variational-analysis.html","next":"functional-minimization.html"});

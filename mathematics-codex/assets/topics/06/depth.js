@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1722","number":1722,"title":"Depth","section":"Pure Mathematics","depth":6,"previous":"homological-methods.html","next":"krull-dimension--homological-methods.html"});

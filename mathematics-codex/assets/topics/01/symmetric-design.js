@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0311","number":311,"title":"Symmetric design","section":"Pure Mathematics","depth":7,"previous":"balanced-incomplete-block-design.html","next":"resolvable-design.html"});

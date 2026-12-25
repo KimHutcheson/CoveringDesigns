@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2641","number":2641,"title":"Topological Data Analysis","section":"Pure Mathematics","depth":5,"previous":"fixed-point-topology.html","next":"persistent-homology--topological-data-analysis.html"});

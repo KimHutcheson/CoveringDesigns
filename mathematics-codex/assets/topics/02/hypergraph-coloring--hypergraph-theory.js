@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0502","number":502,"title":"Hypergraph coloring","section":"Pure Mathematics","depth":5,"previous":"hypergraph-matching--hypergraph-theory.html","next":"sperner-family.html"});

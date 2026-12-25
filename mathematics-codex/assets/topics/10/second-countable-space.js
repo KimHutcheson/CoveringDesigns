@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2530","number":2530,"title":"Second-countable space","section":"Pure Mathematics","depth":5,"previous":"first-countable-space.html","next":"sequential-space.html"});

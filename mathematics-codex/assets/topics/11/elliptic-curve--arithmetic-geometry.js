@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2753","number":2753,"title":"Elliptic curve","section":"Pure Mathematics","depth":5,"previous":"rational-point--arithmetic-geometry.html","next":"group-law-on-an-elliptic-curve--elliptic-curve.html"});

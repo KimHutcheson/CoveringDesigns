@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1898","number":1898,"title":"Buchberger's algorithm","section":"Pure Mathematics","depth":5,"previous":"polynomial-factorization.html","next":"grobner-basis--computational-algebra.html"});

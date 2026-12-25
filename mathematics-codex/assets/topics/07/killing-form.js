@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1822","number":1822,"title":"Killing form","section":"Pure Mathematics","depth":5,"previous":"bakercampbellhausdorff-formula.html","next":"algebraic-geometry-foundations.html"});

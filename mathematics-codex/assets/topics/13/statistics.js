@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3279","number":3279,"title":"Statistics","section":"Applied Mathematics","depth":3,"previous":"applied-mathematics.html","next":"research-focus--statistics.html"});

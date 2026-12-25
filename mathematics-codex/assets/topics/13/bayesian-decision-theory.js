@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3355","number":3355,"title":"Bayesian Decision Theory","section":"Applied Mathematics","depth":5,"previous":"markov-chain-monte-carlo--bayesian-statistics.html","next":"regression-analysis.html"});

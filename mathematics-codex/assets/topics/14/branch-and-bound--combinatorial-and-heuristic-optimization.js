@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3711","number":3711,"title":"Branch and bound","section":"Applied Mathematics","depth":4,"previous":"local-search-optimization--combinatorial-and-heuristic-optimization.html","next":"constraint-programming--combinatorial-and-heuristic-optimization.html"});

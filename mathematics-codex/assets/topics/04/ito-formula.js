@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1118","number":1118,"title":"Ito Formula","section":"Pure Mathematics","depth":6,"previous":"ito-calculus--stochastic-analysis.html","next":"quadratic-variation--ito-formula.html"});

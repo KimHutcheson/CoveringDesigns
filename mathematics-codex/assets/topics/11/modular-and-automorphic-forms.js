@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2952","number":2952,"title":"Modular And Automorphic Forms","section":"Pure Mathematics","depth":4,"previous":"highly-composite-number.html","next":"modular-forms--modular-and-automorphic-forms.html"});

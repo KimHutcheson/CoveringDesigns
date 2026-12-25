@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0596","number":596,"title":"Error correction code","section":"Pure Mathematics","depth":5,"previous":"coding-theory--coding-theory.html","next":"linear-code.html"});

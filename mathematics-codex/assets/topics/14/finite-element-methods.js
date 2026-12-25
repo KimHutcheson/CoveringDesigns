@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3660","number":3660,"title":"Finite Element Methods","section":"Applied Mathematics","depth":4,"previous":"reproducible-research.html","next":"finite-difference-methods.html"});

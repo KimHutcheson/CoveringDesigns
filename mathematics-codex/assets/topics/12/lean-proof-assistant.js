@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3208","number":3208,"title":"Lean (proof assistant)","section":"Pure Mathematics","depth":5,"previous":"coq-software.html","next":"isabelle-proof-assistant.html"});

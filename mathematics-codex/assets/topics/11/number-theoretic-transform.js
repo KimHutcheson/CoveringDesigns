@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2934","number":2934,"title":"Number-theoretic transform","section":"Pure Mathematics","depth":5,"previous":"lattice-based-cryptography.html","next":"arithmetic-dynamics-and-special-numbers.html"});

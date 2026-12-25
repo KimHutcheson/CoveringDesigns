@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0752","number":752,"title":"Erdős–Ko–Rado theorem","section":"Pure Mathematics","depth":5,"previous":"extremal-set-theory.html","next":"sperner-s-theorem--extremal-set-theory-and-geometry.html"});

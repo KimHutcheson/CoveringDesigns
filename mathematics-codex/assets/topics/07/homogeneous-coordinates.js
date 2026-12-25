@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1965","number":1965,"title":"Homogeneous coordinates","section":"Pure Mathematics","depth":5,"previous":"projective-space.html","next":"projective-transformation.html"});

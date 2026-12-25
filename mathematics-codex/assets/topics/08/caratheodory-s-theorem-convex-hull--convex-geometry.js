@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2143","number":2143,"title":"Carathéodory's theorem (convex hull)","section":"Pure Mathematics","depth":5,"previous":"brunnminkowski-theorem.html","next":"radon-s-theorem.html"});

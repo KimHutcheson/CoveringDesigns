@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3877","number":3877,"title":"Information theory and communications","section":"Applied Mathematics","depth":3,"previous":"interest-rate-model.html","next":"information-theory--information-theory-and-communications.html"});

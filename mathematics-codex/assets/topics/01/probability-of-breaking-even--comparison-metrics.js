@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0280","number":280,"title":"Probability of breaking even","section":"Pure Mathematics","depth":8,"previous":"maximum-simultaneous-wins--comparison-metrics.html","next":"coverage-percentage.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0564","number":564,"title":"Independent set (matroid)","section":"Pure Mathematics","depth":8,"previous":"rank-function-matroid.html","next":"basis-matroid.html"});

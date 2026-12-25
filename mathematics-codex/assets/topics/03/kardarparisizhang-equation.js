@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0991","number":991,"title":"Kardar–Parisi–Zhang equation","section":"Pure Mathematics","depth":5,"previous":"spacetime-white-noise--stochastic-pdes.html","next":"stochastic-quantization.html"});

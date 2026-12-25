@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0377","number":377,"title":"Cycle notation","section":"Pure Mathematics","depth":6,"previous":"inversion-discrete-mathematics.html","next":"permutation-matrix.html"});

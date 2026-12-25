@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3771","number":3771,"title":"Mathematical physics","section":"Applied Mathematics","depth":4,"previous":"mathematical-physics.html","next":"classical-mechanics.html"});

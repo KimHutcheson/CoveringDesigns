@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0174","number":174,"title":"Mathematical foundations","section":"Pure Mathematics","depth":6,"previous":"merlin-mathematics-guide.html","next":"pick-n-from-k--mathematical-foundations.html"});

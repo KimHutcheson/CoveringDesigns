@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3578","number":3578,"title":"Akaike information criterion","section":"Applied Mathematics","depth":5,"previous":"information-and-decision-statistics.html","next":"bayesian-information-criterion.html"});

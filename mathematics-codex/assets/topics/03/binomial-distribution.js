@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0847","number":847,"title":"Binomial distribution","section":"Pure Mathematics","depth":5,"previous":"bernoulli-distribution.html","next":"poisson-distribution.html"});

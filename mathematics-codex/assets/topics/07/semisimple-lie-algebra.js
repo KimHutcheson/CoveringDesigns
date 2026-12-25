@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1819","number":1819,"title":"Semisimple Lie algebra","section":"Pure Mathematics","depth":5,"previous":"universal-enveloping-algebra.html","next":"lie-algebra-representation.html"});

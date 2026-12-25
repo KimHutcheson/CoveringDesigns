@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3788","number":3788,"title":"Curvature operator","section":"Applied Mathematics","depth":6,"previous":"bianchi-identity--riemann-curvature-tensor-2.html","next":"stressenergy-tensor.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3841","number":3841,"title":"Quantum mathematics","section":"Applied Mathematics","depth":3,"previous":"cosmology.html","next":"hilbert-space--quantum-mathematics.html"});

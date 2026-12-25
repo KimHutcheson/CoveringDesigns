@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1419","number":1419,"title":"Dirichlet problem","section":"Pure Mathematics","depth":6,"previous":"elliptic-regularity--elliptic-partial-differential-equation.html","next":"schauder-estimates--elliptic-partial-differential-equation.html"});

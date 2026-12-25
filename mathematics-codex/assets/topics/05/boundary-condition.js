@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1411","number":1411,"title":"Boundary condition","section":"Pure Mathematics","depth":6,"previous":"riemann-problem.html","next":"initial-value-problem--partial-differential-equation.html"});

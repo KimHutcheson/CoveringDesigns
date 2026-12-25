@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2012","number":2012,"title":"Riemann curvature tensor","section":"Pure Mathematics","depth":6,"previous":"levi-civita-connection.html","next":"christoffel-symbols.html"});

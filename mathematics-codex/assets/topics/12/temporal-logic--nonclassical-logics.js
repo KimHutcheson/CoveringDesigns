@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3182","number":3182,"title":"Temporal Logic","section":"Pure Mathematics","depth":5,"previous":"modal-logic--nonclassical-logics.html","next":"lambda-calculus-and-combinators.html"});

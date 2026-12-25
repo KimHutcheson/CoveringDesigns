@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1883","number":1883,"title":"Order and lattice theory","section":"Pure Mathematics","depth":4,"previous":"lattices-and-ordered-algebras.html","next":"partially-ordered-set--order-and-lattice-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3680","number":3680,"title":"Quadratic programming","section":"Applied Mathematics","depth":4,"previous":"linear-programming.html","next":"integer-programming--optimization.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0784","number":784,"title":"Incidence Configurations","section":"Pure Mathematics","depth":5,"previous":"geometric-combinatorics.html","next":"finite-geometries--geometric-combinatorics.html"});

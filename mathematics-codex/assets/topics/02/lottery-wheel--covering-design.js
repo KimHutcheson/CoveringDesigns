@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0517","number":517,"title":"Lottery wheel","section":"Pure Mathematics","depth":6,"previous":"covering-code--covering-design.html","next":"set-cover-problem--covering-design.html"});

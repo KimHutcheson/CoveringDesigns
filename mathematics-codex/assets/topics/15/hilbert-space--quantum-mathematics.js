@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3842","number":3842,"title":"Hilbert space","section":"Applied Mathematics","depth":4,"previous":"quantum-mathematics--applied-mathematics.html","next":"quantum-mechanics--quantum-mathematics.html"});

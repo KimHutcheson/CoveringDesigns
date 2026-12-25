@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1657","number":1657,"title":"Group Actions","section":"Pure Mathematics","depth":5,"previous":"permutation-groups.html","next":"lie-groups-and-lie-algebras.html"});

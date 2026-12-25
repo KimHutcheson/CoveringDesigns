@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3670","number":3670,"title":"Duality (optimization)","section":"Applied Mathematics","depth":5,"previous":"karushkuhntucker-conditions.html","next":"convex-optimization.html"});

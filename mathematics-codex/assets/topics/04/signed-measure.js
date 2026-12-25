@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1220","number":1220,"title":"Signed measure","section":"Pure Mathematics","depth":6,"previous":"probability-measure--measure-mathematics.html","next":"complex-measure.html"});

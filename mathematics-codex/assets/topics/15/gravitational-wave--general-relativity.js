@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3826","number":3826,"title":"Gravitational wave","section":"Applied Mathematics","depth":5,"previous":"schwarzschild-metric--general-relativity.html","next":"minkowski-spacetime.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3186","number":3186,"title":"Typed lambda calculus","section":"Pure Mathematics","depth":5,"previous":"untyped-lambda-calculus.html","next":"beta-reduction.html"});

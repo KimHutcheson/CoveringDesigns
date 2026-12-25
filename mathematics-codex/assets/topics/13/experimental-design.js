@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3443","number":3443,"title":"Experimental design","section":"Applied Mathematics","depth":4,"previous":"randomized-controlled-trials.html","next":"design-of-experiments.html"});

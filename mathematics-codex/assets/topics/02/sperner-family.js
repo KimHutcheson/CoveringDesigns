@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0503","number":503,"title":"Sperner family","section":"Pure Mathematics","depth":5,"previous":"hypergraph-coloring--hypergraph-theory.html","next":"erdoskorado-theorem.html"});

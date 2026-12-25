@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2965","number":2965,"title":"Continued Fractions","section":"Pure Mathematics","depth":5,"previous":"number-theoretic-structures.html","next":"quadratic-forms.html"});

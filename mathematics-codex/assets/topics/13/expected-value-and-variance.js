@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3284","number":3284,"title":"Expected value and variance","section":"Applied Mathematics","depth":5,"previous":"simulation-based-inference.html","next":"binary-raster-plots.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0249","number":249,"title":"Verification and certification","section":"Pure Mathematics","depth":7,"previous":"monte-carlo-tree-search--search-and-optimization.html","next":"exact-certification--verification-and-certification.html"});

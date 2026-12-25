@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2422","number":2422,"title":"Differential topology","section":"Pure Mathematics","depth":5,"previous":"differential-topology.html","next":"smooth-manifold--differential-topology.html"});

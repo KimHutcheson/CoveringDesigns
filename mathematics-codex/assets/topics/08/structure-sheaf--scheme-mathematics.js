@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2069","number":2069,"title":"Structure sheaf","section":"Pure Mathematics","depth":6,"previous":"projective-scheme--scheme-mathematics.html","next":"fiber-product-of-schemes--scheme-mathematics.html"});

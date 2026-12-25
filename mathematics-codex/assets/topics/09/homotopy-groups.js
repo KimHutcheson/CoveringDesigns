@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2400","number":2400,"title":"Homotopy Groups","section":"Pure Mathematics","depth":5,"previous":"stable-homotopy-theory.html","next":"fibrations-and-cofibrations.html"});

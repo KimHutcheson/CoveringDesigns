@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0123","number":123,"title":"Joint intersection probabilities","section":"Pure Mathematics","depth":9,"previous":"hypergeometric-distribution.html","next":"bonus-ball-dependence.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2903","number":2903,"title":"Transcendental number","section":"Pure Mathematics","depth":5,"previous":"transcendence-theory.html","next":"algebraic-number--transcendence-theory.html"});

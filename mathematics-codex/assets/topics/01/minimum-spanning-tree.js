@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0474","number":474,"title":"Minimum spanning tree","section":"Pure Mathematics","depth":5,"previous":"dijkstra-s-algorithm.html","next":"maximum-flow-problem.html"});

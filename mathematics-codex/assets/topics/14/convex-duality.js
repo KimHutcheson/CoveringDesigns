@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3674","number":3674,"title":"Convex duality","section":"Applied Mathematics","depth":5,"previous":"karushkuhntucker-conditions--convex-optimization.html","next":"interior-point-method.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1569","number":1569,"title":"Orthogonal Polynomials","section":"Pure Mathematics","depth":5,"previous":"polynomial-approximation--approximation-and-asymptotics.html","next":"asymptotic-series.html"});

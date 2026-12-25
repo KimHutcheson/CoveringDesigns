@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3770","number":3770,"title":"Mathematical physics","section":"Applied Mathematics","depth":3,"previous":"strange-attractor--dynamical-systems.html","next":"mathematical-physics--mathematical-physics.html"});

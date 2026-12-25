@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3764","number":3764,"title":"Lyapunov exponent","section":"Applied Mathematics","depth":4,"previous":"bifurcation-theory--dynamical-systems-2.html","next":"attractor--dynamical-systems.html"});

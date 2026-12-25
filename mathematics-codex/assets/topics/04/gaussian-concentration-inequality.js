@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1038","number":1038,"title":"Gaussian concentration inequality","section":"Pure Mathematics","depth":5,"previous":"talagrand-s-concentration-inequality.html","next":"logarithmic-sobolev-inequality.html"});

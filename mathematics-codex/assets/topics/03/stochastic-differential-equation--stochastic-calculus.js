@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0957","number":957,"title":"Stochastic differential equation","section":"Pure Mathematics","depth":5,"previous":"stratonovich-integral--stochastic-calculus.html","next":"ito-isometry.html"});

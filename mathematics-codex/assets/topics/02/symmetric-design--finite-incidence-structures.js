@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0590","number":590,"title":"Symmetric design","section":"Pure Mathematics","depth":5,"previous":"partial-geometry.html","next":"fisher-s-inequality--finite-incidence-structures.html"});

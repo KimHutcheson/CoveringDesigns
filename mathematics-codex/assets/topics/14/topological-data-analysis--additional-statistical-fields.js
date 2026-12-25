@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3604","number":3604,"title":"Topological Data Analysis","section":"Applied Mathematics","depth":5,"previous":"functional-data-analysis.html","next":"survey-sampling-and-biostatistics.html"});

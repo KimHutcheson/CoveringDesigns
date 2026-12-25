@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2809","number":2809,"title":"Automorphic representation","section":"Pure Mathematics","depth":5,"previous":"automorphic-form.html","next":"langlands-program.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2808","number":2808,"title":"Automorphic form","section":"Pure Mathematics","depth":5,"previous":"automorphic-forms.html","next":"automorphic-representation.html"});

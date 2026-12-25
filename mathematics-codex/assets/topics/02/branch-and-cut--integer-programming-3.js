@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0668","number":668,"title":"Branch and cut","section":"Pure Mathematics","depth":6,"previous":"cutting-plane-method--integer-programming-3.html","next":"binary-integer-programming--integer-programming-3.html"});

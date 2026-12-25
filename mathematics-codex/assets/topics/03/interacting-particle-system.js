@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0995","number":995,"title":"Interacting particle system","section":"Pure Mathematics","depth":5,"previous":"paracontrolled-distribution.html","next":"stochastic-burgers-equation--stochastic-pdes.html"});

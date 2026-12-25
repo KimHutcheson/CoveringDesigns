@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3874","number":3874,"title":"Value at risk","section":"Applied Mathematics","depth":4,"previous":"portfolio-optimization.html","next":"financial-mathematics.html"});

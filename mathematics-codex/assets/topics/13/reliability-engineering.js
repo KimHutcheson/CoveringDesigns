@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3493","number":3493,"title":"Reliability engineering","section":"Applied Mathematics","depth":5,"previous":"accelerated-failure-time-model.html","next":"weibull-distribution.html"});

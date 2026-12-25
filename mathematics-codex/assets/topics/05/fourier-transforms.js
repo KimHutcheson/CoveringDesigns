@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1352","number":1352,"title":"Fourier Transforms","section":"Pure Mathematics","depth":5,"previous":"abstract-harmonic-analysis.html","next":"wavelet-analysis.html"});

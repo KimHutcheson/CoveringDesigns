@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3886","number":3886,"title":"Channel coding","section":"Applied Mathematics","depth":4,"previous":"digital-signal-processing.html","next":"data-compression.html"});

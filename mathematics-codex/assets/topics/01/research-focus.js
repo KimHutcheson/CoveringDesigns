@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0354","number":354,"title":"Research focus","section":"Pure Mathematics","depth":4,"previous":"latin-square.html","next":"the-twelvefold-way--research-focus.html"});

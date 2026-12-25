@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2846","number":2846,"title":"Chebotarev's density theorem","section":"Pure Mathematics","depth":5,"previous":"galois-cohomology.html","next":"reciprocity-law.html"});

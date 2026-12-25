@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3965","number":3965,"title":"Industrial Mathematics","section":"Applied Mathematics","depth":4,"previous":"medical-modeling.html","next":"uncertainty-quantification.html"});

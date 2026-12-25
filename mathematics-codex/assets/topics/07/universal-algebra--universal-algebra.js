@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1868","number":1868,"title":"Universal algebra","section":"Pure Mathematics","depth":5,"previous":"universal-algebra--algebra.html","next":"signature-logic.html"});

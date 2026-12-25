@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2640","number":2640,"title":"Fixed Point Topology","section":"Pure Mathematics","depth":5,"previous":"shape-theory.html","next":"topological-data-analysis--topological-methods.html"});

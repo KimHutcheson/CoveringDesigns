@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0330","number":330,"title":"Branch and bound","section":"Pure Mathematics","depth":9,"previous":"mixed-integer-programming.html","next":"cutting-plane-method.html"});

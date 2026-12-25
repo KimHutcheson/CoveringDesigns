@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3453","number":3453,"title":"Factorial experiment","section":"Applied Mathematics","depth":5,"previous":"blocking-statistics.html","next":"analysis-of-variance--experimental-design.html"});

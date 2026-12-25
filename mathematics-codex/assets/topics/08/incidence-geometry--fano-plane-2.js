@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2159","number":2159,"title":"Incidence geometry","section":"Pure Mathematics","depth":7,"previous":"projective-plane--fano-plane-2.html","next":"blocking-set--fano-plane-2.html"});

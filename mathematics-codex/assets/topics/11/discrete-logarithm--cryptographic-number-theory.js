@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2928","number":2928,"title":"Discrete logarithm","section":"Pure Mathematics","depth":5,"previous":"elliptic-curve-cryptography--cryptographic-number-theory.html","next":"modular-exponentiation--cryptographic-number-theory.html"});

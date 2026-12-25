@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0635","number":635,"title":"Van der Waerden's theorem","section":"Pure Mathematics","depth":5,"previous":"ramsey-number--ramsey-theory.html","next":"halesjewett-theorem.html"});

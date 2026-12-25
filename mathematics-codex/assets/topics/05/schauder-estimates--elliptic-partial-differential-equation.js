@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1420","number":1420,"title":"Schauder estimates","section":"Pure Mathematics","depth":6,"previous":"dirichlet-problem--elliptic-partial-differential-equation.html","next":"parabolic-partial-differential-equation--partial-differential-equations.html"});

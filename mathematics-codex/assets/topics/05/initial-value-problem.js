@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1374","number":1374,"title":"Initial value problem","section":"Pure Mathematics","depth":5,"previous":"ordinary-differential-equation.html","next":"picardlindelof-theorem.html"});

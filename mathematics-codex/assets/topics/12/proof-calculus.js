@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3004","number":3004,"title":"Proof calculus","section":"Pure Mathematics","depth":5,"previous":"cut-elimination-theorem.html","next":"gentzen-s-consistency-proof.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2784","number":2784,"title":"Elliptic curve cryptography","section":"Pure Mathematics","depth":5,"previous":"torsion-point--elliptic-curves-and-abelian-varieties.html","next":"complex-multiplication.html"});

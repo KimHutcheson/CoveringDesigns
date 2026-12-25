@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1320","number":1320,"title":"Conformal Mappings","section":"Pure Mathematics","depth":5,"previous":"cauchy-integral-theory.html","next":"several-complex-variables.html"});

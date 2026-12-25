@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2303","number":2303,"title":"Metric Spaces","section":"Pure Mathematics","depth":5,"previous":"metric-and-fractal-geometry.html","next":"hausdorff-dimension--metric-and-fractal-geometry.html"});

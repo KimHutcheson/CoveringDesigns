@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2761","number":2761,"title":"Hasse principle","section":"Pure Mathematics","depth":5,"previous":"mordellweil-theorem--arithmetic-geometry-2.html","next":"diophantine-geometry--arithmetic-geometry.html"});

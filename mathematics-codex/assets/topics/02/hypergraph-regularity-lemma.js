@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0506","number":506,"title":"Hypergraph regularity lemma","section":"Pure Mathematics","depth":5,"previous":"linear-hypergraph--hypergraph-theory.html","next":"hypergraph-container-method.html"});

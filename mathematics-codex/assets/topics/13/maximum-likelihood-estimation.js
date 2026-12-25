@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3319","number":3319,"title":"Maximum likelihood estimation","section":"Applied Mathematics","depth":5,"previous":"frequentist-inference--frequentist-inference.html","next":"hypothesis-testing--frequentist-inference.html"});

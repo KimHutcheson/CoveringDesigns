@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0207","number":207,"title":"Conditional coverage (CLCP)","section":"Pure Mathematics","depth":7,"previous":"minimum-cardinality-proof.html","next":"conditional-lottery-coverage-problem.html"});

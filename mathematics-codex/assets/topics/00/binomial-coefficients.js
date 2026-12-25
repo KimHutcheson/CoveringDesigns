@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0182","number":182,"title":"Binomial coefficients","section":"Pure Mathematics","depth":7,"previous":"combinations-and-permutations.html","next":"combinatorial-number-system.html"});

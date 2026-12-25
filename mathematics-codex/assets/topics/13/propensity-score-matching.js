@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3435","number":3435,"title":"Propensity score matching","section":"Applied Mathematics","depth":5,"previous":"instrumental-variables-estimation.html","next":"difference-in-differences.html"});

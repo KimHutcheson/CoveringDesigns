@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0415","number":415,"title":"Pólya enumeration theorem","section":"Pure Mathematics","depth":5,"previous":"ordinary-generating-function--advanced-enumeration.html","next":"burnside-s-lemma.html"});

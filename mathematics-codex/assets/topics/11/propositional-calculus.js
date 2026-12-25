@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2972","number":2972,"title":"Propositional calculus","section":"Pure Mathematics","depth":5,"previous":"propositional-logic.html","next":"logical-connective.html"});

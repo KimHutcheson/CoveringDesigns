@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2801","number":2801,"title":"Modular curve","section":"Pure Mathematics","depth":5,"previous":"hecke-operator--modular-forms.html","next":"q-expansion--modular-forms.html"});

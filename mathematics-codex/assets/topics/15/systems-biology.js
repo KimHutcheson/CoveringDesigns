@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3861","number":3861,"title":"Systems biology","section":"Applied Mathematics","depth":4,"previous":"biostatistics--mathematical-biology.html","next":"mathematical-ecology.html"});

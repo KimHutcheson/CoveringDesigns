@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0797","number":797,"title":"Advanced Combinatorics","section":"Pure Mathematics","depth":4,"previous":"combinatorial-games.html","next":"additive-combinatorics.html"});

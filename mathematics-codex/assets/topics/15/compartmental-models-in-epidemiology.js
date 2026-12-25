@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3857","number":3857,"title":"Compartmental models in epidemiology","section":"Applied Mathematics","depth":4,"previous":"epidemiological-model.html","next":"evolutionary-game-theory.html"});

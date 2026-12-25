@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0980","number":980,"title":"Stochastic PDEs","section":"Pure Mathematics","depth":4,"previous":"martingale-solution.html","next":"stochastic-partial-differential-equation--stochastic-pdes.html"});

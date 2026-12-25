@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2425","number":2425,"title":"Atlas (topology)","section":"Pure Mathematics","depth":6,"previous":"chart-topology--smooth-manifold.html","next":"tangent-space--smooth-manifold.html"});

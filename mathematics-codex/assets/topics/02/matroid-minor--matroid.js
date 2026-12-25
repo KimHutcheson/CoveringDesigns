@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0586","number":586,"title":"Matroid minor","section":"Pure Mathematics","depth":7,"previous":"matroid-intersection--matroid.html","next":"finite-affine-plane.html"});

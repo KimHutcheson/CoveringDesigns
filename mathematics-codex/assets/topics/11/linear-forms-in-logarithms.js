@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2961","number":2961,"title":"Linear Forms In Logarithms","section":"Pure Mathematics","depth":5,"previous":"transcendence.html","next":"transcendence-measures.html"});

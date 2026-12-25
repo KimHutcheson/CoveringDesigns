@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2486","number":2486,"title":"Dehn filling","section":"Pure Mathematics","depth":5,"previous":"hyperbolic-3-manifold--low-dimensional-topology.html","next":"manifolds-and-bundles.html"});

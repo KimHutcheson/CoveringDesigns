@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2725","number":2725,"title":"Catalan's conjecture","section":"Pure Mathematics","depth":5,"previous":"hilbert-s-tenth-problem.html","next":"congruence-equation.html"});

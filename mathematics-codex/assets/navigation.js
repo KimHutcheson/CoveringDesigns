@@ -2,6 +2,7 @@
 'use strict';
 const data=window.MATH_TREE, tree=document.getElementById('treeNav'), search=document.getElementById('chapterSearch'), status=document.getElementById('navStatus');
 if(!data||!tree)return;
+document.documentElement.dataset.theme='dark';
 const current=document.body.dataset.node, nodes=new Map(), ui=new Map(), branches=[], storeKey='mathematicsCodexNavigationV1';
 const countFmt=new Intl.NumberFormat('en-NZ'), norm=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 let saved={};try{saved=JSON.parse(sessionStorage.getItem(storeKey)||'{}')}catch(e){}
@@ -16,7 +17,7 @@ function add(node,parent,list){
     control.className='node-toggle';control.type='button';control.setAttribute('aria-label','Expand '+name);control.setAttribute('aria-expanded','false');control.textContent='+';
     control.addEventListener('click',()=>{let wasOpen=!ui.get(id).group.hidden;setOpen(id,!wasOpen,true);safeSave()});branches.push(id);
   }else{control.className='node-dot';control.textContent='·';control.setAttribute('aria-hidden','true')}
-  a.className='node-label';a.href=file;a.textContent=name;
+  a.className='node-label';a.href=file;a.textContent=name;const num=Number(id.slice(1));a.dataset.section=num>=3967?'history':num>=3278?'applied':'pure';
   if(id===current)a.setAttribute('aria-current','page');
   a.addEventListener('click',safeSave);row.append(control,a);li.append(row);list.append(li);
   let group=null;
@@ -53,4 +54,26 @@ const handle=document.getElementById('resizeHandle');
 function resize(w){const limit=Math.min(640,window.innerWidth-350);document.documentElement.style.setProperty('--nav-width',Math.max(260,Math.min(limit,w))+'px');safeSave()}
 handle.addEventListener('pointerdown',e=>{handle.setPointerCapture(e.pointerId);handle.onpointermove=ev=>resize(ev.clientX);handle.onpointerup=()=>handle.onpointermove=null;handle.onpointercancel=()=>handle.onpointermove=null});
 handle.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();resize(side.getBoundingClientRect().width+(e.key==='ArrowRight'?20:-20))}});
+
+// Load the dedicated assets for this physical topic page.
+if(nodes.has(current)){
+  const topic=nodes.get(current).node, bucket=String(Math.floor((Number(current.slice(1))-1)/250)).padStart(2,'0');
+  const stem=topic.file.replace(/\.html$/,'');
+  const base='assets/topics/'+bucket+'/'+stem;
+  const css=document.createElement('link');css.rel='stylesheet';css.href=base+'.css';document.head.append(css);
+  window.registerCodexTopic=function(meta){
+    if(meta.id!==current)return;
+    const main=document.getElementById('mainContent'), title=main?.querySelector('h1');if(!title)return;
+    const actions=document.createElement('div');actions.className='topic-actions';actions.setAttribute('aria-label','Topic page tools');
+    const position=document.createElement('span');position.className='topic-position';position.textContent='Topic '+countFmt.format(meta.number)+' of '+countFmt.format(nodes.size)+' · '+meta.section;actions.append(position);
+    const link=(url,label)=>{const a=document.createElement('a');a.href=url;a.textContent=label;return a};
+    if(meta.previous)actions.append(link(meta.previous,'← Previous topic'));
+    if(meta.next)actions.append(link(meta.next,'Next topic →'));
+    const copy=document.createElement('button');copy.type='button';copy.textContent='Copy page link';const message=document.createElement('span');message.className='copy-message';message.setAttribute('role','status');
+    copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);message.textContent='Link copied'}catch{message.textContent='Copy the address from your browser.'}});
+    const print=document.createElement('button');print.type='button';print.textContent='Print page';print.addEventListener('click',()=>window.print());
+    actions.append(copy,print,message);title.after(actions);
+  };
+  const script=document.createElement('script');script.src=base+'.js';document.head.append(script);
+}
 })();

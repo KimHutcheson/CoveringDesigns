@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3902","number":3902,"title":"Reinforcement learning","section":"Applied Mathematics","depth":4,"previous":"gaussian-process--machine-learning-mathematics.html","next":"probabilistic-graphical-model.html"});

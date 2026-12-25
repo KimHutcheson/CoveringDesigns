@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3220","number":3220,"title":"Peano axioms","section":"Pure Mathematics","depth":6,"previous":"formal-system--godel-s-incompleteness-theorems.html","next":"recursive-function--godel-s-incompleteness-theorems.html"});

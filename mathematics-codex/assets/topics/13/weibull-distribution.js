@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3494","number":3494,"title":"Weibull distribution","section":"Applied Mathematics","depth":5,"previous":"reliability-engineering.html","next":"fault-tree-analysis.html"});

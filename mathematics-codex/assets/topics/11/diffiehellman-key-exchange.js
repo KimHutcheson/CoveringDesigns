@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2926","number":2926,"title":"Diffie–Hellman key exchange","section":"Pure Mathematics","depth":5,"previous":"rsa-cryptosystem.html","next":"elliptic-curve-cryptography--cryptographic-number-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3872","number":3872,"title":"Monte Carlo methods in finance","section":"Applied Mathematics","depth":4,"previous":"risk-neutral-measure.html","next":"portfolio-optimization.html"});

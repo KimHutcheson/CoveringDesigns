@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3351","number":3351,"title":"Prior Distributions","section":"Applied Mathematics","depth":5,"previous":"gibbs-sampling--bayesian-statistics.html","next":"posterior-inference.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3206","number":3206,"title":"Proof assistant","section":"Pure Mathematics","depth":5,"previous":"hoare-logic--formal-verification.html","next":"coq-software.html"});

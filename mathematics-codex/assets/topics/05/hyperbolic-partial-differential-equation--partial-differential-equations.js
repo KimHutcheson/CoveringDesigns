@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1428","number":1428,"title":"Hyperbolic partial differential equation","section":"Pure Mathematics","depth":5,"previous":"reactiondiffusion-system--parabolic-partial-differential-equation.html","next":"wave-equation--hyperbolic-partial-differential-equation.html"});

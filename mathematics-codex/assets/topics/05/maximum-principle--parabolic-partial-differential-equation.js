@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1400","number":1400,"title":"Maximum principle","section":"Pure Mathematics","depth":7,"previous":"diffusion-equation.html","next":"semigroup-theory--parabolic-partial-differential-equation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0217","number":217,"title":"Wheels versus Quick Picks","section":"Pure Mathematics","depth":7,"previous":"comparing-guarantees.html","next":"notation-and-further-reading.html"});

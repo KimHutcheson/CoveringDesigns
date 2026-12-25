@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3825","number":3825,"title":"Schwarzschild metric","section":"Applied Mathematics","depth":5,"previous":"stressenergy-tensor--general-relativity.html","next":"gravitational-wave--general-relativity.html"});

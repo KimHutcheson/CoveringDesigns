@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0309","number":309,"title":"Block design","section":"Pure Mathematics","depth":6,"previous":"combinatorial-design--combinatorial-design.html","next":"balanced-incomplete-block-design.html"});

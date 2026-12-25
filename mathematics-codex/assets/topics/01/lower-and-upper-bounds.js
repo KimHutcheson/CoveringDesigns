@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0255","number":255,"title":"Lower and upper bounds","section":"Pure Mathematics","depth":8,"previous":"coverage-density--verification-and-certification.html","next":"optimality-certificates.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1110","number":1110,"title":"Discrete Time Chains","section":"Pure Mathematics","depth":6,"previous":"markov-chains--markov-processes.html","next":"continuous-time-chains.html"});

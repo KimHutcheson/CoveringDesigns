@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0813","number":813,"title":"Bayes theorem","section":"Pure Mathematics","depth":5,"previous":"conditional-probability--research-focus.html","next":"monte-carlo-methods.html"});

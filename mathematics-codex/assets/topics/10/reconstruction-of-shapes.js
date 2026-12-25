@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2580","number":2580,"title":"Reconstruction Of Shapes","section":"Pure Mathematics","depth":5,"previous":"barcode-topology--applied-topology.html","next":"topological-robotics.html"});

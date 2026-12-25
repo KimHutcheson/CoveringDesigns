@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2744","number":2744,"title":"Liouville number","section":"Pure Mathematics","depth":5,"previous":"dirichlet-s-approximation-theorem.html","next":"roth-s-theorem.html"});

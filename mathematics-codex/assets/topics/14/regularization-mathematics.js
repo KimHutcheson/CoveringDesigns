@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3513","number":3513,"title":"Regularization (mathematics)","section":"Applied Mathematics","depth":5,"previous":"compressed-sensing.html","next":"multiple-comparisons-problem.html"});

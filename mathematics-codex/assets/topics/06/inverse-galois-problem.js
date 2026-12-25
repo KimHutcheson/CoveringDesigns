@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1748","number":1748,"title":"Inverse Galois problem","section":"Pure Mathematics","depth":5,"previous":"solvability-by-radicals--galois-theory.html","next":"differential-galois-theory.html"});

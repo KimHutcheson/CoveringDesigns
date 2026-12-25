@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2900","number":2900,"title":"Computational Modular Forms","section":"Pure Mathematics","depth":5,"previous":"discrete-logarithms.html","next":"diophantine-algorithms.html"});

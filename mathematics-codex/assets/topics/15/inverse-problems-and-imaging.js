@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3909","number":3909,"title":"Inverse problems and imaging","section":"Applied Mathematics","depth":3,"previous":"generative-models.html","next":"inverse-problem.html"});

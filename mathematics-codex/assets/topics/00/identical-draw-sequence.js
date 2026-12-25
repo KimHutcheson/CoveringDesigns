@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0135","number":135,"title":"Identical draw sequence","section":"Pure Mathematics","depth":9,"previous":"equal-number-of-lines.html","next":"common-random-numbers.html"});

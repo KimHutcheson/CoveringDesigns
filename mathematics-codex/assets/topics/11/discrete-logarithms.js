@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2899","number":2899,"title":"Discrete Logarithms","section":"Pure Mathematics","depth":5,"previous":"primality-testing.html","next":"computational-modular-forms.html"});

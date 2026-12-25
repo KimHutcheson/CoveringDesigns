@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3226","number":3226,"title":"Reverse mathematics","section":"Pure Mathematics","depth":5,"previous":"hilbert-s-program.html","next":"philosophy-of-mathematics.html"});

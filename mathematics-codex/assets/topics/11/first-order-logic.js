@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2982","number":2982,"title":"First-order logic","section":"Pure Mathematics","depth":4,"previous":"boolean-algebra.html","next":"first-order-logic--first-order-logic.html"});

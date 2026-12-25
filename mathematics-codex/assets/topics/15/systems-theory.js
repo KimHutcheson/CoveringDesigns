@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3938","number":3938,"title":"Systems Theory","section":"Applied Mathematics","depth":4,"previous":"systems-and-complexity.html","next":"complex-adaptive-systems.html"});

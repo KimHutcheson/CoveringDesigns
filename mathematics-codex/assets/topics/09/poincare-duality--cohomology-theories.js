@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2420","number":2420,"title":"Poincaré duality","section":"Pure Mathematics","depth":5,"previous":"cup-product--cohomology-theories.html","next":"differential-topology.html"});

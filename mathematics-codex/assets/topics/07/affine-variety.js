@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1824","number":1824,"title":"Affine variety","section":"Pure Mathematics","depth":5,"previous":"algebraic-geometry-foundations.html","next":"projective-variety.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0226","number":226,"title":"Families of wheel designs","section":"Pure Mathematics","depth":7,"previous":"overlap-between-lines--wheel-design-and-construction.html","next":"combinatorial-design-theory.html"});

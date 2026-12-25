@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0235","number":235,"title":"Search and optimization","section":"Pure Mathematics","depth":7,"previous":"design-isomorphism.html","next":"optimization-methods--search-and-optimization.html"});

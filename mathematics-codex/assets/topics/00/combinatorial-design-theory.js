@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0227","number":227,"title":"Combinatorial design theory","section":"Pure Mathematics","depth":7,"previous":"families-of-wheel-designs--wheel-design-and-construction.html","next":"balanced-incomplete-block-designs--combinatorial-design-theory.html"});

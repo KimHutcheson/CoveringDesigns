@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3884","number":3884,"title":"Mutual information","section":"Applied Mathematics","depth":4,"previous":"ratedistortion-theory--information-theory-and-communications.html","next":"digital-signal-processing.html"});

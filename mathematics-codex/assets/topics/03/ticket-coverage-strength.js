@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0780","number":780,"title":"Ticket Coverage Strength","section":"Pure Mathematics","depth":7,"previous":"match-guarantees.html","next":"conditional-match-coverage.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2895","number":2895,"title":"Continued fraction algorithm","section":"Pure Mathematics","depth":5,"previous":"discrete-logarithm.html","next":"modular-exponentiation.html"});

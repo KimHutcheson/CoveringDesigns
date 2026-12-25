@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1708","number":1708,"title":"Localization (commutative algebra)","section":"Pure Mathematics","depth":5,"previous":"noetherian-ring--commutative-algebra.html","next":"krull-dimension.html"});

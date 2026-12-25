@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1567","number":1567,"title":"Approximation And Asymptotics","section":"Pure Mathematics","depth":4,"previous":"optimal-control-connections.html","next":"polynomial-approximation--approximation-and-asymptotics.html"});

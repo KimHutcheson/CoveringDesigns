@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0863","number":863,"title":"Ergodic theorem","section":"Pure Mathematics","depth":5,"previous":"large-deviations-theory.html","next":"levy-s-continuity-theorem.html"});

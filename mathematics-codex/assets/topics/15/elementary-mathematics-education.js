@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3987","number":3987,"title":"Elementary Mathematics Education","section":"History And Education","depth":4,"previous":"mathematics-education.html","next":"secondary-mathematics-education.html"});

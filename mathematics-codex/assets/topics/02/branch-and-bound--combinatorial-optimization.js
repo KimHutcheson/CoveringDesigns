@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0688","number":688,"title":"Branch and bound","section":"Pure Mathematics","depth":5,"previous":"assignment-problem.html","next":"constraint-programming--combinatorial-optimization.html"});

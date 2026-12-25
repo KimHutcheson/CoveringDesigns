@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0606","number":606,"title":"Matroid","section":"Pure Mathematics","depth":5,"previous":"matroid-theory--combinatorics.html","next":"rank-function-matroid--matroid-2.html"});

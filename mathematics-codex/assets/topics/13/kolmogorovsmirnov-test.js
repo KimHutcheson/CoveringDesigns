@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3378","number":3378,"title":"Kolmogorov–Smirnov test","section":"Applied Mathematics","depth":5,"previous":"mannwhitney-u-test.html","next":"kruskalwallis-test.html"});

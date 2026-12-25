@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0256","number":256,"title":"Optimality certificates","section":"Pure Mathematics","depth":8,"previous":"lower-and-upper-bounds.html","next":"isomorphism-rejection--verification-and-certification.html"});

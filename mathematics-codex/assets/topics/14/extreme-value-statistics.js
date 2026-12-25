@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3555","number":3555,"title":"Extreme value statistics","section":"Applied Mathematics","depth":4,"previous":"simulation.html","next":"extreme-value-theory--extreme-value-statistics.html"});

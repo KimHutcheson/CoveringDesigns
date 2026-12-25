@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0343","number":343,"title":"Pairwise balanced design","section":"Pure Mathematics","depth":6,"previous":"resolvable-design--block-design.html","next":"steiner-system--block-design.html"});

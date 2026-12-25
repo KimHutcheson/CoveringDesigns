@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0281","number":281,"title":"Coverage percentage","section":"Pure Mathematics","depth":8,"previous":"probability-of-breaking-even--comparison-metrics.html","next":"conditional-guarantees--comparison-metrics.html"});

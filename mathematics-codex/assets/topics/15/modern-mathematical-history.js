@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3973","number":3973,"title":"Modern Mathematical History","section":"History And Education","depth":4,"previous":"nineteenth-century-mathematics.html","next":"mathematical-biography.html"});

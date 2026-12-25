@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3374","number":3374,"title":"Nonparametric statistics","section":"Applied Mathematics","depth":5,"previous":"nonparametric-statistics.html","next":"kernel-density-estimation.html"});

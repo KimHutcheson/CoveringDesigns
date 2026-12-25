@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0730","number":730,"title":"Formal language","section":"Pure Mathematics","depth":5,"previous":"combinatorics-on-words--combinatorics-on-words.html","next":"de-bruijn-sequence.html"});

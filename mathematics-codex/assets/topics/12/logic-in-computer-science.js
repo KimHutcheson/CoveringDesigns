@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3243","number":3243,"title":"Logic in computer science","section":"Pure Mathematics","depth":4,"previous":"big-five-subsystems-of-second-order-arithmetic.html","next":"logic-in-computer-science--logic-in-computer-science.html"});

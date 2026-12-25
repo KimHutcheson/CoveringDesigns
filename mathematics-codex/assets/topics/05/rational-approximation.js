@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1500","number":1500,"title":"Rational approximation","section":"Pure Mathematics","depth":5,"previous":"chebyshev-polynomial.html","next":"spline-mathematics.html"});

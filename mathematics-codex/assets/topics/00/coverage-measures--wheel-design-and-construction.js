@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0224","number":224,"title":"Coverage measures","section":"Pure Mathematics","depth":7,"previous":"if-x-then-y-guarantees--wheel-design-and-construction.html","next":"overlap-between-lines--wheel-design-and-construction.html"});

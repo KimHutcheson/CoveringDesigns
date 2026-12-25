@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2643","number":2643,"title":"Persistence Diagrams","section":"Pure Mathematics","depth":6,"previous":"persistent-homology--topological-data-analysis.html","next":"number-theory.html"});

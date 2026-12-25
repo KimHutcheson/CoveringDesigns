@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3966","number":3966,"title":"Uncertainty Quantification","section":"Applied Mathematics","depth":4,"previous":"industrial-mathematics.html","next":"history-and-education.html"});

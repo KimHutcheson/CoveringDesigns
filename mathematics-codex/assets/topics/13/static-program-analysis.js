@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3251","number":3251,"title":"Static program analysis","section":"Pure Mathematics","depth":5,"previous":"abstract-interpretation.html","next":"bisimulation.html"});

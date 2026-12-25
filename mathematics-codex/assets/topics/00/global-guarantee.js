@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0204","number":204,"title":"Global guarantee","section":"Pure Mathematics","depth":8,"previous":"exact-four-match-design.html","next":"johnson-graph-domination.html"});

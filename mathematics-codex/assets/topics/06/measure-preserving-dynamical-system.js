@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1527","number":1527,"title":"Measure-preserving dynamical system","section":"Pure Mathematics","depth":5,"previous":"ergodic-theorem--dynamical-systems-and-ergodic-analysis.html","next":"mixing-mathematics.html"});

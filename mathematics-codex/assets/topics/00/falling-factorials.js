@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0185","number":185,"title":"Falling factorials","section":"Pure Mathematics","depth":7,"previous":"lexicographic-ranking.html","next":"inclusion-exclusion-principle.html"});

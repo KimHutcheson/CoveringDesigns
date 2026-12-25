@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2842","number":2842,"title":"Artin reciprocity","section":"Pure Mathematics","depth":5,"previous":"global-class-field-theory.html","next":"hilbert-class-field.html"});

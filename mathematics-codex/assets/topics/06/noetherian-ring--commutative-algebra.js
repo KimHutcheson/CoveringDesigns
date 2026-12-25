@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1707","number":1707,"title":"Noetherian ring","section":"Pure Mathematics","depth":5,"previous":"commutative-algebra.html","next":"localization-commutative-algebra.html"});

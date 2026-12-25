@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2454","number":2454,"title":"Mapping class group","section":"Pure Mathematics","depth":5,"previous":"homeomorphism--geometric-topology.html","next":"geometrization-conjecture--geometric-topology.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2771","number":2771,"title":"Elliptic And Abelian Varieties","section":"Pure Mathematics","depth":5,"previous":"height-functions.html","next":"arithmetic-moduli.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2062","number":2062,"title":"Gromov's nonsqueezing theorem","section":"Pure Mathematics","depth":5,"previous":"floer-homology--symplectic-geometry.html","next":"algebraic-geometry.html"});

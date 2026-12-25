@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0879","number":879,"title":"Bayesian probability","section":"Pure Mathematics","depth":5,"previous":"conditional-independence.html","next":"stochastic-processes.html"});

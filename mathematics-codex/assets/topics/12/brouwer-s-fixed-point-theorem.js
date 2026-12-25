@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3139","number":3139,"title":"Brouwer's fixed-point theorem","section":"Pure Mathematics","depth":5,"previous":"intuitionistic-logic.html","next":"constructive-analysis.html"});

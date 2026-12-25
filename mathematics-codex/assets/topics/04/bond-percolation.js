@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1010","number":1010,"title":"Bond percolation","section":"Pure Mathematics","depth":5,"previous":"percolation-theory--percolation-and-interacting-particles.html","next":"site-percolation.html"});

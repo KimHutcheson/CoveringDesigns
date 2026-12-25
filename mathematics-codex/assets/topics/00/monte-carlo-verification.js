@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0026","number":26,"title":"Monte Carlo verification","section":"Pure Mathematics","depth":8,"previous":"statistics-and-expected-value.html","next":"binary-sequence-raster-plots.html"});

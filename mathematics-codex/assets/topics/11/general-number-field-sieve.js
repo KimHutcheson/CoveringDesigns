@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2890","number":2890,"title":"General number field sieve","section":"Pure Mathematics","depth":5,"previous":"quadratic-sieve.html","next":"lenstra-elliptic-curve-factorization.html"});

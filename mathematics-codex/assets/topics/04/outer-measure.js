@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1218","number":1218,"title":"Outer measure","section":"Pure Mathematics","depth":6,"previous":"measure-mathematics.html","next":"probability-measure--measure-mathematics.html"});

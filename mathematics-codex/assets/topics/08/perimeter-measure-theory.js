@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2235","number":2235,"title":"Perimeter (measure theory)","section":"Pure Mathematics","depth":5,"previous":"federerfleming-theorem.html","next":"mean-curvature-flow.html"});

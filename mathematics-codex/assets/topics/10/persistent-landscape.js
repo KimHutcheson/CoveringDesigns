@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2571","number":2571,"title":"Persistent landscape","section":"Pure Mathematics","depth":6,"previous":"persistence-diagram.html","next":"topological-data-analysis.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2787","number":2787,"title":"Abelian variety","section":"Pure Mathematics","depth":5,"previous":"isogeny--elliptic-curves-and-abelian-varieties.html","next":"tateshafarevich-group.html"});

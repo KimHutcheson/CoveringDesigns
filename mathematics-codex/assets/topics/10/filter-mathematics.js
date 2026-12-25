@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2533","number":2533,"title":"Filter (mathematics)","section":"Pure Mathematics","depth":5,"previous":"nets-mathematics.html","next":"convergence-mathematics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2251","number":2251,"title":"Geometric Algorithms","section":"Pure Mathematics","depth":5,"previous":"delaunay-triangulations.html","next":"geometric-optimization.html"});

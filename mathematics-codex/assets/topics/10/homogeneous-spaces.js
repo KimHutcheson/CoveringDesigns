@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2513","number":2513,"title":"Homogeneous Spaces","section":"Pure Mathematics","depth":5,"previous":"topological-dynamics.html","next":"set-theoretic-topology.html"});

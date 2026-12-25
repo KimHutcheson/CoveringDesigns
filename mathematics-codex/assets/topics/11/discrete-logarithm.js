@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2894","number":2894,"title":"Discrete logarithm","section":"Pure Mathematics","depth":5,"previous":"aks-primality-test.html","next":"continued-fraction-algorithm.html"});

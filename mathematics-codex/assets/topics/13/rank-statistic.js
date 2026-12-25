@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3376","number":3376,"title":"Rank statistic","section":"Applied Mathematics","depth":5,"previous":"kernel-density-estimation.html","next":"mannwhitney-u-test.html"});

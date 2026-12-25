@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2475","number":2475,"title":"Knot complement","section":"Pure Mathematics","depth":5,"previous":"seifert-surface.html","next":"low-dimensional-topology--topology.html"});

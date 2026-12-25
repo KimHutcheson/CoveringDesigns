@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0121","number":121,"title":"Probability","section":"Pure Mathematics","depth":8,"previous":"wheel-comparison-and-simulation.html","next":"hypergeometric-distribution.html"});

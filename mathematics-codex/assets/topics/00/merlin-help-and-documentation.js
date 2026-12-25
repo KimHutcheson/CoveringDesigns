@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0006","number":6,"title":"MERLIN Help and Documentation","section":"Pure Mathematics","depth":6,"previous":"lottery-mathematics.html","next":"merlin-interactive-simulation-lab.html"});

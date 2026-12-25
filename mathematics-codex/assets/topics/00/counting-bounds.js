@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0201","number":201,"title":"Counting bounds","section":"Pure Mathematics","depth":8,"previous":"universal-lottery-coverage-problem.html","next":"worked-universal-design.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2528","number":2528,"title":"Metrizable space","section":"Pure Mathematics","depth":5,"previous":"metric-space--point-set-topology.html","next":"first-countable-space.html"});

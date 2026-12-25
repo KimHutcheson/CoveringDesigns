@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3344","number":3344,"title":"Bayes factor","section":"Applied Mathematics","depth":5,"previous":"posterior-probability--bayesian-statistics.html","next":"bayesian-network.html"});

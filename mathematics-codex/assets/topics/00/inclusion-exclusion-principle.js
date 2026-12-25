@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0186","number":186,"title":"Inclusion exclusion principle","section":"Pure Mathematics","depth":7,"previous":"falling-factorials.html","next":"nz-lotto-sample-spaces.html"});

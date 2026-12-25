@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2957","number":2957,"title":"Modularity Theorems","section":"Pure Mathematics","depth":5,"previous":"automorphic-representations.html","next":"transcendental-number-theory--number-theory.html"});

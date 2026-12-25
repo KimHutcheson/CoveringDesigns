@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0368","number":368,"title":"Matroid theory","section":"Pure Mathematics","depth":5,"previous":"hitting-set--research-focus.html","next":"combinatorial-optimization.html"});

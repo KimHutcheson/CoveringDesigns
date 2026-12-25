@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2285","number":2285,"title":"Handlebody","section":"Pure Mathematics","depth":5,"previous":"mapping-class-group.html","next":"affine-and-projective-geometry.html"});

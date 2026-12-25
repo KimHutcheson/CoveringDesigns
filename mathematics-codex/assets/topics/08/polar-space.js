@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2191","number":2191,"title":"Polar space","section":"Pure Mathematics","depth":5,"previous":"ovoid-projective-geometry.html","next":"desarguesian-plane--finite-geometry.html"});

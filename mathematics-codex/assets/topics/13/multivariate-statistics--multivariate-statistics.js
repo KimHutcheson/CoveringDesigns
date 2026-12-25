@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3389","number":3389,"title":"Multivariate statistics","section":"Applied Mathematics","depth":5,"previous":"multivariate-statistics.html","next":"principal-component-analysis.html"});

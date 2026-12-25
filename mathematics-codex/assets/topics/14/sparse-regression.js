@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3510","number":3510,"title":"Sparse regression","section":"Applied Mathematics","depth":5,"previous":"high-dimensional-statistics--high-dimensional-statistics.html","next":"lasso-statistics--high-dimensional-statistics.html"});

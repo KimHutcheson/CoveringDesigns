@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1512","number":1512,"title":"Neumann boundary condition","section":"Pure Mathematics","depth":5,"previous":"dirichlet-problem--potential-theory.html","next":"maximum-principle--potential-theory.html"});

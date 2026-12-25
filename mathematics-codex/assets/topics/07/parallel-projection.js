@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1956","number":1956,"title":"Parallel projection","section":"Pure Mathematics","depth":5,"previous":"barycentric-coordinate-system.html","next":"affine-group.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1413","number":1413,"title":"Weak solution","section":"Pure Mathematics","depth":6,"previous":"initial-value-problem--partial-differential-equation.html","next":"elliptic-partial-differential-equation--partial-differential-equations.html"});

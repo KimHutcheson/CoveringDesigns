@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0284","number":284,"title":"Frequency histograms","section":"Pure Mathematics","depth":8,"previous":"historical-draw-analysis.html","next":"pair-cooccurrence.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3992","number":3992,"title":"Mathematics Pedagogy","section":"History And Education","depth":3,"previous":"curriculum-studies.html","next":"mathematical-reasoning.html"});

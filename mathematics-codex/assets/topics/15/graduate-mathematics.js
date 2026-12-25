@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3990","number":3990,"title":"Graduate Mathematics","section":"History And Education","depth":4,"previous":"undergraduate-mathematics.html","next":"curriculum-studies.html"});

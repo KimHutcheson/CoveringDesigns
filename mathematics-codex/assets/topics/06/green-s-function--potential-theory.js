@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1510","number":1510,"title":"Green's function","section":"Pure Mathematics","depth":5,"previous":"subharmonic-function.html","next":"dirichlet-problem--potential-theory.html"});

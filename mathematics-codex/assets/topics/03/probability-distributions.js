@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0844","number":844,"title":"Probability distributions","section":"Pure Mathematics","depth":4,"previous":"probability-measures.html","next":"probability-distribution--probability-distributions.html"});

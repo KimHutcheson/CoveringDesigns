@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1929","number":1929,"title":"Coin rotation paradox","section":"Pure Mathematics","depth":5,"previous":"collapsing-triangles.html","next":"n-dimensional-cube.html"});

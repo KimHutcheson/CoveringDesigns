@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1083","number":1083,"title":"Rate–distortion theory","section":"Pure Mathematics","depth":5,"previous":"maximum-entropy-principle.html","next":"conditional-entropy.html"});

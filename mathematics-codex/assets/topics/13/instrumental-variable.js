@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3426","number":3426,"title":"Instrumental variable","section":"Applied Mathematics","depth":6,"previous":"potential-outcomes.html","next":"randomized-controlled-trial.html"});

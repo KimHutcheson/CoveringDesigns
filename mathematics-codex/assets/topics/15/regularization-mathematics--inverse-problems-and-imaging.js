@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3911","number":3911,"title":"Regularization (mathematics)","section":"Applied Mathematics","depth":4,"previous":"inverse-problem.html","next":"tomographic-reconstruction.html"});

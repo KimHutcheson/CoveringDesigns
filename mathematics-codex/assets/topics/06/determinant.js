@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1597","number":1597,"title":"Determinant","section":"Pure Mathematics","depth":5,"previous":"eigenvalues-and-eigenvectors.html","next":"rank-linear-algebra.html"});

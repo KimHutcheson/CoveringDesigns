@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2476","number":2476,"title":"Low-dimensional topology","section":"Pure Mathematics","depth":4,"previous":"knot-complement--knot-theory-2.html","next":"low-dimensional-topology--low-dimensional-topology.html"});

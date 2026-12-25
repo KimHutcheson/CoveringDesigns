@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0234","number":234,"title":"Design isomorphism","section":"Pure Mathematics","depth":8,"previous":"cyclic-groups--combinatorial-design-theory.html","next":"search-and-optimization.html"});

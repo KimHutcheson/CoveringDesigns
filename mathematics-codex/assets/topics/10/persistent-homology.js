@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2565","number":2565,"title":"Persistent homology","section":"Pure Mathematics","depth":5,"previous":"applied-topology--applied-topology.html","next":"persistence-module.html"});

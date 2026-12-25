@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0058","number":58,"title":"IF X THEN Y","section":"Pure Mathematics","depth":9,"previous":"pool-qualification.html","next":"coverage-among-qualifying-draws.html"});

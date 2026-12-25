@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1210","number":1210,"title":"Change of variables","section":"Pure Mathematics","depth":5,"previous":"multiple-integral.html","next":"implicit-function-theorem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3664","number":3664,"title":"Mathematical optimization","section":"Applied Mathematics","depth":4,"previous":"optimization.html","next":"objective-function.html"});

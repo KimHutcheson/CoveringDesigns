@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2656","number":2656,"title":"Least common multiple","section":"Pure Mathematics","depth":5,"previous":"greatest-common-divisor.html","next":"modular-arithmetic.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3436","number":3436,"title":"Difference in differences","section":"Applied Mathematics","depth":5,"previous":"propensity-score-matching.html","next":"regression-discontinuity-design.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2236","number":2236,"title":"Mean curvature flow","section":"Pure Mathematics","depth":5,"previous":"perimeter-measure-theory.html","next":"computational-geometry.html"});

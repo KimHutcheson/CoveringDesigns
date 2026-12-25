@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1145","number":1145,"title":"Spde Well Posedness","section":"Pure Mathematics","depth":5,"previous":"stochastic-partial-differential-equations.html","next":"stochastic-heat-equation--stochastic-partial-differential-equations.html"});

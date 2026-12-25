@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2912","number":2912,"title":"Transcendental number theory","section":"Pure Mathematics","depth":5,"previous":"period-number.html","next":"arithmetic-combinatorics.html"});

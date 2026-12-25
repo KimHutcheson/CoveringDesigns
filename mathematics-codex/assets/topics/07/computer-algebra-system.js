@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1895","number":1895,"title":"Computer algebra system","section":"Pure Mathematics","depth":5,"previous":"computational-algebra.html","next":"symbolic-computation.html"});

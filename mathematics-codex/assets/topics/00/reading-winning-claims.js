@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0033","number":33,"title":"Reading winning claims","section":"Pure Mathematics","depth":8,"previous":"seven-number-ticket-anatomy.html","next":"lottery-wheel-design-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1974","number":1974,"title":"Smooth manifold","section":"Pure Mathematics","depth":5,"previous":"differential-geometry--differential-geometry.html","next":"chart-topology.html"});

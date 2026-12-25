@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1796","number":1796,"title":"Exact functor","section":"Pure Mathematics","depth":6,"previous":"representable-functor.html","next":"natural-transformation--category-theory.html"});

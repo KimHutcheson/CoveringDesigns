@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2886","number":2886,"title":"Liouville function","section":"Pure Mathematics","depth":5,"previous":"average-order-of-an-arithmetic-function.html","next":"computational-number-theory.html"});

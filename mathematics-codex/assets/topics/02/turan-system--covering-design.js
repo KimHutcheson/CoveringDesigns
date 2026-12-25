@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0531","number":531,"title":"Turán system","section":"Pure Mathematics","depth":6,"previous":"hitting-set--set-cover-problem.html","next":"covering-number--covering-designs.html"});

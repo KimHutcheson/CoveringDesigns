@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0499","number":499,"title":"Uniform hypergraph","section":"Pure Mathematics","depth":5,"previous":"linear-hypergraph.html","next":"hypergraph-transversal--hypergraph-theory.html"});

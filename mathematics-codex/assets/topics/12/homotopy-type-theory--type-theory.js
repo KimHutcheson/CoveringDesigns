@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3128","number":3128,"title":"Homotopy type theory","section":"Pure Mathematics","depth":5,"previous":"martin-lof-type-theory.html","next":"univalent-foundations.html"});

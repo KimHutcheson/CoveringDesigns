@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3718","number":3718,"title":"Assignment problem","section":"Applied Mathematics","depth":4,"previous":"transportation-problem.html","next":"facility-location-problem.html"});

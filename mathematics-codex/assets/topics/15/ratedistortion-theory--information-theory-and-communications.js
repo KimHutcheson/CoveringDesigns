@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3883","number":3883,"title":"Rate–distortion theory","section":"Applied Mathematics","depth":4,"previous":"source-coding.html","next":"mutual-information--information-theory-and-communications.html"});

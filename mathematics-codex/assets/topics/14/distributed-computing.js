@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3653","number":3653,"title":"Distributed computing","section":"Applied Mathematics","depth":4,"previous":"parallel-computing.html","next":"numerical-simulation.html"});

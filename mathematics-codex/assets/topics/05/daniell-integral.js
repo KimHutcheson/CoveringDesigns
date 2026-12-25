@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1255","number":1255,"title":"Daniell integral","section":"Pure Mathematics","depth":5,"previous":"bochner-integral.html","next":"improper-integral--integration-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2406","number":2406,"title":"Cohomology group","section":"Pure Mathematics","depth":6,"previous":"cohomology--cohomology-theories.html","next":"cup-product--cohomology.html"});

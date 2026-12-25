@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2788","number":2788,"title":"Tate–Shafarevich group","section":"Pure Mathematics","depth":5,"previous":"abelian-variety--elliptic-curves-and-abelian-varieties.html","next":"l-function.html"});

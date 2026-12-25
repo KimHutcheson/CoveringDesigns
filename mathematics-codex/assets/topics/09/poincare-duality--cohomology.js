@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2408","number":2408,"title":"Poincaré duality","section":"Pure Mathematics","depth":6,"previous":"cup-product--cohomology.html","next":"universal-coefficient-theorem--cohomology.html"});

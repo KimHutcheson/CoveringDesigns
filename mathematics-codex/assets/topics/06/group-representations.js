@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1685","number":1685,"title":"Group Representations","section":"Pure Mathematics","depth":5,"previous":"peterweyl-theorem.html","next":"lie-algebra-representations.html"});

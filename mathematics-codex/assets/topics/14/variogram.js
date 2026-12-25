@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3506","number":3506,"title":"Variogram","section":"Applied Mathematics","depth":5,"previous":"spatial-regression.html","next":"conditional-autoregressive-model.html"});

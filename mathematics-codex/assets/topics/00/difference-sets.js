@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0232","number":232,"title":"Difference sets","section":"Pure Mathematics","depth":8,"previous":"finite-projective-planes.html","next":"cyclic-groups--combinatorial-design-theory.html"});

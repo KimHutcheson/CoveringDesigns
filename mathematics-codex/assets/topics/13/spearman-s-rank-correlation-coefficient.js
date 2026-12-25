@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3380","number":3380,"title":"Spearman's rank correlation coefficient","section":"Applied Mathematics","depth":5,"previous":"kruskalwallis-test.html","next":"bootstrap-statistics.html"});

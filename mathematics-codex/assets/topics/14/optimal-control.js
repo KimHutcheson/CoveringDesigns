@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3728","number":3728,"title":"Optimal control","section":"Applied Mathematics","depth":3,"previous":"network-optimization.html","next":"optimal-control--optimal-control.html"});

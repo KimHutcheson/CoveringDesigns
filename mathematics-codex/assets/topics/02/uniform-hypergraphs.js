@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0508","number":508,"title":"Uniform Hypergraphs","section":"Pure Mathematics","depth":5,"previous":"hypergraph-container-method.html","next":"extremal-hypergraphs.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3854","number":3854,"title":"Population dynamics","section":"Applied Mathematics","depth":4,"previous":"mathematical-biology--mathematical-biology.html","next":"lotkavolterra-equations.html"});

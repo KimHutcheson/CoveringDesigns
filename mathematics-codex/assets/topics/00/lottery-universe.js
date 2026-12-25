@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0036","number":36,"title":"Lottery universe","section":"Pure Mathematics","depth":8,"previous":"definitions-and-terminology.html","next":"selected-number-pool.html"});

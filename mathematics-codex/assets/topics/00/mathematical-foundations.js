@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0010","number":10,"title":"Mathematical foundations","section":"Pure Mathematics","depth":7,"previous":"lottery-science-book-and-overview.html","next":"pick-n-from-k.html"});

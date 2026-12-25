@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2275","number":2275,"title":"Geometric topology and low dimensions","section":"Pure Mathematics","depth":4,"previous":"contact-geometry.html","next":"3-manifold.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0504","number":504,"title":"Erdős–Ko–Rado theorem","section":"Pure Mathematics","depth":5,"previous":"sperner-family.html","next":"linear-hypergraph--hypergraph-theory.html"});

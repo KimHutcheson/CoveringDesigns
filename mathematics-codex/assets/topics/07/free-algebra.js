@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1873","number":1873,"title":"Free algebra","section":"Pure Mathematics","depth":5,"previous":"birkhoff-s-theorem-universal-algebra.html","next":"subdirect-product.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0056","number":56,"title":"Conditional lottery coverage","section":"Pure Mathematics","depth":8,"previous":"global-minimum-wheel.html","next":"pool-qualification.html"});

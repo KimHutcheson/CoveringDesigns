@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0604","number":604,"title":"Sphere-packing bound","section":"Pure Mathematics","depth":5,"previous":"minimum-distance.html","next":"matroid-theory--combinatorics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1847","number":1847,"title":"Quillen's Q-construction","section":"Pure Mathematics","depth":5,"previous":"higher-algebraic-k-theory.html","next":"waldhausen-k-theory.html"});

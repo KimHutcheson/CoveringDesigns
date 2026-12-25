@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0229","number":229,"title":"Steiner systems","section":"Pure Mathematics","depth":8,"previous":"balanced-incomplete-block-designs--combinatorial-design-theory.html","next":"fano-plane--combinatorial-design-theory.html"});

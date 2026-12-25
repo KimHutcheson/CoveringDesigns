@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3472","number":3472,"title":"Horvitz–Thompson estimator","section":"Applied Mathematics","depth":5,"previous":"survey-weighting.html","next":"finite-population-correction.html"});

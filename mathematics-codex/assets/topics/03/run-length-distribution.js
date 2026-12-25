@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0806","number":806,"title":"Run length distribution","section":"Pure Mathematics","depth":5,"previous":"independent-coin-flips.html","next":"consecutive-integer-selections.html"});

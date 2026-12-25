@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3061","number":3061,"title":"Forcing and independence","section":"Pure Mathematics","depth":4,"previous":"borel-equivalence-relations.html","next":"forcing-mathematics--forcing-and-independence.html"});

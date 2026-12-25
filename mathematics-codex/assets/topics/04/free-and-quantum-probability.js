@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1052","number":1052,"title":"Free and quantum probability","section":"Pure Mathematics","depth":4,"previous":"free-probability.html","next":"free-probability--free-and-quantum-probability.html"});

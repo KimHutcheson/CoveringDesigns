@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1593","number":1593,"title":"Quotient space (linear algebra)","section":"Pure Mathematics","depth":6,"previous":"dual-space--vector-space.html","next":"linear-map.html"});

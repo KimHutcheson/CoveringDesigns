@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2659","number":2659,"title":"Euler's totient function","section":"Pure Mathematics","depth":5,"previous":"chinese-remainder-theorem.html","next":"fermat-s-little-theorem.html"});

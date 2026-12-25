@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1120","number":1120,"title":"Stochastic Chain Rule","section":"Pure Mathematics","depth":7,"previous":"quadratic-variation--ito-formula.html","next":"ito-isometry--ito-calculus.html"});

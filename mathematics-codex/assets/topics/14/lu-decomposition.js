@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3623","number":3623,"title":"LU decomposition","section":"Applied Mathematics","depth":4,"previous":"numerical-linear-algebra--numerical-linear-algebra.html","next":"qr-decomposition.html"});

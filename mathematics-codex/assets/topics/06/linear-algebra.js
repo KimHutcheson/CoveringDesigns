@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1581","number":1581,"title":"Linear algebra","section":"Pure Mathematics","depth":5,"previous":"research-focus--algebra.html","next":"matrix-decompositions.html"});

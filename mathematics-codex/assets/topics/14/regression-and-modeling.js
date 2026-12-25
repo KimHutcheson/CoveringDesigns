@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3594","number":3594,"title":"Regression And Modeling","section":"Applied Mathematics","depth":4,"previous":"asymptotic-statistics.html","next":"linear-regression--regression-and-modeling.html"});

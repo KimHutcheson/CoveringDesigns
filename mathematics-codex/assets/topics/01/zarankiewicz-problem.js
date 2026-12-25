@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0465","number":465,"title":"Zarankiewicz problem","section":"Pure Mathematics","depth":5,"previous":"mantel-s-theorem--extremal-graph-theory.html","next":"extremal-combinatorics--extremal-graph-theory.html"});

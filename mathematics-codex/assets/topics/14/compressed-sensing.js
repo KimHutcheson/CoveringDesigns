@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3512","number":3512,"title":"Compressed sensing","section":"Applied Mathematics","depth":5,"previous":"lasso-statistics--high-dimensional-statistics.html","next":"regularization-mathematics.html"});

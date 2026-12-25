@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3929","number":3929,"title":"Markov decision process","section":"Applied Mathematics","depth":4,"previous":"bayesian-game.html","next":"social-choice-theory.html"});

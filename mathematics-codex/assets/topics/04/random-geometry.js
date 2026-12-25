@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1141","number":1141,"title":"Random Geometry","section":"Pure Mathematics","depth":5,"previous":"random-graphs--random-structures.html","next":"stochastic-geometry.html"});

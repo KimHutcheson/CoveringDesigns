@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1381","number":1381,"title":"Stable manifold theorem","section":"Pure Mathematics","depth":5,"previous":"existence-and-uniqueness-theorem.html","next":"floquet-theory.html"});

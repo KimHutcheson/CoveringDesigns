@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3492","number":3492,"title":"Accelerated failure time model","section":"Applied Mathematics","depth":5,"previous":"cox-proportional-hazards-model--survival-and-reliability-analysis.html","next":"reliability-engineering.html"});

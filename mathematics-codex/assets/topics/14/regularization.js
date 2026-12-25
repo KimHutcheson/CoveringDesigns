@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3599","number":3599,"title":"Regularization","section":"Applied Mathematics","depth":5,"previous":"mixed-effects-models.html","next":"additional-statistical-fields.html"});

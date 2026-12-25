@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3126","number":3126,"title":"Intuitionistic type theory","section":"Pure Mathematics","depth":5,"previous":"calculus-of-constructions.html","next":"martin-lof-type-theory.html"});

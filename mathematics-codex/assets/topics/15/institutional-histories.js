@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3976","number":3976,"title":"Institutional Histories","section":"History And Education","depth":4,"previous":"history-of-mathematicians.html","next":"historical-correspondence.html"});

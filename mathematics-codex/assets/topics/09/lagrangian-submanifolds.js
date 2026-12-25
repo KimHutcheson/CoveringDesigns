@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2299","number":2299,"title":"Lagrangian Submanifolds","section":"Pure Mathematics","depth":5,"previous":"hamiltonian-geometry.html","next":"contact-manifolds.html"});

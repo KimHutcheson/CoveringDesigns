@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3538","number":3538,"title":"Computational statistics","section":"Applied Mathematics","depth":4,"previous":"generalization-and-risk.html","next":"computational-statistics--computational-statistics.html"});

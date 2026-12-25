@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1324","number":1324,"title":"Several complex variables","section":"Pure Mathematics","depth":4,"previous":"pseudoconvexity.html","next":"several-complex-variables--several-complex-variables.html"});

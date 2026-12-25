@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2369","number":2369,"title":"Homotopy group","section":"Pure Mathematics","depth":5,"previous":"contractible-space.html","next":"fundamental-group--algebraic-topology.html"});

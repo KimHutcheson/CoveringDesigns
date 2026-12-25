@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3014","number":3014,"title":"Structure (mathematical logic)","section":"Pure Mathematics","depth":5,"previous":"model-theory--model-theory.html","next":"elementary-equivalence.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2158","number":2158,"title":"Projective plane","section":"Pure Mathematics","depth":7,"previous":"steiner-system--fano-plane-3.html","next":"incidence-geometry--fano-plane-2.html"});

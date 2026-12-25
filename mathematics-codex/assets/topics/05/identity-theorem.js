@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1301","number":1301,"title":"Identity theorem","section":"Pure Mathematics","depth":6,"previous":"maximum-modulus-principle.html","next":"open-mapping-theorem-complex-analysis.html"});

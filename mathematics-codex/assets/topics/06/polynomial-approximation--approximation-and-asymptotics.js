@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1568","number":1568,"title":"Polynomial Approximation","section":"Pure Mathematics","depth":5,"previous":"approximation-and-asymptotics.html","next":"orthogonal-polynomials.html"});

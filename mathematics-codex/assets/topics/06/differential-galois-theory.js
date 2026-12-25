@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1749","number":1749,"title":"Differential Galois theory","section":"Pure Mathematics","depth":5,"previous":"inverse-galois-problem.html","next":"etale-fundamental-group.html"});

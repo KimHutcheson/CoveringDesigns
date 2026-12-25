@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0273","number":273,"title":"Computational complexity","section":"Pure Mathematics","depth":7,"previous":"binary-sequence-raster-plots--probability-statistics-and-evaluation.html","next":"comparison-metrics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0554","number":554,"title":"Incidence structure","section":"Pure Mathematics","depth":5,"previous":"finite-incidence-structures.html","next":"finite-projective-plane.html"});

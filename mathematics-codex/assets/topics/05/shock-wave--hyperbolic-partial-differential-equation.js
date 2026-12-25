@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1432","number":1432,"title":"Shock wave","section":"Pure Mathematics","depth":6,"previous":"characteristics-mathematics--hyperbolic-partial-differential-equation.html","next":"hyperbolic-conservation-law--hyperbolic-partial-differential-equation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2067","number":2067,"title":"Affine scheme","section":"Pure Mathematics","depth":6,"previous":"scheme-mathematics--algebraic-geometry.html","next":"projective-scheme--scheme-mathematics.html"});

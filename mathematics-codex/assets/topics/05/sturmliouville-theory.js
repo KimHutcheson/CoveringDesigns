@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1378","number":1378,"title":"Sturm–Liouville theory","section":"Pure Mathematics","depth":5,"previous":"boundary-value-problem.html","next":"phase-portrait.html"});

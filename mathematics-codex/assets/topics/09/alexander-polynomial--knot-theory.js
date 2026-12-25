@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2469","number":2469,"title":"Alexander polynomial","section":"Pure Mathematics","depth":5,"previous":"jones-polynomial--knot-theory.html","next":"reidemeister-move--knot-theory.html"});

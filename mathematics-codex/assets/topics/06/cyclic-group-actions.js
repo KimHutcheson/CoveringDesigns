@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1585","number":1585,"title":"Cyclic group actions","section":"Pure Mathematics","depth":5,"previous":"integer-valued-expressions.html","next":"linear-algebra--algebra.html"});

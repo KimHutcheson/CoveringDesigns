@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3618","number":3618,"title":"Numerical Linear Algebra","section":"Applied Mathematics","depth":4,"previous":"root-finding-methods.html","next":"numerical-differential-equations.html"});

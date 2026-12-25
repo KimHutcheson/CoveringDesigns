@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2630","number":2630,"title":"Knot And Braid Theory","section":"Pure Mathematics","depth":4,"previous":"exotic-smooth-structures.html","next":"knot-invariants.html"});

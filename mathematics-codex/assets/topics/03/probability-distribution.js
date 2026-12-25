@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0833","number":833,"title":"Probability distribution","section":"Pure Mathematics","depth":6,"previous":"random-variable.html","next":"expected-value--random-variable.html"});

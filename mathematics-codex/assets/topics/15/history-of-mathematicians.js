@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3975","number":3975,"title":"History Of Mathematicians","section":"History And Education","depth":4,"previous":"mathematical-biography.html","next":"institutional-histories.html"});

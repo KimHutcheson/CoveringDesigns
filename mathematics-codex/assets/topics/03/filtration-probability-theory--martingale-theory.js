@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0928","number":928,"title":"Filtration (probability theory)","section":"Pure Mathematics","depth":5,"previous":"predictable-process.html","next":"local-martingale--martingale-theory.html"});

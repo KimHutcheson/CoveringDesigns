@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3106","number":3106,"title":"Computational complexity theory","section":"Pure Mathematics","depth":5,"previous":"computational-complexity--mathematical-logic.html","next":"complexity-class.html"});

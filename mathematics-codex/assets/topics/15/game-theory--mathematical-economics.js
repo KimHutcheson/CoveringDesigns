@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3944","number":3944,"title":"Game Theory","section":"Applied Mathematics","depth":4,"previous":"mathematical-economics.html","next":"mechanism-design--mathematical-economics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2837","number":2837,"title":"P Adic L Functions","section":"Pure Mathematics","depth":5,"previous":"local-galois-representations.html","next":"algebraic-and-local-class-field-theory.html"});

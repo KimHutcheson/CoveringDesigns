@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0125","number":125,"title":"Powerball independence","section":"Pure Mathematics","depth":9,"previous":"bonus-ball-dependence.html","next":"strike-permutations.html"});

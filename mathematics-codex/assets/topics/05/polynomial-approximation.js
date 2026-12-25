@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1498","number":1498,"title":"Polynomial approximation","section":"Pure Mathematics","depth":5,"previous":"weierstrass-approximation-theorem.html","next":"chebyshev-polynomial.html"});

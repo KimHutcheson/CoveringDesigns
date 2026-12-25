@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3607","number":3607,"title":"Numerical analysis","section":"Applied Mathematics","depth":4,"previous":"numerical-analysis.html","next":"numerical-stability.html"});

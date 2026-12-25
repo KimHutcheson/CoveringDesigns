@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3577","number":3577,"title":"Information and decision statistics","section":"Applied Mathematics","depth":4,"previous":"regression-discontinuity-design--econometrics.html","next":"akaike-information-criterion.html"});

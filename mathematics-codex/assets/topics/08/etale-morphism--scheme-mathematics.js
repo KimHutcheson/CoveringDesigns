@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2072","number":2072,"title":"Étale morphism","section":"Pure Mathematics","depth":6,"previous":"noetherian-scheme--scheme-mathematics.html","next":"divisor-algebraic-geometry.html"});

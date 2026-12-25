@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3277","number":3277,"title":"Mathematical Semantics","section":"Pure Mathematics","depth":5,"previous":"description-logics.html","next":"applied-mathematics.html"});

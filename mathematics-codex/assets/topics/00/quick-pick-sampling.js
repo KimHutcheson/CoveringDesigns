@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0137","number":137,"title":"Quick Pick sampling","section":"Pure Mathematics","depth":9,"previous":"common-random-numbers.html","next":"confidence-intervals.html"});

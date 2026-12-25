@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0982","number":982,"title":"Stochastic heat equation","section":"Pure Mathematics","depth":6,"previous":"stochastic-partial-differential-equation--stochastic-pdes.html","next":"stochastic-wave-equation--stochastic-partial-differential-equation.html"});

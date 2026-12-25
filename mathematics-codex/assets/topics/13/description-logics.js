@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3276","number":3276,"title":"Description Logics","section":"Pure Mathematics","depth":5,"previous":"finite-model-theory.html","next":"mathematical-semantics.html"});

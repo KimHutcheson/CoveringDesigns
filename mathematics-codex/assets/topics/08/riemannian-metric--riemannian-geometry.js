@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2028","number":2028,"title":"Riemannian metric","section":"Pure Mathematics","depth":5,"previous":"ricci-curvature--riemannian-manifold.html","next":"levi-civita-connection--riemannian-geometry.html"});

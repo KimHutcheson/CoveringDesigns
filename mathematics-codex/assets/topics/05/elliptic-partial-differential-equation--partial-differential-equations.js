@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1414","number":1414,"title":"Elliptic partial differential equation","section":"Pure Mathematics","depth":5,"previous":"weak-solution--partial-differential-equation.html","next":"laplace-s-equation--elliptic-partial-differential-equation.html"});

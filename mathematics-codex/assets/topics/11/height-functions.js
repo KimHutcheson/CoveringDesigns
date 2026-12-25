@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2770","number":2770,"title":"Height Functions","section":"Pure Mathematics","depth":5,"previous":"arithmetic-schemes.html","next":"elliptic-and-abelian-varieties.html"});

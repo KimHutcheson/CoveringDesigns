@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0175","number":175,"title":"Pick n from K","section":"Pure Mathematics","depth":7,"previous":"mathematical-foundations--lottery-mathematics.html","next":"sampling-without-replacement.html"});

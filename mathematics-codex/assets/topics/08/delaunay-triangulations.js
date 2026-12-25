@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2250","number":2250,"title":"Delaunay Triangulations","section":"Pure Mathematics","depth":5,"previous":"voronoi-diagrams.html","next":"geometric-algorithms.html"});

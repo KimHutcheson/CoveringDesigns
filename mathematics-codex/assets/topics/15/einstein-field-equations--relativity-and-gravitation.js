@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3829","number":3829,"title":"Einstein field equations","section":"Applied Mathematics","depth":4,"previous":"lorentz-transformation.html","next":"schwarzschild-metric--relativity-and-gravitation.html"});

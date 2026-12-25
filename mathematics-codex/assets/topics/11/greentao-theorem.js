@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2916","number":2916,"title":"Green–Tao theorem","section":"Pure Mathematics","depth":5,"previous":"szemeredi-s-theorem.html","next":"roth-s-theorem-on-arithmetic-progressions.html"});

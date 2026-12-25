@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2994","number":2994,"title":"Soundness theorem","section":"Pure Mathematics","depth":5,"previous":"semantics-logic.html","next":"godel-s-completeness-theorem--first-order-logic.html"});

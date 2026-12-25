@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0851","number":851,"title":"Gamma distribution","section":"Pure Mathematics","depth":5,"previous":"exponential-distribution.html","next":"beta-distribution.html"});

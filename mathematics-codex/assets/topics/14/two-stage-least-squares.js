@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3570","number":3570,"title":"Two-stage least squares","section":"Applied Mathematics","depth":5,"previous":"instrumental-variables-estimation--econometrics.html","next":"heteroskedasticity.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3156","number":3156,"title":"Cartesian closed category","section":"Pure Mathematics","depth":5,"previous":"subobject-classifier.html","next":"sheaf-mathematics--category-logic-and-toposes.html"});

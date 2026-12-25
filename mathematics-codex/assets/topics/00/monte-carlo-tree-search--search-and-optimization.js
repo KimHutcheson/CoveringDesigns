@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0248","number":248,"title":"Monte Carlo tree search","section":"Pure Mathematics","depth":8,"previous":"particle-swarm-optimization--search-and-optimization.html","next":"verification-and-certification.html"});

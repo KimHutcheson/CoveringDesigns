@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0848","number":848,"title":"Poisson distribution","section":"Pure Mathematics","depth":5,"previous":"binomial-distribution.html","next":"normal-distribution.html"});

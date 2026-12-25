@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1086","number":1086,"title":"Monte Carlo method","section":"Pure Mathematics","depth":5,"previous":"monte-carlo-and-simulation.html","next":"importance-sampling.html"});

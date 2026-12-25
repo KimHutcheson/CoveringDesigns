@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1382","number":1382,"title":"Floquet theory","section":"Pure Mathematics","depth":5,"previous":"stable-manifold-theorem.html","next":"initial-value-problems.html"});

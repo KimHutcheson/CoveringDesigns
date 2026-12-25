@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3341","number":3341,"title":"Bayesian model comparison","section":"Applied Mathematics","depth":6,"previous":"posterior-predictive-distribution.html","next":"prior-probability--bayesian-statistics.html"});

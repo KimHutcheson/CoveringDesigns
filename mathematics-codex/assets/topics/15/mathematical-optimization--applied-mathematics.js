@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3931","number":3931,"title":"Mathematical Optimization","section":"Applied Mathematics","depth":3,"previous":"social-choice-theory.html","next":"linear-programming--mathematical-optimization.html"});

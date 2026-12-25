@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0172","number":172,"title":"Lottery Science · Chapter 1","section":"Pure Mathematics","depth":6,"previous":"forty-number-global-designs.html","next":"merlin-mathematics-guide.html"});

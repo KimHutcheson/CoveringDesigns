@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3871","number":3871,"title":"Risk-neutral measure","section":"Applied Mathematics","depth":4,"previous":"stochastic-calculus--mathematical-finance.html","next":"monte-carlo-methods-in-finance.html"});

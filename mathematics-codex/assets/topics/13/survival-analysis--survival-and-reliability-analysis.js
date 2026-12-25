@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3487","number":3487,"title":"Survival analysis","section":"Applied Mathematics","depth":5,"previous":"survival-and-reliability-analysis.html","next":"survival-function.html"});

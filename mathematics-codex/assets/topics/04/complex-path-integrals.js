@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1169","number":1169,"title":"Complex path integrals","section":"Pure Mathematics","depth":5,"previous":"riemann-zeta-function.html","next":"matrix-integrals.html"});

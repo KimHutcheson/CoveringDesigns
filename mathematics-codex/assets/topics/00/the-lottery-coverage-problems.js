@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0194","number":194,"title":"The lottery coverage problems","section":"Pure Mathematics","depth":6,"previous":"exact-versus-at-least-matched-numbers.html","next":"lottery-coverage-theory.html"});

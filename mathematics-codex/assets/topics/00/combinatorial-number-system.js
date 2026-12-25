@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0183","number":183,"title":"Combinatorial number system","section":"Pure Mathematics","depth":7,"previous":"binomial-coefficients.html","next":"lexicographic-ranking.html"});

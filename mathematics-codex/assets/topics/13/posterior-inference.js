@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3352","number":3352,"title":"Posterior Inference","section":"Applied Mathematics","depth":5,"previous":"prior-distributions.html","next":"hierarchical-bayesian-models.html"});

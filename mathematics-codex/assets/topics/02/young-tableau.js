@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0703","number":703,"title":"Young tableau","section":"Pure Mathematics","depth":5,"previous":"algebraic-combinatorics--algebraic-combinatorics.html","next":"symmetric-function.html"});

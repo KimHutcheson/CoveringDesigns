@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2914","number":2914,"title":"Arithmetic combinatorics","section":"Pure Mathematics","depth":5,"previous":"arithmetic-combinatorics.html","next":"szemeredi-s-theorem.html"});

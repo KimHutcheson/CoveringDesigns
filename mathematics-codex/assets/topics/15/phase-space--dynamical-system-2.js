@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3755","number":3755,"title":"Phase space","section":"Applied Mathematics","depth":5,"previous":"dynamical-system--dynamical-systems.html","next":"orbit-dynamics--dynamical-system-2.html"});

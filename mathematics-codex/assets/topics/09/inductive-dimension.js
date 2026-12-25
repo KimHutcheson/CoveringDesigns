@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2357","number":2357,"title":"Inductive dimension","section":"Pure Mathematics","depth":5,"previous":"lebesgue-covering-dimension.html","next":"topological-dimension.html"});

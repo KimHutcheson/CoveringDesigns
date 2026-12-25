@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2897","number":2897,"title":"Fast Fourier transform","section":"Pure Mathematics","depth":5,"previous":"modular-exponentiation.html","next":"primality-testing.html"});

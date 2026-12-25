@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1459","number":1459,"title":"Shock wave","section":"Pure Mathematics","depth":5,"previous":"conservation-law--nonlinear-pdes.html","next":"viscosity-solution.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1417","number":1417,"title":"Maximum principle","section":"Pure Mathematics","depth":6,"previous":"poisson-s-equation--elliptic-partial-differential-equation.html","next":"elliptic-regularity--elliptic-partial-differential-equation.html"});

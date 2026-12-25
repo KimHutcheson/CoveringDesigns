@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2153","number":2153,"title":"Finite geometry","section":"Pure Mathematics","depth":5,"previous":"finite-geometry.html","next":"finite-projective-plane--finite-geometry.html"});

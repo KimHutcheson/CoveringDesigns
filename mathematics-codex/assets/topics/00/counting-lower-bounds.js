@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0073","number":73,"title":"Counting lower bounds","section":"Pure Mathematics","depth":9,"previous":"recursive-constructions.html","next":"greedy-upper-bounds.html"});

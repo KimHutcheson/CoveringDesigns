@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2935","number":2935,"title":"Arithmetic dynamics and special numbers","section":"Pure Mathematics","depth":4,"previous":"number-theoretic-transform.html","next":"arithmetic-dynamics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1575","number":1575,"title":"Nonlinear Operators","section":"Pure Mathematics","depth":5,"previous":"fixed-point-theorems.html","next":"global-inverse-theorems.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2140","number":2140,"title":"Supporting hyperplane","section":"Pure Mathematics","depth":5,"previous":"convex-hull--convex-geometry.html","next":"minkowski-sum.html"});

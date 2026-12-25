@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2385","number":2385,"title":"CW complex","section":"Pure Mathematics","depth":5,"previous":"exact-sequence--algebraic-topology.html","next":"covering-spaces.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1731","number":1731,"title":"Algebraic closure","section":"Pure Mathematics","depth":5,"previous":"finite-field.html","next":"minimal-polynomial-field-theory.html"});

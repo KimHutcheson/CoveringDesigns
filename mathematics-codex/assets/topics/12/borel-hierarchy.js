@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3048","number":3048,"title":"Borel hierarchy","section":"Pure Mathematics","depth":5,"previous":"descriptive-set-theory--mathematical-logic.html","next":"projective-hierarchy--descriptive-set-theory.html"});

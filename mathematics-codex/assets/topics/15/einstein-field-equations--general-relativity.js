@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3815","number":3815,"title":"Einstein field equations","section":"Applied Mathematics","depth":5,"previous":"general-relativity--relativity-and-gravitation.html","next":"metric-tensor--general-relativity-2.html"});

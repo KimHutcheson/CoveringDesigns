@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1387","number":1387,"title":"Dynamical System Connections","section":"Pure Mathematics","depth":5,"previous":"stability-of-solutions.html","next":"partial-differential-equations.html"});

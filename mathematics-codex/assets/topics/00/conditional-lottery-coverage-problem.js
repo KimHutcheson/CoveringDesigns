@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0208","number":208,"title":"Conditional lottery coverage problem","section":"Pure Mathematics","depth":8,"previous":"conditional-coverage-clcp.html","next":"qualification-probability.html"});

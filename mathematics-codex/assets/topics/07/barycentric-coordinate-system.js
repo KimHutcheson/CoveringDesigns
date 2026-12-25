@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1955","number":1955,"title":"Barycentric coordinate system","section":"Pure Mathematics","depth":5,"previous":"affine-combination.html","next":"parallel-projection.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1529","number":1529,"title":"Poincaré recurrence theorem","section":"Pure Mathematics","depth":5,"previous":"mixing-mathematics.html","next":"lyapunov-exponent.html"});

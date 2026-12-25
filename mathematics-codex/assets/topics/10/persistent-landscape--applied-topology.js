@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2578","number":2578,"title":"Persistent landscape","section":"Pure Mathematics","depth":5,"previous":"simplicial-complex.html","next":"barcode-topology--applied-topology.html"});

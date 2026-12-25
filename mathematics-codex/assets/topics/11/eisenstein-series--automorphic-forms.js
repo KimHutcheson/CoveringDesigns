@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2813","number":2813,"title":"Eisenstein series","section":"Pure Mathematics","depth":5,"previous":"hecke-algebra--automorphic-forms.html","next":"l-function--automorphic-forms.html"});

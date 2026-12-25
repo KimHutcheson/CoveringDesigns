@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1049","number":1049,"title":"Marchenko–Pastur distribution","section":"Pure Mathematics","depth":5,"previous":"gaussian-orthogonal-ensemble.html","next":"dyson-brownian-motion.html"});

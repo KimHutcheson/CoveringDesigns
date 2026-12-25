@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3259","number":3259,"title":"Formal Verification","section":"Pure Mathematics","depth":5,"previous":"logic-programming.html","next":"categorical-logic--mathematical-logic.html"});

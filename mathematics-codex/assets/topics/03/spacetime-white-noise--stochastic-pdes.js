@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0990","number":990,"title":"Space–time white noise","section":"Pure Mathematics","depth":5,"previous":"stochastic-wave-equation--stochastic-pdes.html","next":"kardarparisizhang-equation.html"});

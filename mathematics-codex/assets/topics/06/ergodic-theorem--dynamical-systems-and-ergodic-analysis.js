@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1526","number":1526,"title":"Ergodic theorem","section":"Pure Mathematics","depth":5,"previous":"ergodic-theory.html","next":"measure-preserving-dynamical-system.html"});

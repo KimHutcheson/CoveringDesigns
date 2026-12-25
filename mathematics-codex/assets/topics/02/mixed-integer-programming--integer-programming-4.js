@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0677","number":677,"title":"Mixed-integer programming","section":"Pure Mathematics","depth":7,"previous":"integer-programming--set-cover-problem-4.html","next":"branch-and-bound--integer-programming-5.html"});

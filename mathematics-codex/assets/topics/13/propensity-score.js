@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3429","number":3429,"title":"Propensity score","section":"Applied Mathematics","depth":6,"previous":"back-door-criterion.html","next":"potential-outcomes--causal-inference.html"});

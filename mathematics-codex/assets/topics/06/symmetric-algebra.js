@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1616","number":1616,"title":"Symmetric algebra","section":"Pure Mathematics","depth":5,"previous":"exterior-algebra--multilinear-algebra.html","next":"tensor-contraction.html"});

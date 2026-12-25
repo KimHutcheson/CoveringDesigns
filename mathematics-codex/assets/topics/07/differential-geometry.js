@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1972","number":1972,"title":"Differential geometry","section":"Pure Mathematics","depth":4,"previous":"pappus-s-hexagon-theorem.html","next":"differential-geometry--differential-geometry.html"});

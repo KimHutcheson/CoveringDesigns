@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1231","number":1231,"title":"Monotone convergence theorem","section":"Pure Mathematics","depth":7,"previous":"fatou-s-lemma.html","next":"tonelli-s-theorem.html"});

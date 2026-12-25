@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2370","number":2370,"title":"Fundamental group","section":"Pure Mathematics","depth":5,"previous":"homotopy-group--algebraic-topology.html","next":"covering-space.html"});

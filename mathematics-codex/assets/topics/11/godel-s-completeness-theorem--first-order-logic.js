@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2995","number":2995,"title":"Gödel's completeness theorem","section":"Pure Mathematics","depth":5,"previous":"soundness-theorem.html","next":"compactness-theorem.html"});

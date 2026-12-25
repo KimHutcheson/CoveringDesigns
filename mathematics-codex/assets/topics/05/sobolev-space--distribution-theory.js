@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1487","number":1487,"title":"Sobolev space","section":"Pure Mathematics","depth":5,"previous":"green-s-function.html","next":"weak-derivative--sobolev-space.html"});

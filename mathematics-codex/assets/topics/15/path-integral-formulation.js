@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3851","number":3851,"title":"Path integral formulation","section":"Applied Mathematics","depth":4,"previous":"operator-algebra--quantum-mathematics.html","next":"mathematical-biology.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2294","number":2294,"title":"Steiner Triple System","section":"Pure Mathematics","depth":7,"previous":"seven-points-and-lines.html","next":"incidence-axioms.html"});

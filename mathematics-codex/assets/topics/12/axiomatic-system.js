@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3215","number":3215,"title":"Axiomatic system","section":"Pure Mathematics","depth":5,"previous":"formal-system.html","next":"godel-s-incompleteness-theorems.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3655","number":3655,"title":"Floating-point arithmetic","section":"Applied Mathematics","depth":4,"previous":"numerical-simulation.html","next":"gpu-computing.html"});

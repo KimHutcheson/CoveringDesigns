@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0220","number":220,"title":"Ticket and wheel anatomy","section":"Pure Mathematics","depth":7,"previous":"wheel-design-and-construction.html","next":"full-and-reduced-systems--wheel-design-and-construction.html"});

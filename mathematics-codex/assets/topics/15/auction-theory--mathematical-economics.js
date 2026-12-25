@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3946","number":3946,"title":"Auction Theory","section":"Applied Mathematics","depth":4,"previous":"mechanism-design--mathematical-economics.html","next":"economic-dynamics.html"});

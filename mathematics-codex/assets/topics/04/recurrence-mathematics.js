@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1003","number":1003,"title":"Recurrence (mathematics)","section":"Pure Mathematics","depth":5,"previous":"first-passage-time.html","next":"random-walk-in-random-environment.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2411","number":2411,"title":"de Rham cohomology","section":"Pure Mathematics","depth":6,"previous":"sheaf-cohomology--cohomology-2.html","next":"cech-cohomology.html"});

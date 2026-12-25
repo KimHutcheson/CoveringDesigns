@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0062","number":62,"title":"Optimization objectives","section":"Pure Mathematics","depth":8,"previous":"complete-and-reduced-block-families.html","next":"minimize-ticket-count.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3507","number":3507,"title":"Conditional autoregressive model","section":"Applied Mathematics","depth":5,"previous":"variogram.html","next":"high-dimensional-statistics.html"});

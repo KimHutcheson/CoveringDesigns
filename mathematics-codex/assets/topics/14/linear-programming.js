@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3679","number":3679,"title":"Linear programming","section":"Applied Mathematics","depth":4,"previous":"nonlinear-programming.html","next":"quadratic-programming.html"});

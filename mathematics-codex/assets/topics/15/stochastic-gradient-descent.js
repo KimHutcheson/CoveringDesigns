@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3895","number":3895,"title":"Stochastic gradient descent","section":"Applied Mathematics","depth":5,"previous":"activation-function.html","next":"convolutional-neural-network.html"});

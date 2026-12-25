@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2655","number":2655,"title":"Greatest common divisor","section":"Pure Mathematics","depth":5,"previous":"wilson-s-theorem.html","next":"least-common-multiple.html"});

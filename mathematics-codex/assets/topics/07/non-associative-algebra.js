@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1857","number":1857,"title":"Non-associative algebra","section":"Pure Mathematics","depth":5,"previous":"nonassociative-algebra.html","next":"jordan-algebra.html"});

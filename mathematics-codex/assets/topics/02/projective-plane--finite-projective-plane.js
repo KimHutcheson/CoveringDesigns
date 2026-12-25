@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0571","number":571,"title":"Projective plane","section":"Pure Mathematics","depth":6,"previous":"incidence-structure--finite-projective-plane.html","next":"desarguesian-plane.html"});

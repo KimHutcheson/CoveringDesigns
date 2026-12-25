@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2455","number":2455,"title":"Geometrization conjecture","section":"Pure Mathematics","depth":5,"previous":"mapping-class-group--geometric-topology.html","next":"dehn-surgery--geometric-topology.html"});

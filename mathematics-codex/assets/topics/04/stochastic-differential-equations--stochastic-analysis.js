@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1123","number":1123,"title":"Stochastic Differential Equations","section":"Pure Mathematics","depth":5,"previous":"stochastic-integrals.html","next":"rough-path-theory.html"});

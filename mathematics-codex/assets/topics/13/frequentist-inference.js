@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3317","number":3317,"title":"Frequentist inference","section":"Applied Mathematics","depth":4,"previous":"outlier-analysis.html","next":"frequentist-inference--frequentist-inference.html"});

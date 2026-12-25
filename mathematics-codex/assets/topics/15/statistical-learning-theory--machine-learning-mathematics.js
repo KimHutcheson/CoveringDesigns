@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3890","number":3890,"title":"Statistical learning theory","section":"Applied Mathematics","depth":4,"previous":"machine-learning.html","next":"gradient-descent.html"});

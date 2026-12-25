@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0366","number":366,"title":"Exact cover","section":"Pure Mathematics","depth":5,"previous":"set-cover-problem--research-focus.html","next":"hitting-set--research-focus.html"});

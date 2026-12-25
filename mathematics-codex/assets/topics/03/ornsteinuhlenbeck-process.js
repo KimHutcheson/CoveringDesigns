@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0966","number":966,"title":"Ornstein–Uhlenbeck process","section":"Pure Mathematics","depth":5,"previous":"langevin-equation.html","next":"geometric-brownian-motion.html"});

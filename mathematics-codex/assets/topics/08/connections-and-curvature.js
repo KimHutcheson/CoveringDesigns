@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2003","number":2003,"title":"Connections And Curvature","section":"Pure Mathematics","depth":5,"previous":"tangent-and-cotangent-bundles.html","next":"gauss-curvature.html"});

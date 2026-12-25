@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3551","number":3551,"title":"Approximate Bayesian computation","section":"Applied Mathematics","depth":5,"previous":"expectationmaximization-algorithm.html","next":"variational-bayesian-methods.html"});

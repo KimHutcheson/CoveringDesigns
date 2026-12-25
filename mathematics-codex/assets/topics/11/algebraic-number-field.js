@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2764","number":2764,"title":"Algebraic number field","section":"Pure Mathematics","depth":5,"previous":"arithmetic-surface--arithmetic-geometry.html","next":"arakelov-theory--arithmetic-geometry.html"});

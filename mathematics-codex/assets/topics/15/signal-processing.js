@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3952","number":3952,"title":"Signal Processing","section":"Applied Mathematics","depth":4,"previous":"channel-coding--information-and-communication.html","next":"communication-networks.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3719","number":3719,"title":"Facility location problem","section":"Applied Mathematics","depth":4,"previous":"assignment-problem--operations-research.html","next":"vehicle-routing-problem.html"});

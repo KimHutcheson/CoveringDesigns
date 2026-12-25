@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2279","number":2279,"title":"Geometrization conjecture","section":"Pure Mathematics","depth":5,"previous":"hyperbolic-3-manifold.html","next":"heegaard-splitting.html"});

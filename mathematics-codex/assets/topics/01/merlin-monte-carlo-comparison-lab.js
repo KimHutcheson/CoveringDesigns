@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0297","number":297,"title":"MERLIN Monte Carlo comparison lab","section":"Pure Mathematics","depth":7,"previous":"software-and-interactive-laboratories.html","next":"interactive-coverage-laboratory.html"});

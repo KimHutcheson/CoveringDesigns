@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1160","number":1160,"title":"Research focus","section":"Pure Mathematics","depth":4,"previous":"full-research-paper.html","next":"fundamental-theorem-of-calculus.html"});

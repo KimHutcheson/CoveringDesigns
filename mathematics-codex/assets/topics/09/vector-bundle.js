@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2491","number":2491,"title":"Vector bundle","section":"Pure Mathematics","depth":5,"previous":"tangent-bundle--manifolds-and-bundles.html","next":"principal-bundle.html"});

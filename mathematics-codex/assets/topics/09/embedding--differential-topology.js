@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2436","number":2436,"title":"Embedding","section":"Pure Mathematics","depth":5,"previous":"immersion-mathematics--differential-topology.html","next":"surgery-theory.html"});

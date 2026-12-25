@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2996","number":2996,"title":"Compactness theorem","section":"Pure Mathematics","depth":5,"previous":"godel-s-completeness-theorem--first-order-logic.html","next":"lowenheimskolem-theorem.html"});

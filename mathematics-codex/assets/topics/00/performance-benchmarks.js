@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0150","number":150,"title":"Performance benchmarks","section":"Pure Mathematics","depth":9,"previous":"reproducible-seeds.html","next":"historical-draw-data.html"});

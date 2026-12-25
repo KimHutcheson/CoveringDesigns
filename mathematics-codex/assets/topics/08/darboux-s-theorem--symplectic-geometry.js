@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2056","number":2056,"title":"Darboux's theorem","section":"Pure Mathematics","depth":5,"previous":"hamiltonian-vector-field--symplectic-geometry.html","next":"moment-map--symplectic-geometry.html"});

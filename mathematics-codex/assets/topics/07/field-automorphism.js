@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1751","number":1751,"title":"Field automorphism","section":"Pure Mathematics","depth":5,"previous":"etale-fundamental-group.html","next":"kroneckerweber-theorem.html"});

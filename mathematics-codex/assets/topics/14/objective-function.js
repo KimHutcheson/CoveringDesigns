@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3665","number":3665,"title":"Objective function","section":"Applied Mathematics","depth":5,"previous":"mathematical-optimization.html","next":"feasible-region.html"});

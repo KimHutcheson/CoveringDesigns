@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3087","number":3087,"title":"Halting problem","section":"Pure Mathematics","depth":6,"previous":"universal-turing-machine.html","next":"turing-completeness.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2002","number":2002,"title":"Tangent And Cotangent Bundles","section":"Pure Mathematics","depth":5,"previous":"smooth-manifolds.html","next":"connections-and-curvature.html"});

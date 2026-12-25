@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1591","number":1591,"title":"Span (linear algebra)","section":"Pure Mathematics","depth":6,"previous":"linear-independence.html","next":"dual-space--vector-space.html"});

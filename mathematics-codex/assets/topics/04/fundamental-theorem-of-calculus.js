@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1161","number":1161,"title":"Fundamental theorem of calculus","section":"Pure Mathematics","depth":5,"previous":"research-focus--analysis.html","next":"liouvilles-theorem-on-elementary-antiderivatives.html"});

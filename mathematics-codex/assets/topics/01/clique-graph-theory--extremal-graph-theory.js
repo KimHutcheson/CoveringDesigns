@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0467","number":467,"title":"Clique (graph theory)","section":"Pure Mathematics","depth":5,"previous":"extremal-combinatorics--extremal-graph-theory.html","next":"forbidden-subgraph-problem.html"});

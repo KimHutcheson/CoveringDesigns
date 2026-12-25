@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1048","number":1048,"title":"Gaussian orthogonal ensemble","section":"Pure Mathematics","depth":5,"previous":"gaussian-unitary-ensemble.html","next":"marchenkopastur-distribution.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3179","number":3179,"title":"Superintuitionistic logic","section":"Pure Mathematics","depth":5,"previous":"free-logic.html","next":"intuitionistic-logic--nonclassical-logics.html"});

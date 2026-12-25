@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2563","number":2563,"title":"Applied topology","section":"Pure Mathematics","depth":4,"previous":"rotation-number.html","next":"applied-topology--applied-topology.html"});

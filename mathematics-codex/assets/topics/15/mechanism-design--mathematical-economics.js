@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3945","number":3945,"title":"Mechanism Design","section":"Applied Mathematics","depth":4,"previous":"game-theory--mathematical-economics.html","next":"auction-theory--mathematical-economics.html"});

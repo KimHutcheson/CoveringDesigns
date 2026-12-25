@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1095","number":1095,"title":"Rejection sampling","section":"Pure Mathematics","depth":5,"previous":"importance-sampling--monte-carlo-and-simulation.html","next":"quasi-monte-carlo-method--monte-carlo-and-simulation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3626","number":3626,"title":"Iterative method","section":"Applied Mathematics","depth":4,"previous":"cholesky-decomposition.html","next":"conjugate-gradient-method.html"});

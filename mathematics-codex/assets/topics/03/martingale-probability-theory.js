@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0914","number":914,"title":"Martingale (probability theory)","section":"Pure Mathematics","depth":5,"previous":"martingale-theory.html","next":"filtration-probability-theory.html"});

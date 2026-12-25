@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3181","number":3181,"title":"Modal Logic","section":"Pure Mathematics","depth":5,"previous":"intuitionistic-logic--nonclassical-logics.html","next":"temporal-logic--nonclassical-logics.html"});

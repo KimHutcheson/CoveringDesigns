@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2752","number":2752,"title":"Rational point","section":"Pure Mathematics","depth":5,"previous":"arithmetic-geometry--number-theory.html","next":"elliptic-curve--arithmetic-geometry.html"});

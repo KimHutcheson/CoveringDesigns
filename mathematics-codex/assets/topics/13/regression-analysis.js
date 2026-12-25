@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3356","number":3356,"title":"Regression analysis","section":"Applied Mathematics","depth":4,"previous":"bayesian-decision-theory.html","next":"regression-analysis--regression-analysis.html"});

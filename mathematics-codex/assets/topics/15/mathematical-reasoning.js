@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3993","number":3993,"title":"Mathematical Reasoning","section":"History And Education","depth":4,"previous":"mathematics-pedagogy.html","next":"proof-education.html"});

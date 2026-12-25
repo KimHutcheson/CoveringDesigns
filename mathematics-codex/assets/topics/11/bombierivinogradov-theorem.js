@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2856","number":2856,"title":"Bombieri–Vinogradov theorem","section":"Pure Mathematics","depth":5,"previous":"eratosthenes-sieve.html","next":"chen-s-theorem.html"});

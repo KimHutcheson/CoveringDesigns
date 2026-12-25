@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1903","number":1903,"title":"Todd–Coxeter algorithm","section":"Pure Mathematics","depth":5,"previous":"computational-group-theory.html","next":"computational-commutative-algebra.html"});

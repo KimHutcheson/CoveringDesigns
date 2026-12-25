@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1492","number":1492,"title":"Weak solution","section":"Pure Mathematics","depth":6,"previous":"sobolev-inequality--sobolev-space.html","next":"trace-operator--sobolev-space.html"});

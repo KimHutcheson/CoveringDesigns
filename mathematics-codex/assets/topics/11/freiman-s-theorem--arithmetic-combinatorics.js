@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2919","number":2919,"title":"Freiman's theorem","section":"Pure Mathematics","depth":5,"previous":"additive-energy.html","next":"balogszemeredigowers-theorem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3896","number":3896,"title":"Convolutional neural network","section":"Applied Mathematics","depth":5,"previous":"stochastic-gradient-descent.html","next":"transformer-deep-learning-architecture.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3140","number":3140,"title":"Constructive analysis","section":"Pure Mathematics","depth":5,"previous":"brouwer-s-fixed-point-theorem.html","next":"bishop-s-constructive-mathematics.html"});

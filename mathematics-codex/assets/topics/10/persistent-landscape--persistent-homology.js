@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2618","number":2618,"title":"Persistent landscape","section":"Pure Mathematics","depth":6,"previous":"persistence-diagram--persistent-homology.html","next":"homology-computation.html"});

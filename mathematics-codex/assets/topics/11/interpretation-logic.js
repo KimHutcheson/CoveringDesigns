@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2988","number":2988,"title":"Interpretation (logic)","section":"Pure Mathematics","depth":6,"previous":"logical-connective--first-order-logic.html","next":"godel-s-completeness-theorem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1253","number":1253,"title":"Henstock–Kurzweil integral","section":"Pure Mathematics","depth":5,"previous":"riemannstieltjes-integral.html","next":"bochner-integral.html"});

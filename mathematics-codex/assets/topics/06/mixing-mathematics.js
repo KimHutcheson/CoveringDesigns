@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1528","number":1528,"title":"Mixing (mathematics)","section":"Pure Mathematics","depth":5,"previous":"measure-preserving-dynamical-system.html","next":"poincare-recurrence-theorem.html"});

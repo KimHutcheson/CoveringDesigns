@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0019","number":19,"title":"Covering designs","section":"Pure Mathematics","depth":8,"previous":"full-and-reduced-systems.html","next":"if-x-then-y-guarantees.html"});

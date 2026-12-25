@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0958","number":958,"title":"Itô isometry","section":"Pure Mathematics","depth":5,"previous":"stochastic-differential-equation--stochastic-calculus.html","next":"girsanov-theorem--stochastic-calculus.html"});

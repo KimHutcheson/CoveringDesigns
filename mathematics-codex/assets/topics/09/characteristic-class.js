@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2494","number":2494,"title":"Characteristic class","section":"Pure Mathematics","depth":5,"previous":"fiber-bundle--manifolds-and-bundles.html","next":"stiefelwhitney-class.html"});

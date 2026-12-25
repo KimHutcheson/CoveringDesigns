@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0268","number":268,"title":"Reading winning claims","section":"Pure Mathematics","depth":8,"previous":"seven-number-ticket-anatomy--worked-examples.html","next":"probability-statistics-and-evaluation.html"});

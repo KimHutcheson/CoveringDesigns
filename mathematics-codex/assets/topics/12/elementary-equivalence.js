@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3015","number":3015,"title":"Elementary equivalence","section":"Pure Mathematics","depth":5,"previous":"structure-mathematical-logic.html","next":"elementary-embedding.html"});

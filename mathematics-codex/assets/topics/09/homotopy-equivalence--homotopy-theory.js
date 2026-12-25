@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2391","number":2391,"title":"Homotopy equivalence","section":"Pure Mathematics","depth":5,"previous":"homotopy-theory--homotopy-theory.html","next":"homotopy-category.html"});

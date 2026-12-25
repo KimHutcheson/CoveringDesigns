@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2053","number":2053,"title":"Floer homology","section":"Pure Mathematics","depth":6,"previous":"darboux-s-theorem.html","next":"symplectic-form--symplectic-geometry.html"});

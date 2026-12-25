@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2876","number":2876,"title":"Multiplicative number theory","section":"Pure Mathematics","depth":4,"previous":"additive-combinatorics--additive-number-theory.html","next":"multiplicative-function.html"});

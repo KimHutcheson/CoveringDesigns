@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0176","number":176,"title":"Sampling without replacement","section":"Pure Mathematics","depth":7,"previous":"pick-n-from-k--mathematical-foundations.html","next":"exact-match-probabilities--mathematical-foundations.html"});

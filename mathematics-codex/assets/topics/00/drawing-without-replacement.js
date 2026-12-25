@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0012","number":12,"title":"Drawing without replacement","section":"Pure Mathematics","depth":8,"previous":"pick-n-from-k.html","next":"exact-match-probabilities.html"});

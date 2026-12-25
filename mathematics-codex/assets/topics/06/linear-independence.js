@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1590","number":1590,"title":"Linear independence","section":"Pure Mathematics","depth":6,"previous":"dimension-vector-space.html","next":"span-linear-algebra.html"});

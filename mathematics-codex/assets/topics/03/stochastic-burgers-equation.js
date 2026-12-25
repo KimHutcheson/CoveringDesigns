@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0976","number":976,"title":"Stochastic Burgers' equation","section":"Pure Mathematics","depth":6,"previous":"stochastic-wave-equation.html","next":"spacetime-white-noise.html"});

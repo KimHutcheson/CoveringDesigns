@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2190","number":2190,"title":"Ovoid (projective geometry)","section":"Pure Mathematics","depth":5,"previous":"blocking-set--finite-geometry.html","next":"polar-space.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1908","number":1908,"title":"Monomial Orders","section":"Pure Mathematics","depth":6,"previous":"buchberger-algorithm.html","next":"symbolic-linear-algebra.html"});

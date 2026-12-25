@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3137","number":3137,"title":"Constructivism (philosophy of mathematics)","section":"Pure Mathematics","depth":5,"previous":"constructive-mathematics--mathematical-logic.html","next":"intuitionistic-logic.html"});

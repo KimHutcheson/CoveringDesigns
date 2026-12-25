@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1820","number":1820,"title":"Lie algebra representation","section":"Pure Mathematics","depth":5,"previous":"semisimple-lie-algebra.html","next":"bakercampbellhausdorff-formula.html"});

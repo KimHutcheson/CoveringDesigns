@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0789","number":789,"title":"Geometric Hypergraphs","section":"Pure Mathematics","depth":5,"previous":"polyhedral-combinatorics.html","next":"erdos-distance-problems.html"});

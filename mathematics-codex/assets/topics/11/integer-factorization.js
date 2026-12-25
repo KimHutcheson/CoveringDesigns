@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2888","number":2888,"title":"Integer factorization","section":"Pure Mathematics","depth":5,"previous":"computational-number-theory.html","next":"quadratic-sieve.html"});

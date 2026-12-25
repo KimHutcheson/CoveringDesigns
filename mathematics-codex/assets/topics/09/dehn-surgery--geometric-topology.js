@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2456","number":2456,"title":"Dehn surgery","section":"Pure Mathematics","depth":5,"previous":"geometrization-conjecture--geometric-topology.html","next":"heegaard-splitting--geometric-topology.html"});

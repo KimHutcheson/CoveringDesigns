@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3242","number":3242,"title":"Big five subsystems of second-order arithmetic","section":"Pure Mathematics","depth":5,"previous":"weak-konig-s-lemma.html","next":"logic-in-computer-science.html"});

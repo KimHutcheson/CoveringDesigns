@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2671","number":2671,"title":"Bertrand's postulate","section":"Pure Mathematics","depth":5,"previous":"dirichlet-s-theorem-on-arithmetic-progressions.html","next":"sophie-germain-prime--prime-number-theory.html"});

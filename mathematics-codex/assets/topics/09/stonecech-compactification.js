@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2349","number":2349,"title":"Stone–Čech compactification","section":"Pure Mathematics","depth":5,"previous":"tychonoff-theorem.html","next":"connectedness-and-dimension.html"});

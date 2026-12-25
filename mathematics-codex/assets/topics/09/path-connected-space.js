@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2352","number":2352,"title":"Path-connected space","section":"Pure Mathematics","depth":5,"previous":"connected-space.html","next":"locally-connected-space.html"});

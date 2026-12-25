@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2990","number":2990,"title":"Predicate (mathematical logic)","section":"Pure Mathematics","depth":5,"previous":"godel-s-completeness-theorem.html","next":"quantifier-logic.html"});

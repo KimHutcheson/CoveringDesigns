@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3995","number":3995,"title":"Misconceptions And Learning","section":"History And Education","depth":4,"previous":"proof-education.html","next":"mathematical-assessment.html"});

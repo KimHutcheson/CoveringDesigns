@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0778","number":778,"title":"Lottery Wheels","section":"Pure Mathematics","depth":5,"previous":"latin-squares-and-orthogonal-arrays.html","next":"match-guarantees.html"});

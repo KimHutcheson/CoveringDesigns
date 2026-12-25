@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1916","number":1916,"title":"Injective Modules","section":"Pure Mathematics","depth":6,"previous":"free-and-projective-modules.html","next":"noncommutative-rings.html"});

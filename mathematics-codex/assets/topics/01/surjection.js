@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0404","number":404,"title":"Surjection","section":"Pure Mathematics","depth":6,"previous":"binomial-coefficient--twelvefold-way.html","next":"counting-principles.html"});

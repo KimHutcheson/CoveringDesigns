@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0584","number":584,"title":"Matroid duality","section":"Pure Mathematics","depth":7,"previous":"basis-matroid--matroid.html","next":"matroid-intersection--matroid.html"});

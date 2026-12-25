@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3089","number":3089,"title":"Computability theory","section":"Pure Mathematics","depth":6,"previous":"turing-completeness.html","next":"churchturing-thesis.html"});

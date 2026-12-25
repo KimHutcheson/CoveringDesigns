@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2418","number":2418,"title":"Cohomology operation","section":"Pure Mathematics","depth":5,"previous":"extraordinary-cohomology-theory.html","next":"cup-product--cohomology-theories.html"});

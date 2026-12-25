@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3657","number":3657,"title":"Scientific visualization","section":"Applied Mathematics","depth":4,"previous":"gpu-computing.html","next":"computational-mathematics.html"});

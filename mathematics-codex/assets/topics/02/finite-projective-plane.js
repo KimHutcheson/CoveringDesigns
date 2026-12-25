@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0555","number":555,"title":"Finite projective plane","section":"Pure Mathematics","depth":5,"previous":"incidence-structure.html","next":"fano-plane--finite-projective-plane.html"});

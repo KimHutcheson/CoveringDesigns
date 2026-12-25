@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2070","number":2070,"title":"Fiber product of schemes","section":"Pure Mathematics","depth":6,"previous":"structure-sheaf--scheme-mathematics.html","next":"noetherian-scheme--scheme-mathematics.html"});

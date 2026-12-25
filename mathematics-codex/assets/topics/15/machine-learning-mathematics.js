@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3888","number":3888,"title":"Machine learning mathematics","section":"Applied Mathematics","depth":3,"previous":"data-compression.html","next":"machine-learning.html"});

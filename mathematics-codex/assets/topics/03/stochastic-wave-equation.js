@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0975","number":975,"title":"Stochastic wave equation","section":"Pure Mathematics","depth":6,"previous":"stochastic-heat-equation.html","next":"stochastic-burgers-equation.html"});

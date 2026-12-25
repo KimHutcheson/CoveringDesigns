@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0351","number":351,"title":"Difference set","section":"Pure Mathematics","depth":5,"previous":"resolvable-design--combinatorial-design.html","next":"orthogonal-array--combinatorial-design.html"});

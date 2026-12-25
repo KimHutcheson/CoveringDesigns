@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3667","number":3667,"title":"Constraint (mathematics)","section":"Applied Mathematics","depth":5,"previous":"feasible-region.html","next":"lagrange-multiplier--mathematical-optimization.html"});

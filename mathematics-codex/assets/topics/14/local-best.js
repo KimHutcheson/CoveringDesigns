@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3708","number":3708,"title":"Local best","section":"Applied Mathematics","depth":5,"previous":"global-best.html","next":"tabu-search--combinatorial-and-heuristic-optimization.html"});

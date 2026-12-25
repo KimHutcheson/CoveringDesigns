@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0216","number":216,"title":"Comparing guarantees","section":"Pure Mathematics","depth":7,"previous":"optimal-pool-size.html","next":"wheels-versus-quick-picks.html"});

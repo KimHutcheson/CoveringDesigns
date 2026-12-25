@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1081","number":1081,"title":"Shannon's source coding theorem","section":"Pure Mathematics","depth":5,"previous":"relative-entropy.html","next":"maximum-entropy-principle.html"});

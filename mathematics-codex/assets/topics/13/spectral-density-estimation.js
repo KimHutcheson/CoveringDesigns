@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3416","number":3416,"title":"Spectral density estimation","section":"Applied Mathematics","depth":5,"previous":"cointegration.html","next":"autoregressive-models.html"});

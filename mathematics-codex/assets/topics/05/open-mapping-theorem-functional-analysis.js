@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1268","number":1268,"title":"Open mapping theorem (functional analysis)","section":"Pure Mathematics","depth":5,"previous":"hahnbanach-theorem.html","next":"uniform-boundedness-principle.html"});

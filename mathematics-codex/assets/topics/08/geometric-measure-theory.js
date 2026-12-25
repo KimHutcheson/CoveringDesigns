@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2225","number":2225,"title":"Geometric measure theory","section":"Pure Mathematics","depth":5,"previous":"valuation-geometry.html","next":"geometric-measure-theory--geometry.html"});

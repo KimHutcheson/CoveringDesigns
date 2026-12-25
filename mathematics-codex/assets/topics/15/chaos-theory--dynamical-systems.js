@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3762","number":3762,"title":"Chaos theory","section":"Applied Mathematics","depth":4,"previous":"nonlinear-system.html","next":"bifurcation-theory--dynamical-systems-2.html"});

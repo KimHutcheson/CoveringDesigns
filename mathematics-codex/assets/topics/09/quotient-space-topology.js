@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2331","number":2331,"title":"Quotient space (topology)","section":"Pure Mathematics","depth":5,"previous":"product-topology.html","next":"open-and-closed-sets.html"});

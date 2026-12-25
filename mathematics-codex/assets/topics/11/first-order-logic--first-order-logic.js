@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2983","number":2983,"title":"First-order logic","section":"Pure Mathematics","depth":5,"previous":"first-order-logic.html","next":"predicate-mathematical-logic.html"});

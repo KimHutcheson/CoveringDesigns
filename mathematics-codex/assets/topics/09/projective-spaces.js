@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2288","number":2288,"title":"Projective Spaces","section":"Pure Mathematics","depth":5,"previous":"affine-spaces.html","next":"homogeneous-coordinates--affine-and-projective-geometry.html"});

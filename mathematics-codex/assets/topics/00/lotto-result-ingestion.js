@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0153","number":153,"title":"Lotto result ingestion","section":"Pure Mathematics","depth":8,"previous":"sql-server-draw-database.html","next":"number-frequency-distribution.html"});

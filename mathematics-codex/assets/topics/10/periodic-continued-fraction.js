@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2739","number":2739,"title":"Periodic continued fraction","section":"Pure Mathematics","depth":6,"previous":"generalized-continued-fraction.html","next":"convergents.html"});

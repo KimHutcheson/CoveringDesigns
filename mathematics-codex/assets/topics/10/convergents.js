@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2740","number":2740,"title":"Convergents","section":"Pure Mathematics","depth":6,"previous":"periodic-continued-fraction.html","next":"diophantine-approximation--continued-fraction.html"});

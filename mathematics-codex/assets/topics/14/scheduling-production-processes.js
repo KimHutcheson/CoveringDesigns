@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3723","number":3723,"title":"Scheduling (production processes)","section":"Applied Mathematics","depth":4,"previous":"queueing-theory--operations-research.html","next":"network-flow-problem.html"});

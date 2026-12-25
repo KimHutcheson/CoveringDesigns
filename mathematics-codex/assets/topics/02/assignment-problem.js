@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0687","number":687,"title":"Assignment problem","section":"Pure Mathematics","depth":5,"previous":"maximum-cut.html","next":"branch-and-bound--combinatorial-optimization.html"});

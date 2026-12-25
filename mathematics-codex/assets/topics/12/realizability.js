@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3142","number":3142,"title":"Realizability","section":"Pure Mathematics","depth":5,"previous":"bishop-s-constructive-mathematics.html","next":"heyting-arithmetic.html"});

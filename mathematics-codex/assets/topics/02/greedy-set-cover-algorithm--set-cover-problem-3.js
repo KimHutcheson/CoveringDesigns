@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0672","number":672,"title":"Greedy set cover algorithm","section":"Pure Mathematics","depth":6,"previous":"set-cover-problem--combinatorial-optimization.html","next":"approximation-algorithm--set-cover-problem-3.html"});

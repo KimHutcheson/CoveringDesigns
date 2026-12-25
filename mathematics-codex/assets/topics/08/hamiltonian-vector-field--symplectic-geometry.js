@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2055","number":2055,"title":"Hamiltonian vector field","section":"Pure Mathematics","depth":5,"previous":"symplectic-form--symplectic-geometry.html","next":"darboux-s-theorem--symplectic-geometry.html"});

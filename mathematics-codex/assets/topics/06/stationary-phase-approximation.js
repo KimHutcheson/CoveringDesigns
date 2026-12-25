@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1544","number":1544,"title":"Stationary phase approximation","section":"Pure Mathematics","depth":5,"previous":"wkb-approximation.html","next":"measure-and-integration.html"});

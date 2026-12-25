@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1436","number":1436,"title":"Wave equation","section":"Pure Mathematics","depth":5,"previous":"heat-equation--partial-differential-equations.html","next":"laplace-s-equation--partial-differential-equations.html"});

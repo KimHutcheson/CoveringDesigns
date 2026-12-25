@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1383","number":1383,"title":"Initial Value Problems","section":"Pure Mathematics","depth":5,"previous":"floquet-theory.html","next":"boundary-value-problems.html"});

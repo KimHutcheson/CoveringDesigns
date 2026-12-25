@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1971","number":1971,"title":"Pappus's hexagon theorem","section":"Pure Mathematics","depth":5,"previous":"pascal-s-theorem.html","next":"differential-geometry.html"});

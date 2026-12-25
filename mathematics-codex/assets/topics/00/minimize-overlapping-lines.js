@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0066","number":66,"title":"Minimize overlapping lines","section":"Pure Mathematics","depth":9,"previous":"balance-number-frequencies.html","next":"multiobjective-optimization.html"});

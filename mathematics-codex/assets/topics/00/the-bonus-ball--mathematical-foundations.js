@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0178","number":178,"title":"The Bonus Ball","section":"Pure Mathematics","depth":7,"previous":"exact-match-probabilities--mathematical-foundations.html","next":"separate-and-ordered-draws--mathematical-foundations.html"});

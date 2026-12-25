@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0070","number":70,"title":"Covering number C(v,k,t)","section":"Pure Mathematics","depth":9,"previous":"classical-covering-designs.html","next":"schonheim-bound.html"});

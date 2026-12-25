@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0162","number":162,"title":"Lottery systems and examples","section":"Pure Mathematics","depth":7,"previous":"binary-sequence-raster-plots--historical-draw-data.html","next":"pick-6-from-40.html"});

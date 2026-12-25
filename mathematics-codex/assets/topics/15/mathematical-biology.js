@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3852","number":3852,"title":"Mathematical biology","section":"Applied Mathematics","depth":3,"previous":"path-integral-formulation.html","next":"mathematical-biology--mathematical-biology.html"});

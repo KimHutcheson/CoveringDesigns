@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0177","number":177,"title":"Exact match probabilities","section":"Pure Mathematics","depth":7,"previous":"sampling-without-replacement.html","next":"the-bonus-ball--mathematical-foundations.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2539","number":2539,"title":"Quotient Topology","section":"Pure Mathematics","depth":5,"previous":"product-topology--point-set-topology.html","next":"metrizability.html"});

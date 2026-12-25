@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1476","number":1476,"title":"Minimal surface","section":"Pure Mathematics","depth":5,"previous":"isoperimetric-problem.html","next":"variational-inequality.html"});

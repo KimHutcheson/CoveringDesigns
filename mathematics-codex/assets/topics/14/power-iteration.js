@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3630","number":3630,"title":"Power iteration","section":"Applied Mathematics","depth":4,"previous":"lanczos-algorithm.html","next":"singular-value-decomposition--numerical-linear-algebra.html"});

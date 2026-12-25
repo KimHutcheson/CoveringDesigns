@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2822","number":2822,"title":"Eisenstein series","section":"Pure Mathematics","depth":6,"previous":"modular-curve--modular-form.html","next":"l-function--modular-form-2.html"});

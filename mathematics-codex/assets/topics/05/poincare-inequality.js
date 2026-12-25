@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1443","number":1443,"title":"Poincaré inequality","section":"Pure Mathematics","depth":6,"previous":"sobolev-embedding-theorem.html","next":"sobolev-inequality.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2588","number":2588,"title":"Generalized cohomology theory","section":"Pure Mathematics","depth":5,"previous":"spectrum-algebraic-topology.html","next":"brown-representability-theorem.html"});

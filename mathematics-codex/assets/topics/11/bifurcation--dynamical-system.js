@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2942","number":2942,"title":"Bifurcation","section":"Pure Mathematics","depth":6,"previous":"limit-cycle--dynamical-system.html","next":"strange-attractor--dynamical-system.html"});

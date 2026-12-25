@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1514","number":1514,"title":"Poisson kernel","section":"Pure Mathematics","depth":5,"previous":"maximum-principle--potential-theory.html","next":"newtonian-potential.html"});

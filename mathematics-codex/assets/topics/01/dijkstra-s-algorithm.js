@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0473","number":473,"title":"Dijkstra's algorithm","section":"Pure Mathematics","depth":5,"previous":"depth-first-search--algorithmic-graph-theory.html","next":"minimum-spanning-tree.html"});

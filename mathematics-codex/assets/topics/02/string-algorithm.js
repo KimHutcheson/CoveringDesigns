@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0738","number":738,"title":"String algorithm","section":"Pure Mathematics","depth":5,"previous":"word-equation.html","next":"discrete-probability-and-random-structures.html"});

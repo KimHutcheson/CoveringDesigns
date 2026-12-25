@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2735","number":2735,"title":"Diophantine approximation","section":"Pure Mathematics","depth":5,"previous":"diophantine-approximation--number-theory.html","next":"continued-fraction.html"});

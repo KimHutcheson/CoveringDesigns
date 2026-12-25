@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3342","number":3342,"title":"Prior probability","section":"Applied Mathematics","depth":5,"previous":"bayesian-model-comparison.html","next":"posterior-probability--bayesian-statistics.html"});

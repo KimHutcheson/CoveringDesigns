@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1028","number":1028,"title":"Chernoff bound","section":"Pure Mathematics","depth":5,"previous":"concentration-inequality--large-deviations.html","next":"entropy-method--large-deviations.html"});

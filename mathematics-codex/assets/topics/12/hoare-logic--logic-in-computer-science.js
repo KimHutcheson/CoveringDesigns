@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3245","number":3245,"title":"Hoare logic","section":"Pure Mathematics","depth":5,"previous":"logic-in-computer-science--logic-in-computer-science.html","next":"separation-logic.html"});

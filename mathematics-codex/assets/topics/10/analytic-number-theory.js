@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2682","number":2682,"title":"Analytic number theory","section":"Pure Mathematics","depth":4,"previous":"primes-in-progressions.html","next":"riemann-zeta-function--analytic-number-theory.html"});

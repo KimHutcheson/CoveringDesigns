@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3793","number":3793,"title":"Quantum Mathematics","section":"Applied Mathematics","depth":4,"previous":"quantum-field-theory.html","next":"relativity-and-gravitation.html"});

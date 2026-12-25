@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3592","number":3592,"title":"Likelihood Methods","section":"Applied Mathematics","depth":5,"previous":"confidence-intervals--statistical-inference.html","next":"asymptotic-statistics.html"});

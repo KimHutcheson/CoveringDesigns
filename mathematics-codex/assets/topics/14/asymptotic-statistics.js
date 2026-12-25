@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3593","number":3593,"title":"Asymptotic Statistics","section":"Applied Mathematics","depth":5,"previous":"likelihood-methods.html","next":"regression-and-modeling.html"});

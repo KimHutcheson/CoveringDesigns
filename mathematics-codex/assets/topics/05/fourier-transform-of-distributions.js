@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1494","number":1494,"title":"Fourier transform of distributions","section":"Pure Mathematics","depth":5,"previous":"trace-operator--sobolev-space.html","next":"approximation-theory.html"});

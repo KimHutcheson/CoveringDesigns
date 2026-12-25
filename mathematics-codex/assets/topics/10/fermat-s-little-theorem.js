@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2660","number":2660,"title":"Fermat's little theorem","section":"Pure Mathematics","depth":5,"previous":"euler-s-totient-function.html","next":"quadratic-residue.html"});

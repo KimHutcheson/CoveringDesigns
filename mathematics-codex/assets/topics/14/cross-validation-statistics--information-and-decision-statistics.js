@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3586","number":3586,"title":"Cross-validation (statistics)","section":"Applied Mathematics","depth":5,"previous":"model-selection.html","next":"information-geometry--information-and-decision-statistics.html"});

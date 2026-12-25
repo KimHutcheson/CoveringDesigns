@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2887","number":2887,"title":"Computational number theory","section":"Pure Mathematics","depth":4,"previous":"liouville-function.html","next":"integer-factorization.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0832","number":832,"title":"Random variable","section":"Pure Mathematics","depth":5,"previous":"bayes-theorem--probability-foundations.html","next":"probability-distribution.html"});

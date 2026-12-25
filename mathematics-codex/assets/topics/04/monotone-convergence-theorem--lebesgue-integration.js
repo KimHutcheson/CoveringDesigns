@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1236","number":1236,"title":"Monotone convergence theorem","section":"Pure Mathematics","depth":6,"previous":"dominated-convergence-theorem.html","next":"fubini-s-theorem.html"});

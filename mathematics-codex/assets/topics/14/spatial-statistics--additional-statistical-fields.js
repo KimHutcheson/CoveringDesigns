@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3602","number":3602,"title":"Spatial Statistics","section":"Applied Mathematics","depth":5,"previous":"survival-analysis--additional-statistical-fields.html","next":"functional-data-analysis.html"});

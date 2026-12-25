@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0972","number":972,"title":"Backward stochastic differential equation","section":"Pure Mathematics","depth":5,"previous":"weak-solution.html","next":"stochastic-partial-differential-equation.html"});

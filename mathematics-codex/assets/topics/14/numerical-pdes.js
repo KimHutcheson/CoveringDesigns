@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3632","number":3632,"title":"Numerical PDEs","section":"Applied Mathematics","depth":3,"previous":"singular-value-decomposition--numerical-linear-algebra.html","next":"numerical-partial-differential-equations.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3591","number":3591,"title":"Confidence Intervals","section":"Applied Mathematics","depth":5,"previous":"hypothesis-testing--statistical-inference.html","next":"likelihood-methods.html"});

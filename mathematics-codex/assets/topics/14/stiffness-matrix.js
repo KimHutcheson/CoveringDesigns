@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3639","number":3639,"title":"Stiffness matrix","section":"Applied Mathematics","depth":5,"previous":"shape-function.html","next":"adaptive-finite-element-method.html"});

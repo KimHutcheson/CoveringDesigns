@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1303","number":1303,"title":"Cauchy's integral theorem","section":"Pure Mathematics","depth":5,"previous":"open-mapping-theorem-complex-analysis.html","next":"cauchy-s-integral-formula.html"});

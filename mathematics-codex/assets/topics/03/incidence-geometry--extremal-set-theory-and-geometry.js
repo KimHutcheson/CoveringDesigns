@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0759","number":759,"title":"Incidence geometry","section":"Pure Mathematics","depth":5,"previous":"geometric-transversal.html","next":"unit-distance-problem.html"});

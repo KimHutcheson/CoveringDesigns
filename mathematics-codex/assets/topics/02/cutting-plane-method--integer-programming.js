@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0526","number":526,"title":"Cutting-plane method","section":"Pure Mathematics","depth":8,"previous":"branch-and-bound--integer-programming-2.html","next":"branch-and-cut--integer-programming.html"});

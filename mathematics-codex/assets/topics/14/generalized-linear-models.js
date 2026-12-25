@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3596","number":3596,"title":"Generalized Linear Models","section":"Applied Mathematics","depth":5,"previous":"linear-regression--regression-and-modeling.html","next":"nonlinear-regression--regression-and-modeling.html"});

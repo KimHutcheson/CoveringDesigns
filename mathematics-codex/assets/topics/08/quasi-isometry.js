@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2212","number":2212,"title":"Quasi-isometry","section":"Pure Mathematics","depth":5,"previous":"geometric-group-theory.html","next":"isoperimetric-inequality.html"});

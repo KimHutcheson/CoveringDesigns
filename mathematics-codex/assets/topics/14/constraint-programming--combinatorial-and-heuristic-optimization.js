@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3712","number":3712,"title":"Constraint programming","section":"Applied Mathematics","depth":4,"previous":"branch-and-bound--combinatorial-and-heuristic-optimization.html","next":"ant-colony-optimization-algorithms.html"});

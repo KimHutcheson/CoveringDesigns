@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2883","number":2883,"title":"Arithmetic function","section":"Pure Mathematics","depth":5,"previous":"euler-s-totient-function--multiplicative-number-theory.html","next":"dirichlet-series--multiplicative-number-theory.html"});

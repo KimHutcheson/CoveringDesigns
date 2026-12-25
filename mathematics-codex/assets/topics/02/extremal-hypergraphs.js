@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0509","number":509,"title":"Extremal Hypergraphs","section":"Pure Mathematics","depth":5,"previous":"uniform-hypergraphs.html","next":"intersection-theorems.html"});

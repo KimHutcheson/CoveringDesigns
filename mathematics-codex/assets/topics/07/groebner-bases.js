@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1906","number":1906,"title":"Groebner Bases","section":"Pure Mathematics","depth":5,"previous":"computer-algebra-systems.html","next":"buchberger-algorithm.html"});

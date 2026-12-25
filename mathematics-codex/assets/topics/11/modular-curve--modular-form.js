@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2821","number":2821,"title":"Modular curve","section":"Pure Mathematics","depth":6,"previous":"q-expansion--modular-form.html","next":"eisenstein-series--modular-form.html"});

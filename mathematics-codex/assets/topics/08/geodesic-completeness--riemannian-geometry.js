@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2039","number":2039,"title":"Geodesic completeness","section":"Pure Mathematics","depth":5,"previous":"scalar-curvature--riemannian-geometry.html","next":"hopfrinow-theorem--riemannian-geometry.html"});

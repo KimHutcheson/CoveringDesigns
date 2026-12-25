@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2097","number":2097,"title":"Arakelov theory","section":"Pure Mathematics","depth":5,"previous":"height-function.html","next":"mordellweil-theorem--arithmetic-geometry.html"});

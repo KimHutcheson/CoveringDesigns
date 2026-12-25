@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0187","number":187,"title":"NZ Lotto sample spaces","section":"Pure Mathematics","depth":7,"previous":"inclusion-exclusion-principle.html","next":"main-draw-six-from-forty.html"});

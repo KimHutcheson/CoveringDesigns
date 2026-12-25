@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2609","number":2609,"title":"Simplicial complex","section":"Pure Mathematics","depth":5,"previous":"computational-topology--computational-topology.html","next":"alpha-complex.html"});

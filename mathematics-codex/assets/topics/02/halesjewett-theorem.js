@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0636","number":636,"title":"Hales–Jewett theorem","section":"Pure Mathematics","depth":5,"previous":"van-der-waerden-s-theorem.html","next":"rado-s-theorem.html"});

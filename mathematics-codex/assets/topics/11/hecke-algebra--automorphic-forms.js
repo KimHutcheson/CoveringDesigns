@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2812","number":2812,"title":"Hecke algebra","section":"Pure Mathematics","depth":5,"previous":"adelic-algebraic-group.html","next":"eisenstein-series--automorphic-forms.html"});

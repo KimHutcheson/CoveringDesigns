@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3856","number":3856,"title":"Epidemiological model","section":"Applied Mathematics","depth":4,"previous":"lotkavolterra-equations.html","next":"compartmental-models-in-epidemiology.html"});

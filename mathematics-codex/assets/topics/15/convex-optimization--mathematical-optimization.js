@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3935","number":3935,"title":"Convex Optimization","section":"Applied Mathematics","depth":4,"previous":"nonlinear-optimization.html","next":"global-optimization--mathematical-optimization.html"});

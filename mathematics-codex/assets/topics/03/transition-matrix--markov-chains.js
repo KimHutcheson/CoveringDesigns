@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0904","number":904,"title":"Transition matrix","section":"Pure Mathematics","depth":5,"previous":"detailed-balance.html","next":"stationary-distribution--markov-chains.html"});

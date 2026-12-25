@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3384","number":3384,"title":"Rank Tests","section":"Applied Mathematics","depth":5,"previous":"empirical-distribution-function.html","next":"smoothing-splines.html"});

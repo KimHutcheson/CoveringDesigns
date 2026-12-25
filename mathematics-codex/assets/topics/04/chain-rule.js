@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1192","number":1192,"title":"Chain rule","section":"Pure Mathematics","depth":5,"previous":"fundamental-theorem-of-calculus--calculus.html","next":"taylor-s-theorem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0005","number":5,"title":"Lottery Mathematics","section":"Pure Mathematics","depth":5,"previous":"combinatorial-design.html","next":"merlin-help-and-documentation.html"});

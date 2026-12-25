@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3320","number":3320,"title":"Hypothesis testing","section":"Applied Mathematics","depth":5,"previous":"maximum-likelihood-estimation.html","next":"null-hypothesis.html"});

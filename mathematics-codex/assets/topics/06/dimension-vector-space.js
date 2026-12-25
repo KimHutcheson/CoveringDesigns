@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1589","number":1589,"title":"Dimension (vector space)","section":"Pure Mathematics","depth":6,"previous":"basis-linear-algebra.html","next":"linear-independence.html"});

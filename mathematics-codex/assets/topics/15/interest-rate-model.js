@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3876","number":3876,"title":"Interest rate model","section":"Applied Mathematics","depth":4,"previous":"financial-mathematics.html","next":"information-theory-and-communications.html"});

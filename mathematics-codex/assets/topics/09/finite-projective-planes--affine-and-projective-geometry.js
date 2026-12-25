@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2291","number":2291,"title":"Finite Projective Planes","section":"Pure Mathematics","depth":5,"previous":"projective-transformations.html","next":"fano-plane--finite-projective-planes.html"});

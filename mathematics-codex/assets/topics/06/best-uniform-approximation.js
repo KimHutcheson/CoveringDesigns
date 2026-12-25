@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1503","number":1503,"title":"Best uniform approximation","section":"Pure Mathematics","depth":5,"previous":"interpolation.html","next":"orthogonal-polynomial.html"});

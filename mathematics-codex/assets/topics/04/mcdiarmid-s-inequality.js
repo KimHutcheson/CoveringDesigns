@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1035","number":1035,"title":"McDiarmid's inequality","section":"Pure Mathematics","depth":5,"previous":"bernstein-inequality.html","next":"chernoff-bound--concentration-of-measure.html"});

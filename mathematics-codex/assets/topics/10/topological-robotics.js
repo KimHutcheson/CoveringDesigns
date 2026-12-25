@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2581","number":2581,"title":"Topological Robotics","section":"Pure Mathematics","depth":5,"previous":"reconstruction-of-shapes.html","next":"configuration-spaces.html"});

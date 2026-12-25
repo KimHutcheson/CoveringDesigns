@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2435","number":2435,"title":"Immersion (mathematics)","section":"Pure Mathematics","depth":5,"previous":"isotopy.html","next":"embedding--differential-topology.html"});

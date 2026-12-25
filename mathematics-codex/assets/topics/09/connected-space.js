@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2351","number":2351,"title":"Connected space","section":"Pure Mathematics","depth":5,"previous":"connectedness-and-dimension.html","next":"path-connected-space.html"});

@@ -1,17 +1,19 @@
-STRUCTURAL AND INTERACTION TEST RESULTS
+MATHEMATICS CODEX PROFESSIONAL — VERIFICATION
+
 PASS: 4,010 physical HTML files, including index.html.
-PASS: 4,009 topic records and unique physical page paths match the manifest.
-PASS: 473 expandable branch nodes, maximum depth 9.
-PASS: 87,459 local HTML link and script references resolve; no missing local files.
-PASS: JavaScript syntax checks (navigation.js and fano.js).
-PASS: Navigation controls executed in a simulated DOM: expand all, collapse all,
-      search, active page highlighting and locate.
-PASS: All 21 pairs of Fano points determine exactly one of the seven lines;
-      diagram line selection and reset logic tested in a simulated DOM.
+PASS: 4,009 unique manifest topic records, physical page filenames and node IDs.
+PASS: 4,009 corresponding CSS files and 4,009 corresponding JS files.
+PASS: All 87,452 static local link and script references resolve.
+PASS: JavaScript syntax checks of both tree navigation scripts.
+PASS: Simulated DOM tests of all 4,005 forest nodes plus four root/section links:
+      expand all, collapse all, search, search reset, depth selection, branch
+      toggles, and individual node toggles.
+PASS: Original topic content and tree data retained.
 
 LIMITATIONS
-The full-resolution image was not available; exact transcription is not verified.
-The available Chromium executable was incomplete. Full graphical browser
-rendering and mobile interaction were not verified in a live browser.
-External link availability and the mathematical claims in inherited editorial
-articles were not independently audited.
+The screenshot is only 205 × 2,048 pixels. The taxonomy is the prior
+repository-based Mathematics Codex taxonomy, not an exact image transcription.
+Most leaf pages are concise reference entries, not full original essays.
+The local Chromium executable was incomplete, so a full graphical browser test
+was not performed. External links and inherited mathematical articles were not
+independently audited.

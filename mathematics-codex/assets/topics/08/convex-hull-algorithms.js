@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2239","number":2239,"title":"Convex hull algorithms","section":"Pure Mathematics","depth":5,"previous":"computational-geometry--computational-geometry.html","next":"line-segment-intersection.html"});

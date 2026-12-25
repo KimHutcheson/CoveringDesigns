@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0406","number":406,"title":"Permutations And Combinations","section":"Pure Mathematics","depth":5,"previous":"counting-principles.html","next":"generating-functions--enumerative-combinatorics.html"});

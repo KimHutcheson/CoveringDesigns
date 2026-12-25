@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3906","number":3906,"title":"Neural Network Theory","section":"Applied Mathematics","depth":4,"previous":"optimization-for-learning.html","next":"kernel-methods.html"});

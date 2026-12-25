@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1112","number":1112,"title":"Transition Kernels","section":"Pure Mathematics","depth":5,"previous":"continuous-time-chains.html","next":"stationary-distributions.html"});

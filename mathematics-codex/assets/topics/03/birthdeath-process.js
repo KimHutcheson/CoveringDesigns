@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0888","number":888,"title":"Birth–death process","section":"Pure Mathematics","depth":5,"previous":"renewal-process.html","next":"branching-process--stochastic-processes.html"});

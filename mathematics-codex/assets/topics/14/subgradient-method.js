@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3676","number":3676,"title":"Subgradient method","section":"Applied Mathematics","depth":5,"previous":"interior-point-method.html","next":"proximal-gradient-method.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3547","number":3547,"title":"Quasi-Monte Carlo method","section":"Applied Mathematics","depth":6,"previous":"markov-chain-monte-carlo--monte-carlo-method-2.html","next":"control-variate--monte-carlo-method.html"});

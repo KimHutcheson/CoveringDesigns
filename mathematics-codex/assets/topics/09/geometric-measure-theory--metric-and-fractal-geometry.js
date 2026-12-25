@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2307","number":2307,"title":"Geometric Measure Theory","section":"Pure Mathematics","depth":5,"previous":"gromov-hyperbolicity.html","next":"geometric-group-theory--geometry.html"});

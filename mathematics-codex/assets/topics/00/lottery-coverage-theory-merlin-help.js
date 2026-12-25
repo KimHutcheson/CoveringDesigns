@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0008","number":8,"title":"Lottery Coverage Theory · MERLIN Help","section":"Pure Mathematics","depth":7,"previous":"merlin-interactive-simulation-lab.html","next":"lottery-science-book-and-overview.html"});

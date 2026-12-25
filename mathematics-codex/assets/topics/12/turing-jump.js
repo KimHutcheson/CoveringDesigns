@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3094","number":3094,"title":"Turing jump","section":"Pure Mathematics","depth":5,"previous":"turing-degree.html","next":"halting-problem--computability-theory.html"});

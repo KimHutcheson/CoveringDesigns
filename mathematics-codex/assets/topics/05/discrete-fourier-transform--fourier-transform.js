@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1363","number":1363,"title":"Discrete Fourier transform","section":"Pure Mathematics","depth":6,"previous":"short-time-fourier-transform--fourier-transform.html","next":"z-transform.html"});

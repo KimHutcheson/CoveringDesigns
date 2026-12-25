@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1345","number":1345,"title":"Fourier inversion theorem","section":"Pure Mathematics","depth":5,"previous":"harmonic-function.html","next":"plancherel-theorem--harmonic-analysis.html"});

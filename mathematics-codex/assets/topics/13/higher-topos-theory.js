@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3265","number":3265,"title":"Higher Topos Theory","section":"Pure Mathematics","depth":5,"previous":"cartesian-closed-categories.html","next":"order-and-domain-theory.html"});

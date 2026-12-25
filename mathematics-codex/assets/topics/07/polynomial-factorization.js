@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1897","number":1897,"title":"Polynomial factorization","section":"Pure Mathematics","depth":5,"previous":"symbolic-computation.html","next":"buchberger-s-algorithm.html"});

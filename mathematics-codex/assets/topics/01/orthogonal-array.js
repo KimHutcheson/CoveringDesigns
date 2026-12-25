@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0338","number":338,"title":"Orthogonal array","section":"Pure Mathematics","depth":6,"previous":"packing-design.html","next":"block-design--combinatorial-design.html"});

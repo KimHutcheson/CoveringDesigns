@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3649","number":3649,"title":"Scientific computing","section":"Applied Mathematics","depth":3,"previous":"discontinuous-galerkin-method.html","next":"computational-science.html"});

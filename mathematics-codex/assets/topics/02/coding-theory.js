@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0594","number":594,"title":"Coding theory","section":"Pure Mathematics","depth":4,"previous":"projective-plane--finite-incidence-structures.html","next":"coding-theory--coding-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0029","number":29,"title":"Optimization methods","section":"Pure Mathematics","depth":8,"previous":"computational-complexity.html","next":"exact-certification.html"});

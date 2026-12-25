@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2941","number":2941,"title":"Limit cycle","section":"Pure Mathematics","depth":6,"previous":"fixed-point-mathematics--dynamical-system.html","next":"bifurcation--dynamical-system.html"});

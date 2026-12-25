@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2481","number":2481,"title":"Heegaard Floer homology","section":"Pure Mathematics","depth":5,"previous":"contact-topology.html","next":"seibergwitten-invariant.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1701","number":1701,"title":"Unique factorization domain","section":"Pure Mathematics","depth":5,"previous":"principal-ideal-domain.html","next":"polynomial-ring--ring-theory.html"});

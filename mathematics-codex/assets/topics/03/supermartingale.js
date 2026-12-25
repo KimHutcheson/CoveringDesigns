@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0925","number":925,"title":"Supermartingale","section":"Pure Mathematics","depth":5,"previous":"submartingale.html","next":"quadratic-variation--martingale-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2094","number":2094,"title":"Arithmetic surface","section":"Pure Mathematics","depth":5,"previous":"hasse-s-theorem-on-elliptic-curves.html","next":"rational-point.html"});

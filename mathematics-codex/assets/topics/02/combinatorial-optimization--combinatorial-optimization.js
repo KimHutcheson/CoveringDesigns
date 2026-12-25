@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0663","number":663,"title":"Combinatorial optimization","section":"Pure Mathematics","depth":5,"previous":"combinatorial-optimization--combinatorics.html","next":"integer-programming--combinatorial-optimization.html"});

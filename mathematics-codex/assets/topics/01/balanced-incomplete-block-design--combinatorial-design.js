@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0346","number":346,"title":"Balanced incomplete block design","section":"Pure Mathematics","depth":5,"previous":"fisher-s-inequality--block-design.html","next":"steiner-system--combinatorial-design-2.html"});

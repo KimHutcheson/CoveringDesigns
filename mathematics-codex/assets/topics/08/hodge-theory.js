@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2108","number":2108,"title":"Hodge theory","section":"Pure Mathematics","depth":5,"previous":"dolbeault-cohomology--complex-geometry.html","next":"calabiyau-manifold.html"});

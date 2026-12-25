@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2939","number":2939,"title":"Orbit (dynamics)","section":"Pure Mathematics","depth":6,"previous":"phase-space--dynamical-system.html","next":"fixed-point-mathematics--dynamical-system.html"});

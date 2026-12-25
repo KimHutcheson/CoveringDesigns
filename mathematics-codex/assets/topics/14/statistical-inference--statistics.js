@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3588","number":3588,"title":"Statistical Inference","section":"Applied Mathematics","depth":4,"previous":"information-geometry--information-and-decision-statistics.html","next":"estimation.html"});

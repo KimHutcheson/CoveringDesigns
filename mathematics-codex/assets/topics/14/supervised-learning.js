@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3525","number":3525,"title":"Supervised learning","section":"Applied Mathematics","depth":5,"previous":"statistical-learning-theory.html","next":"classification-statistics.html"});

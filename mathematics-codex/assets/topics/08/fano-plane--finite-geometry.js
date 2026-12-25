@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2173","number":2173,"title":"Fano plane","section":"Pure Mathematics","depth":5,"previous":"bruckryserchowla-theorem--finite-projective-plane.html","next":"seven-point-geometry--fano-plane-3.html"});

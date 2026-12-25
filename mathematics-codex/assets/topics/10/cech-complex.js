@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2576","number":2576,"title":"Čech complex","section":"Pure Mathematics","depth":5,"previous":"vietorisrips-complex--applied-topology.html","next":"simplicial-complex.html"});

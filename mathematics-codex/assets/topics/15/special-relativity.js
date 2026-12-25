@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3813","number":3813,"title":"Special relativity","section":"Applied Mathematics","depth":4,"previous":"relativity-and-gravitation--applied-mathematics.html","next":"general-relativity--relativity-and-gravitation.html"});

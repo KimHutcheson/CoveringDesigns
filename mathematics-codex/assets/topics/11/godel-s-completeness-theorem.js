@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2989","number":2989,"title":"Gödel's completeness theorem","section":"Pure Mathematics","depth":6,"previous":"interpretation-logic.html","next":"predicate-mathematical-logic--first-order-logic.html"});

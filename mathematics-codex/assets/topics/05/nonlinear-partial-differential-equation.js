@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1457","number":1457,"title":"Nonlinear partial differential equation","section":"Pure Mathematics","depth":5,"previous":"nonlinear-pdes.html","next":"conservation-law--nonlinear-pdes.html"});

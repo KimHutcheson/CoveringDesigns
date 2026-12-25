@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3751","number":3751,"title":"Optimal Control","section":"Applied Mathematics","depth":4,"previous":"dynamical-control-systems.html","next":"state-estimation.html"});

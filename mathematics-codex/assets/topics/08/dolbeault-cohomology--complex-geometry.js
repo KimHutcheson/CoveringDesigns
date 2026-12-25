@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2107","number":2107,"title":"Dolbeault cohomology","section":"Pure Mathematics","depth":5,"previous":"complex-differential-geometry.html","next":"hodge-theory.html"});

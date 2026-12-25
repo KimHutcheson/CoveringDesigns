@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0015","number":15,"title":"Separate and ordered draws","section":"Pure Mathematics","depth":8,"previous":"the-bonus-ball.html","next":"lottery-wheeling-and-coverage.html"});

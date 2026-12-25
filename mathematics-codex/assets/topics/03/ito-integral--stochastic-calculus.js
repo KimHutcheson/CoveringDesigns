@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0955","number":955,"title":"Itô integral","section":"Pure Mathematics","depth":5,"previous":"ito-s-lemma--stochastic-calculus.html","next":"stratonovich-integral--stochastic-calculus.html"});

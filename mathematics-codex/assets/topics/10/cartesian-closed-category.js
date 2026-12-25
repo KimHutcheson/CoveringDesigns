@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2606","number":2606,"title":"Cartesian closed category","section":"Pure Mathematics","depth":5,"previous":"compactly-generated-space.html","next":"computational-topology.html"});

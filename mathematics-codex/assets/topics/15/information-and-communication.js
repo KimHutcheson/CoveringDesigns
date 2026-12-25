@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3949","number":3949,"title":"Information And Communication","section":"Applied Mathematics","depth":3,"previous":"financial-mathematics--mathematical-economics.html","next":"information-theory--information-and-communication.html"});

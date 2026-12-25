@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3677","number":3677,"title":"Proximal gradient method","section":"Applied Mathematics","depth":5,"previous":"subgradient-method.html","next":"nonlinear-programming.html"});

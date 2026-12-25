@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2964","number":2964,"title":"Number Theoretic Structures","section":"Pure Mathematics","depth":4,"previous":"diophantine-approximation-theory.html","next":"continued-fractions.html"});

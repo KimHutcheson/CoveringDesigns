@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1005","number":1005,"title":"Self-avoiding walk","section":"Pure Mathematics","depth":5,"previous":"random-walk-in-random-environment.html","next":"loop-erased-random-walk.html"});

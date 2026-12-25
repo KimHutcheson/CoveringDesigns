@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3203","number":3203,"title":"Automated theorem proving","section":"Pure Mathematics","depth":5,"previous":"interactive-theorem-proving.html","next":"model-checking--formal-verification.html"});

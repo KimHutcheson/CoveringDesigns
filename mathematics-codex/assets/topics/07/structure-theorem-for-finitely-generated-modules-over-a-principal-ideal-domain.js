@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1762","number":1762,"title":"Structure theorem for finitely generated modules over a principal ideal domain","section":"Pure Mathematics","depth":5,"previous":"nakayama-s-lemma.html","next":"simple-module.html"});

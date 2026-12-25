@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1355","number":1355,"title":"Fourier and integral transforms","section":"Pure Mathematics","depth":4,"previous":"singular-integrals.html","next":"laplace-transform.html"});

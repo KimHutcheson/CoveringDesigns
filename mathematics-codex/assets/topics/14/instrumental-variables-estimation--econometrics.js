@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3569","number":3569,"title":"Instrumental variables estimation","section":"Applied Mathematics","depth":5,"previous":"panel-data.html","next":"two-stage-least-squares.html"});

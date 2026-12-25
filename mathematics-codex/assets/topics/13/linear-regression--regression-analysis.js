@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3364","number":3364,"title":"Linear regression","section":"Applied Mathematics","depth":5,"previous":"lasso-statistics.html","next":"multiple-linear-regression.html"});

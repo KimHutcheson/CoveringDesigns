@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0533","number":533,"title":"Covering array","section":"Pure Mathematics","depth":5,"previous":"covering-number--covering-designs.html","next":"set-cover-problem--covering-designs.html"});

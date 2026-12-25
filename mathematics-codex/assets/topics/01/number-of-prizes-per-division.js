@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0276","number":276,"title":"Number of prizes per division","section":"Pure Mathematics","depth":8,"previous":"probability-of-at-least-one-prize.html","next":"expected-value--comparison-metrics.html"});

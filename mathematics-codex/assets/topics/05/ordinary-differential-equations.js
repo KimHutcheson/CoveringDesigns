@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1372","number":1372,"title":"Ordinary differential equations","section":"Pure Mathematics","depth":4,"previous":"convolution.html","next":"ordinary-differential-equation.html"});

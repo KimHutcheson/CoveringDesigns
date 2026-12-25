@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3951","number":3951,"title":"Channel Coding","section":"Applied Mathematics","depth":4,"previous":"information-theory--information-and-communication.html","next":"signal-processing.html"});

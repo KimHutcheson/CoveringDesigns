@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1180","number":1180,"title":"Mean value theorem","section":"Pure Mathematics","depth":5,"previous":"intermediate-value-theorem.html","next":"extreme-value-theorem.html"});

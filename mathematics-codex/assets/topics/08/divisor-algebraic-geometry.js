@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2073","number":2073,"title":"Divisor (algebraic geometry)","section":"Pure Mathematics","depth":5,"previous":"etale-morphism--scheme-mathematics.html","next":"sheaf-cohomology.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3288","number":3288,"title":"Streaks and randomness","section":"Applied Mathematics","depth":5,"previous":"incidence-heatmaps.html","next":"statistical-foundations.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3474","number":3474,"title":"Nonresponse bias","section":"Applied Mathematics","depth":5,"previous":"finite-population-correction.html","next":"biostatistics-and-epidemiology.html"});

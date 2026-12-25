@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1037","number":1037,"title":"Talagrand's concentration inequality","section":"Pure Mathematics","depth":5,"previous":"chernoff-bound--concentration-of-measure.html","next":"gaussian-concentration-inequality.html"});

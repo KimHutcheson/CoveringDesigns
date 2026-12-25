@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2553","number":2553,"title":"Topological dynamics","section":"Pure Mathematics","depth":5,"previous":"topological-dynamics--topology.html","next":"topological-entropy.html"});

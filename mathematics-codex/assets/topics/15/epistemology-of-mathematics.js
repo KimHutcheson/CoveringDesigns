@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3985","number":3985,"title":"Epistemology Of Mathematics","section":"History And Education","depth":4,"previous":"structuralism.html","next":"mathematics-education.html"});

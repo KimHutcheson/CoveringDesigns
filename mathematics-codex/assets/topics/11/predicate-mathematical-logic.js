@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2984","number":2984,"title":"Predicate (mathematical logic)","section":"Pure Mathematics","depth":6,"previous":"first-order-logic--first-order-logic.html","next":"universal-quantification.html"});

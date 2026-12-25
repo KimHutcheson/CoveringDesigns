@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1724","number":1724,"title":"Field theory","section":"Pure Mathematics","depth":4,"previous":"krull-dimension--homological-methods.html","next":"field-mathematics.html"});

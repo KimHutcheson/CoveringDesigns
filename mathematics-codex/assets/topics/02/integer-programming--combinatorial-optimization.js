@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0664","number":664,"title":"Integer programming","section":"Pure Mathematics","depth":5,"previous":"combinatorial-optimization--combinatorial-optimization.html","next":"mixed-integer-programming--integer-programming-3.html"});

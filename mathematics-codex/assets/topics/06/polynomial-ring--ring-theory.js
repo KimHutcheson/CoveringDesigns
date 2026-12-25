@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1702","number":1702,"title":"Polynomial ring","section":"Pure Mathematics","depth":5,"previous":"unique-factorization-domain.html","next":"jacobson-radical.html"});

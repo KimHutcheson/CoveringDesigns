@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1806","number":1806,"title":"Natural Transformations","section":"Pure Mathematics","depth":5,"previous":"categories-and-functors.html","next":"limits-and-colimits.html"});

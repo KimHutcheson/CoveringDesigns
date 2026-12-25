@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1408","number":1408,"title":"Shock wave","section":"Pure Mathematics","depth":7,"previous":"characteristics-mathematics.html","next":"hyperbolic-conservation-law.html"});

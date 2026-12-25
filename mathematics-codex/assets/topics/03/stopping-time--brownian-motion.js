@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0943","number":943,"title":"Stopping time","section":"Pure Mathematics","depth":5,"previous":"stochastic-calculus.html","next":"donsker-s-theorem--brownian-motion.html"});

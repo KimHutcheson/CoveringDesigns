@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1370","number":1370,"title":"Distribution (mathematics)","section":"Pure Mathematics","depth":5,"previous":"fractional-fourier-transform.html","next":"convolution.html"});

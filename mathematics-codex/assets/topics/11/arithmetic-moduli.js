@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2772","number":2772,"title":"Arithmetic Moduli","section":"Pure Mathematics","depth":5,"previous":"elliptic-and-abelian-varieties.html","next":"elliptic-curves-and-abelian-varieties.html"});

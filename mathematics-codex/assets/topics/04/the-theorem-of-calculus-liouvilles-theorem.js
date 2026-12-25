@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1158","number":1158,"title":"The Theorem of Calculus · Liouville’s theorem","section":"Pure Mathematics","depth":5,"previous":"published-calculus-research.html","next":"full-research-paper.html"});

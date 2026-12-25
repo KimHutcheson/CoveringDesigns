@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2616","number":2616,"title":"Stability theorem","section":"Pure Mathematics","depth":6,"previous":"vietorisrips-complex--persistent-homology.html","next":"persistence-diagram--persistent-homology.html"});

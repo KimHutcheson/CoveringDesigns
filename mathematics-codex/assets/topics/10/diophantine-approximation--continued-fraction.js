@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2741","number":2741,"title":"Diophantine approximation","section":"Pure Mathematics","depth":6,"previous":"convergents.html","next":"lagrange-s-theorem-number-theory.html"});

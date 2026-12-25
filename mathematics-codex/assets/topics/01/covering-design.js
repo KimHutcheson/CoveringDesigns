@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0318","number":318,"title":"Covering design","section":"Pure Mathematics","depth":6,"previous":"steiner-system--combinatorial-design.html","next":"covering-number.html"});

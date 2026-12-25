@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3556","number":3556,"title":"Extreme value theory","section":"Applied Mathematics","depth":5,"previous":"extreme-value-statistics.html","next":"generalized-extreme-value-distribution.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2215","number":2215,"title":"Integral geometry","section":"Pure Mathematics","depth":4,"previous":"metric-tensor.html","next":"integral-geometry--integral-geometry.html"});

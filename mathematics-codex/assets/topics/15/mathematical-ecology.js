@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3862","number":3862,"title":"Mathematical ecology","section":"Applied Mathematics","depth":4,"previous":"systems-biology.html","next":"epidemiological-models.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3921","number":3921,"title":"Game theory","section":"Applied Mathematics","depth":4,"previous":"game-theory-and-decision-science.html","next":"nash-equilibrium.html"});

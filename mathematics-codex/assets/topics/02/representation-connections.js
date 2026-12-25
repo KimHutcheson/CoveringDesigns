@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0713","number":713,"title":"Representation Connections","section":"Pure Mathematics","depth":5,"previous":"association-schemes.html","next":"symmetric-functions.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0708","number":708,"title":"Hecke algebra","section":"Pure Mathematics","depth":5,"previous":"coxeter-group.html","next":"representation-theory-of-the-symmetric-group.html"});

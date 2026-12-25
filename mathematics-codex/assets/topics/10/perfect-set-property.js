@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2550","number":2550,"title":"Perfect set property","section":"Pure Mathematics","depth":5,"previous":"borel-equivalence-relation.html","next":"lusin-s-theorem.html"});

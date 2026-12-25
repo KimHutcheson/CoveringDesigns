@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1698","number":1698,"title":"Quotient ring","section":"Pure Mathematics","depth":5,"previous":"ideal-ring-theory--ring-theory.html","next":"integral-domain.html"});

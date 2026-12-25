@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1043","number":1043,"title":"Wigner semicircle distribution","section":"Pure Mathematics","depth":5,"previous":"random-matrix-theory.html","next":"tracywidom-distribution.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1388","number":1388,"title":"Partial differential equations","section":"Pure Mathematics","depth":4,"previous":"dynamical-system-connections.html","next":"partial-differential-equation.html"});

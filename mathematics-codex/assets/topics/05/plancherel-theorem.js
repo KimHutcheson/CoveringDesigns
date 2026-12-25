@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1339","number":1339,"title":"Plancherel theorem","section":"Pure Mathematics","depth":6,"previous":"fourier-inversion-theorem.html","next":"convolution-theorem.html"});

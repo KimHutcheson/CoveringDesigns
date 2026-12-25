@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0993","number":993,"title":"Regularity structure","section":"Pure Mathematics","depth":5,"previous":"stochastic-quantization.html","next":"paracontrolled-distribution.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0287","number":287,"title":"Gap distribution","section":"Pure Mathematics","depth":8,"previous":"incidence-matrix.html","next":"autocorrelation--historical-draw-analysis.html"});

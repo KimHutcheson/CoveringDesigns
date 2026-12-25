@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1275","number":1275,"title":"Functional Operators","section":"Pure Mathematics","depth":5,"previous":"topological-vector-spaces.html","next":"distributions-and-generalized-functions.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0060","number":60,"title":"Conditional probability","section":"Pure Mathematics","depth":9,"previous":"coverage-among-qualifying-draws.html","next":"complete-and-reduced-block-families.html"});

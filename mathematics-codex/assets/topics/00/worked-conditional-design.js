@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0211","number":211,"title":"Worked conditional design","section":"Pure Mathematics","depth":8,"previous":"full-and-reduced-wheels.html","next":"two-stage-selection.html"});

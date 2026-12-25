@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1096","number":1096,"title":"Quasi-Monte Carlo method","section":"Pure Mathematics","depth":5,"previous":"rejection-sampling--monte-carlo-and-simulation.html","next":"sequential-monte-carlo.html"});

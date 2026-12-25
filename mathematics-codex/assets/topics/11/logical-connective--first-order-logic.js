@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2987","number":2987,"title":"Logical connective","section":"Pure Mathematics","depth":6,"previous":"existential-quantification.html","next":"interpretation-logic.html"});

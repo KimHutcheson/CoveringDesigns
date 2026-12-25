@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3105","number":3105,"title":"Computational complexity","section":"Pure Mathematics","depth":4,"previous":"computably-enumerable-sets.html","next":"computational-complexity-theory.html"});

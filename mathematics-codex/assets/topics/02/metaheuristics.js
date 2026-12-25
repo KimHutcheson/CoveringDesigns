@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0698","number":698,"title":"Metaheuristics","section":"Pure Mathematics","depth":5,"previous":"traveling-salesperson-problem.html","next":"simulated-annealing--metaheuristics.html"});

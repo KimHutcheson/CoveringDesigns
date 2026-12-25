@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2868","number":2868,"title":"Hardy–Littlewood circle method","section":"Pure Mathematics","depth":5,"previous":"freiman-s-theorem.html","next":"restricted-sumset.html"});

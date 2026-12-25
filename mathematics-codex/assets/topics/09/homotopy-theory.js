@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2389","number":2389,"title":"Homotopy theory","section":"Pure Mathematics","depth":4,"previous":"spectral-sequences.html","next":"homotopy-theory--homotopy-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1932","number":1932,"title":"Tessellations","section":"Pure Mathematics","depth":5,"previous":"projective-planes--research-focus.html","next":"fractal-geometry.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0772","number":772,"title":"Covering Numbers","section":"Pure Mathematics","depth":6,"previous":"covering-designs--combinatorial-design-theory.html","next":"lottery-covering-numbers.html"});

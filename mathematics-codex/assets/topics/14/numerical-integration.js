@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3609","number":3609,"title":"Numerical integration","section":"Applied Mathematics","depth":4,"previous":"numerical-stability.html","next":"numerical-differentiation.html"});

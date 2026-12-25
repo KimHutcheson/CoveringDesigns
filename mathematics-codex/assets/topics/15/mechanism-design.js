@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3926","number":3926,"title":"Mechanism design","section":"Applied Mathematics","depth":4,"previous":"evolutionary-game-theory--game-theory-and-decision-science.html","next":"auction-theory.html"});

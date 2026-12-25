@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0640","number":640,"title":"Folkman number","section":"Pure Mathematics","depth":5,"previous":"hindman-s-theorem.html","next":"canonical-ramsey-theorem--ramsey-theory.html"});

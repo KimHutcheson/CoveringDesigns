@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0401","number":401,"title":"Stirling numbers of the second kind","section":"Pure Mathematics","depth":6,"previous":"indistinguishable-objects.html","next":"integer-partition--twelvefold-way.html"});

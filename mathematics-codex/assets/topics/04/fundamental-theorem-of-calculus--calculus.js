@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1191","number":1191,"title":"Fundamental theorem of calculus","section":"Pure Mathematics","depth":5,"previous":"integral-calculus.html","next":"chain-rule.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3155","number":3155,"title":"Subobject classifier","section":"Pure Mathematics","depth":5,"previous":"hyperdoctrine.html","next":"cartesian-closed-category--category-logic-and-toposes.html"});

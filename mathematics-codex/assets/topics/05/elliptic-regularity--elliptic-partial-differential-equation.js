@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1418","number":1418,"title":"Elliptic regularity","section":"Pure Mathematics","depth":6,"previous":"maximum-principle--elliptic-partial-differential-equation.html","next":"dirichlet-problem--elliptic-partial-differential-equation.html"});

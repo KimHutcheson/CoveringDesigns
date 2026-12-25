@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3090","number":3090,"title":"Church–Turing thesis","section":"Pure Mathematics","depth":6,"previous":"computability-theory--turing-machine.html","next":"oracle-machine.html"});

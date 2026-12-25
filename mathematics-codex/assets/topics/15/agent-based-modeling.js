@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3942","number":3942,"title":"Agent Based Modeling","section":"Applied Mathematics","depth":4,"previous":"emergent-behavior.html","next":"mathematical-economics.html"});

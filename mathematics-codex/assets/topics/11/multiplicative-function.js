@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2877","number":2877,"title":"Multiplicative function","section":"Pure Mathematics","depth":5,"previous":"multiplicative-number-theory.html","next":"euler-product--multiplicative-number-theory.html"});

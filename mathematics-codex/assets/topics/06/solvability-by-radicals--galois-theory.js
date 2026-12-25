@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1747","number":1747,"title":"Solvability by radicals","section":"Pure Mathematics","depth":5,"previous":"galois-extension.html","next":"inverse-galois-problem.html"});

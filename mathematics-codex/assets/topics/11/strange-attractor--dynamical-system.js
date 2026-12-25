@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2943","number":2943,"title":"Strange attractor","section":"Pure Mathematics","depth":6,"previous":"bifurcation--dynamical-system.html","next":"canonical-height.html"});

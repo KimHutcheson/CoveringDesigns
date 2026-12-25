@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1389","number":1389,"title":"Partial differential equation","section":"Pure Mathematics","depth":5,"previous":"partial-differential-equations.html","next":"elliptic-partial-differential-equation.html"});

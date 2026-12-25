@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2574","number":2574,"title":"Reeb graph","section":"Pure Mathematics","depth":5,"previous":"mapper-algorithm.html","next":"vietorisrips-complex--applied-topology.html"});

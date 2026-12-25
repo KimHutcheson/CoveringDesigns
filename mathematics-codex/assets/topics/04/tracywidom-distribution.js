@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1044","number":1044,"title":"Tracy–Widom distribution","section":"Pure Mathematics","depth":5,"previous":"wigner-semicircle-distribution.html","next":"wishart-distribution.html"});

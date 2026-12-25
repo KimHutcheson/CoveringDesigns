@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3143","number":3143,"title":"Heyting arithmetic","section":"Pure Mathematics","depth":5,"previous":"realizability.html","next":"kleene-s-realizability-interpretation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1744","number":1744,"title":"Galois correspondence","section":"Pure Mathematics","depth":5,"previous":"galois-group.html","next":"fundamental-theorem-of-galois-theory.html"});

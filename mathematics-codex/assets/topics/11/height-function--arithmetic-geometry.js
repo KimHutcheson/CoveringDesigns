@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2766","number":2766,"title":"Height function","section":"Pure Mathematics","depth":5,"previous":"arakelov-theory--arithmetic-geometry.html","next":"abelian-variety--arithmetic-geometry.html"});

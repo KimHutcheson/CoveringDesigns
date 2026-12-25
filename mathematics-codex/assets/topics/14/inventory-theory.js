@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3721","number":3721,"title":"Inventory theory","section":"Applied Mathematics","depth":4,"previous":"vehicle-routing-problem.html","next":"queueing-theory--operations-research.html"});

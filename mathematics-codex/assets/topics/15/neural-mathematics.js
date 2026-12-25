@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3865","number":3865,"title":"Neural Mathematics","section":"Applied Mathematics","depth":4,"previous":"ecological-systems.html","next":"mathematical-finance.html"});

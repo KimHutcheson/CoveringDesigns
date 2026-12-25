@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2615","number":2615,"title":"Vietoris–Rips complex","section":"Pure Mathematics","depth":6,"previous":"barcode-topology--persistent-homology.html","next":"stability-theorem--persistent-homology.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0603","number":603,"title":"Minimum distance","section":"Pure Mathematics","depth":5,"previous":"low-density-parity-check-code.html","next":"sphere-packing-bound.html"});

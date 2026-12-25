@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0906","number":906,"title":"Detailed balance","section":"Pure Mathematics","depth":5,"previous":"stationary-distribution--markov-chains.html","next":"recurrent-state.html"});

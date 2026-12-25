@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1159","number":1159,"title":"Full research paper","section":"Pure Mathematics","depth":5,"previous":"the-theorem-of-calculus-liouvilles-theorem.html","next":"research-focus--analysis.html"});

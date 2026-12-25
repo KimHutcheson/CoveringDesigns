@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3392","number":3392,"title":"Canonical correlation","section":"Applied Mathematics","depth":5,"previous":"factor-analysis.html","next":"discriminant-analysis.html"});

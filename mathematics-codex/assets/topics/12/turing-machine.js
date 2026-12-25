@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3085","number":3085,"title":"Turing machine","section":"Pure Mathematics","depth":5,"previous":"computability-theory--computability-theory.html","next":"universal-turing-machine.html"});

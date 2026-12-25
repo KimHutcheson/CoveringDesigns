@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3270","number":3270,"title":"Fixed Point Semantics","section":"Pure Mathematics","depth":5,"previous":"domain-theory--order-and-domain-theory.html","next":"ordered-structures.html"});

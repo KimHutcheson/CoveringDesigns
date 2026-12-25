@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2642","number":2642,"title":"Persistent Homology","section":"Pure Mathematics","depth":6,"previous":"topological-data-analysis--topological-methods.html","next":"persistence-diagrams.html"});

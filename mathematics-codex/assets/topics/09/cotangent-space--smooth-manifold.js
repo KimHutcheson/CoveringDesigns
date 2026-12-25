@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2427","number":2427,"title":"Cotangent space","section":"Pure Mathematics","depth":6,"previous":"tangent-space--smooth-manifold.html","next":"immersion-mathematics--smooth-manifold.html"});

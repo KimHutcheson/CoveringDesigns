@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2154","number":2154,"title":"Finite projective plane","section":"Pure Mathematics","depth":5,"previous":"finite-geometry--finite-geometry.html","next":"fano-plane--finite-projective-plane-2.html"});

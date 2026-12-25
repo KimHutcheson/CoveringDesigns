@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2523","number":2523,"title":"Stationary set","section":"Pure Mathematics","depth":5,"previous":"cardinal-invariant-of-the-continuum.html","next":"clubs-and-stationary-sets.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1732","number":1732,"title":"Minimal polynomial (field theory)","section":"Pure Mathematics","depth":5,"previous":"algebraic-closure.html","next":"normal-extension.html"});

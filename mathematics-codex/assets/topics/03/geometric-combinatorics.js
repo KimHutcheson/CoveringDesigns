@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0783","number":783,"title":"Geometric Combinatorics","section":"Pure Mathematics","depth":4,"previous":"reduced-wheels.html","next":"incidence-configurations.html"});

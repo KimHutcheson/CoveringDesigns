@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0170","number":170,"title":"Twenty number systems","section":"Pure Mathematics","depth":8,"previous":"fifteen-number-systems.html","next":"forty-number-global-designs.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3350","number":3350,"title":"Gibbs sampling","section":"Applied Mathematics","depth":5,"previous":"hamiltonian-monte-carlo.html","next":"prior-distributions.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0457","number":457,"title":"Infinite Ramsey theorem","section":"Pure Mathematics","depth":6,"previous":"ramsey-s-theorem.html","next":"finite-ramsey-theorem.html"});

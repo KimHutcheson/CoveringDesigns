@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3689","number":3689,"title":"Stochastic optimization","section":"Applied Mathematics","depth":4,"previous":"global-optimization.html","next":"multi-objective-optimization.html"});

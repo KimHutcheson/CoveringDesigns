@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1463","number":1463,"title":"Korteweg–De Vries equation","section":"Pure Mathematics","depth":5,"previous":"nonlinear-schrodinger-equation.html","next":"reactiondiffusion-system--nonlinear-pdes.html"});

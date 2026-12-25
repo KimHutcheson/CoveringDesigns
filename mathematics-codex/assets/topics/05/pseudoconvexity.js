@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1323","number":1323,"title":"Pseudoconvexity","section":"Pure Mathematics","depth":6,"previous":"analytic-spaces.html","next":"several-complex-variables--analysis.html"});

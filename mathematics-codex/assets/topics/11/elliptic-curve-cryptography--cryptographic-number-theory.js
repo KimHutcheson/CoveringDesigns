@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2927","number":2927,"title":"Elliptic curve cryptography","section":"Pure Mathematics","depth":5,"previous":"diffiehellman-key-exchange.html","next":"discrete-logarithm--cryptographic-number-theory.html"});

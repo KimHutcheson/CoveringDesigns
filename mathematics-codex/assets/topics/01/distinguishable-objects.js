@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0399","number":399,"title":"Distinguishable objects","section":"Pure Mathematics","depth":6,"previous":"twelvefold-way.html","next":"indistinguishable-objects.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3211","number":3211,"title":"Foundations of mathematics","section":"Pure Mathematics","depth":4,"previous":"smt-solver.html","next":"foundations-of-mathematics--foundations-of-mathematics.html"});

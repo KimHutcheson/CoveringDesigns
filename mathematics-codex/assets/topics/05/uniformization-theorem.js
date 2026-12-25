@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1311","number":1311,"title":"Uniformization theorem","section":"Pure Mathematics","depth":6,"previous":"genus-mathematics.html","next":"meromorphic-function.html"});

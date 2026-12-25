@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0237","number":237,"title":"Optimization and greedy search","section":"Pure Mathematics","depth":8,"previous":"optimization-methods--search-and-optimization.html","next":"branch-and-bound--search-and-optimization.html"});

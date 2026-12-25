@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3614","number":3614,"title":"Finite difference method","section":"Applied Mathematics","depth":4,"previous":"rungekutta-method.html","next":"truncation-error.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3627","number":3627,"title":"Conjugate gradient method","section":"Applied Mathematics","depth":4,"previous":"iterative-method.html","next":"krylov-subspace.html"});

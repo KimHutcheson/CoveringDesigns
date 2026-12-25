@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2913","number":2913,"title":"Arithmetic combinatorics","section":"Pure Mathematics","depth":4,"previous":"transcendental-number-theory.html","next":"arithmetic-combinatorics--arithmetic-combinatorics.html"});

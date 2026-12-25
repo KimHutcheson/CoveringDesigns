@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1421","number":1421,"title":"Parabolic partial differential equation","section":"Pure Mathematics","depth":5,"previous":"schauder-estimates--elliptic-partial-differential-equation.html","next":"heat-equation--parabolic-partial-differential-equation.html"});

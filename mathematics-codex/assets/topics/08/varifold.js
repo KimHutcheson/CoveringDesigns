@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2231","number":2231,"title":"Varifold","section":"Pure Mathematics","depth":5,"previous":"current-mathematics.html","next":"minimal-surface--geometric-measure-theory.html"});

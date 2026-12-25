@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3961","number":3961,"title":"Interdisciplinary Modeling","section":"Applied Mathematics","depth":3,"previous":"computational-learning-theory.html","next":"climate-and-earth-systems.html"});

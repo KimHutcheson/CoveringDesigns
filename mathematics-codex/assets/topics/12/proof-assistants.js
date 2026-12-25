@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3135","number":3135,"title":"Proof Assistants","section":"Pure Mathematics","depth":5,"previous":"dependent-type-theory.html","next":"constructive-mathematics--mathematical-logic.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1453","number":1453,"title":"Sobolev Embeddings","section":"Pure Mathematics","depth":7,"previous":"weak-derivatives.html","next":"distributional-derivatives.html"});

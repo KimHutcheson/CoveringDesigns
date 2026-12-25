@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3124","number":3124,"title":"Proof assistant","section":"Pure Mathematics","depth":6,"previous":"homotopy-type-theory.html","next":"calculus-of-constructions.html"});

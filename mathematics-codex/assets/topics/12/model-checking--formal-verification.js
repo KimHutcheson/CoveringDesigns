@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3204","number":3204,"title":"Model checking","section":"Pure Mathematics","depth":5,"previous":"automated-theorem-proving.html","next":"hoare-logic--formal-verification.html"});

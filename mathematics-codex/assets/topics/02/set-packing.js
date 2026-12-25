@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0551","number":551,"title":"Set packing","section":"Pure Mathematics","depth":5,"previous":"lottery-wheel--covering-designs.html","next":"turan-system--covering-designs.html"});

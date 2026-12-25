@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3526","number":3526,"title":"Classification (statistics)","section":"Applied Mathematics","depth":5,"previous":"supervised-learning.html","next":"decision-tree-learning.html"});

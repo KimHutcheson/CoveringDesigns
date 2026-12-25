@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3678","number":3678,"title":"Nonlinear programming","section":"Applied Mathematics","depth":4,"previous":"proximal-gradient-method.html","next":"linear-programming.html"});

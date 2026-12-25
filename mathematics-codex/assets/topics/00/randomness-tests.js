@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0160","number":160,"title":"Randomness tests","section":"Pure Mathematics","depth":8,"previous":"rolling-statistics.html","next":"binary-sequence-raster-plots--historical-draw-data.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2263","number":2263,"title":"Sierpiński triangle","section":"Pure Mathematics","depth":5,"previous":"cantor-set.html","next":"information-and-noncommutative-geometry.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3282","number":3282,"title":"Hypothesis testing","section":"Applied Mathematics","depth":5,"previous":"lottery-eda.html","next":"simulation-based-inference.html"});

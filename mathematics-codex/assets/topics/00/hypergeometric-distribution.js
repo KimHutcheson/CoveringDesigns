@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0122","number":122,"title":"Hypergeometric distribution","section":"Pure Mathematics","depth":9,"previous":"probability.html","next":"joint-intersection-probabilities.html"});

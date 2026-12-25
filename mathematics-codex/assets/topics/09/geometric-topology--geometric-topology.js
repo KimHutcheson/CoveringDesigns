@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2442","number":2442,"title":"Geometric topology","section":"Pure Mathematics","depth":5,"previous":"geometric-topology.html","next":"3-manifold--geometric-topology.html"});

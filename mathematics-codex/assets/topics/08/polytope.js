@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2114","number":2114,"title":"Polytope","section":"Pure Mathematics","depth":5,"previous":"discrete-geometry--discrete-geometry.html","next":"convex-polytope.html"});

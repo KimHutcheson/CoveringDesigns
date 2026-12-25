@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1429","number":1429,"title":"Wave equation","section":"Pure Mathematics","depth":6,"previous":"hyperbolic-partial-differential-equation--partial-differential-equations.html","next":"conservation-law--hyperbolic-partial-differential-equation.html"});

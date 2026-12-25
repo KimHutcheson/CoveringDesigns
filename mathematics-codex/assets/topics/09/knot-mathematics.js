@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2466","number":2466,"title":"Knot (mathematics)","section":"Pure Mathematics","depth":5,"previous":"knot-theory--topology.html","next":"knot-invariant--knot-theory.html"});

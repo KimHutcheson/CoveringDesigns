@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1167","number":1167,"title":"Cauchy integral formula","section":"Pure Mathematics","depth":5,"previous":"residue-theorem.html","next":"riemann-zeta-function.html"});

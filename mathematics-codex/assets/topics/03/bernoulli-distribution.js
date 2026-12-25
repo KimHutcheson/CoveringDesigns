@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0846","number":846,"title":"Bernoulli distribution","section":"Pure Mathematics","depth":5,"previous":"probability-distribution--probability-distributions.html","next":"binomial-distribution.html"});

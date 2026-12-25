@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1573","number":1573,"title":"Nonlinear And Global Analysis","section":"Pure Mathematics","depth":4,"previous":"integral-transforms.html","next":"fixed-point-theorems.html"});

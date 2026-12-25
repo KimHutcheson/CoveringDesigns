@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2010","number":2010,"title":"Riemannian metric","section":"Pure Mathematics","depth":6,"previous":"riemannian-manifold.html","next":"levi-civita-connection.html"});

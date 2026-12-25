@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2669","number":2669,"title":"Goldbach's conjecture","section":"Pure Mathematics","depth":5,"previous":"twin-prime--prime-number-theory.html","next":"dirichlet-s-theorem-on-arithmetic-progressions.html"});

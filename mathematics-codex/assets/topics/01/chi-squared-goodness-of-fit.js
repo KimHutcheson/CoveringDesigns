@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0290","number":290,"title":"Chi squared goodness of fit","section":"Pure Mathematics","depth":8,"previous":"rolling-frequencies.html","next":"monte-carlo-null-model.html"});

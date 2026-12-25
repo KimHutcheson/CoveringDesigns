@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0278","number":278,"title":"Variance and covariance","section":"Pure Mathematics","depth":8,"previous":"expected-value--comparison-metrics.html","next":"maximum-simultaneous-wins--comparison-metrics.html"});

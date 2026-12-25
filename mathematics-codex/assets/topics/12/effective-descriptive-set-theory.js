@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3056","number":3056,"title":"Effective descriptive set theory","section":"Pure Mathematics","depth":5,"previous":"wadge-hierarchy.html","next":"determinacy.html"});

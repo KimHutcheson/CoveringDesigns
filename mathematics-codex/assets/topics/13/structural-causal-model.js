@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3438","number":3438,"title":"Structural causal model","section":"Applied Mathematics","depth":5,"previous":"regression-discontinuity-design.html","next":"causal-graphs.html"});

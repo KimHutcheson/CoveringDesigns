@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3688","number":3688,"title":"Global optimization","section":"Applied Mathematics","depth":4,"previous":"knapsack-problem--integer-programming-5.html","next":"stochastic-optimization.html"});

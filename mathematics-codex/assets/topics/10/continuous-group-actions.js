@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2509","number":2509,"title":"Continuous Group Actions","section":"Pure Mathematics","depth":5,"previous":"transformation-group.html","next":"locally-compact-groups.html"});

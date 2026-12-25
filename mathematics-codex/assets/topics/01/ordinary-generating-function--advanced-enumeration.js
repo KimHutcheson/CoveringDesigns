@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0414","number":414,"title":"Ordinary generating function","section":"Pure Mathematics","depth":5,"previous":"exponential-generating-function--advanced-enumeration.html","next":"polya-enumeration-theorem.html"});

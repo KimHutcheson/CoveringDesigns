@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1469","number":1469,"title":"Euler–Lagrange equation","section":"Pure Mathematics","depth":5,"previous":"calculus-of-variations--calculus-of-variations.html","next":"direct-method-in-the-calculus-of-variations.html"});

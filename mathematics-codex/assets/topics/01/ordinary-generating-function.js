@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0389","number":389,"title":"Ordinary generating function","section":"Pure Mathematics","depth":6,"previous":"generating-function.html","next":"exponential-generating-function.html"});

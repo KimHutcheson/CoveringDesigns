@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0152","number":152,"title":"SQL Server draw database","section":"Pure Mathematics","depth":8,"previous":"historical-draw-data.html","next":"lotto-result-ingestion.html"});

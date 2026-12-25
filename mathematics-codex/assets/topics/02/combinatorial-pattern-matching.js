@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0735","number":735,"title":"Combinatorial pattern matching","section":"Pure Mathematics","depth":5,"previous":"lyndon-word.html","next":"substitution-system.html"});

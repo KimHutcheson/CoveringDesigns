@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3397","number":3397,"title":"Covariance matrix","section":"Applied Mathematics","depth":5,"previous":"independent-component-analysis.html","next":"multivariate-normal-distribution--multivariate-statistics.html"});

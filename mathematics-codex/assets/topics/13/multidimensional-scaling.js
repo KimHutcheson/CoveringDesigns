@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3395","number":3395,"title":"Multidimensional scaling","section":"Applied Mathematics","depth":5,"previous":"cluster-analysis.html","next":"independent-component-analysis.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2969","number":2969,"title":"Cryptographic Number Theory","section":"Pure Mathematics","depth":5,"previous":"arithmetic-statistics.html","next":"mathematical-logic.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1277","number":1277,"title":"Operator theory","section":"Pure Mathematics","depth":4,"previous":"distributions-and-generalized-functions.html","next":"spectral-theorem.html"});

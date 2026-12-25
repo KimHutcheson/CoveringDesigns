@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0510","number":510,"title":"Intersection Theorems","section":"Pure Mathematics","depth":5,"previous":"extremal-hypergraphs.html","next":"hypergraph-transversals.html"});

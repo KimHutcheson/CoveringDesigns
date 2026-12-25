@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1213","number":1213,"title":"Lagrange multiplier","section":"Pure Mathematics","depth":5,"previous":"inverse-function-theorem.html","next":"divergence-theorem.html"});

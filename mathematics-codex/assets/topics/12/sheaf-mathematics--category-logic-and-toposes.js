@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3157","number":3157,"title":"Sheaf (mathematics)","section":"Pure Mathematics","depth":5,"previous":"cartesian-closed-category--category-logic-and-toposes.html","next":"modal-and-temporal-logic.html"});

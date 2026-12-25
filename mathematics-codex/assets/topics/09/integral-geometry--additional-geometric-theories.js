@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2315","number":2315,"title":"Integral Geometry","section":"Pure Mathematics","depth":5,"previous":"additional-geometric-theories.html","next":"non-euclidean-geometry--additional-geometric-theories.html"});

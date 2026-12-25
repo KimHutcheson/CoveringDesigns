@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0511","number":511,"title":"Hypergraph Transversals","section":"Pure Mathematics","depth":5,"previous":"intersection-theorems.html","next":"covering-designs--combinatorics.html"});

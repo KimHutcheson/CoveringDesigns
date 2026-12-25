@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3437","number":3437,"title":"Regression discontinuity design","section":"Applied Mathematics","depth":5,"previous":"difference-in-differences.html","next":"structural-causal-model.html"});

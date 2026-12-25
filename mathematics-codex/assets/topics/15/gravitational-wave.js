@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3791","number":3791,"title":"Gravitational wave","section":"Applied Mathematics","depth":5,"previous":"schwarzschild-metric.html","next":"quantum-field-theory.html"});

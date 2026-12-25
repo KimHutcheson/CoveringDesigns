@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1518","number":1518,"title":"Dynamical system","section":"Pure Mathematics","depth":5,"previous":"dynamical-systems-and-ergodic-analysis.html","next":"phase-space.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3428","number":3428,"title":"Back-door criterion","section":"Applied Mathematics","depth":6,"previous":"randomized-controlled-trial.html","next":"propensity-score.html"});

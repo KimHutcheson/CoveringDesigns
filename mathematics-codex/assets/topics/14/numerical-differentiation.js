@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3610","number":3610,"title":"Numerical differentiation","section":"Applied Mathematics","depth":4,"previous":"numerical-integration.html","next":"root-finding-algorithm.html"});

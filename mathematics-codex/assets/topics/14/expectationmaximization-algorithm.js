@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3550","number":3550,"title":"Expectation–maximization algorithm","section":"Applied Mathematics","depth":5,"previous":"markov-chain-monte-carlo--computational-statistics.html","next":"approximate-bayesian-computation.html"});

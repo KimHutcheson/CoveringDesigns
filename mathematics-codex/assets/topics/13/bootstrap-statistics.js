@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3381","number":3381,"title":"Bootstrap (statistics)","section":"Applied Mathematics","depth":5,"previous":"spearman-s-rank-correlation-coefficient.html","next":"permutation-test.html"});

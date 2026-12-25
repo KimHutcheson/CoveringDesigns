@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3432","number":3432,"title":"Directed acyclic graph","section":"Applied Mathematics","depth":5,"previous":"randomized-controlled-trial--causal-inference.html","next":"confounding--causal-inference.html"});

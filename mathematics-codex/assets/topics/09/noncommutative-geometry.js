@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2265","number":2265,"title":"Noncommutative geometry","section":"Pure Mathematics","depth":5,"previous":"information-and-noncommutative-geometry.html","next":"spectral-triple.html"});

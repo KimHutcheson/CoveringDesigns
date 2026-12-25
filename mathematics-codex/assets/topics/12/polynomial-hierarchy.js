@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3111","number":3111,"title":"Polynomial hierarchy","section":"Pure Mathematics","depth":5,"previous":"np-completeness--computational-complexity.html","next":"pspace.html"});

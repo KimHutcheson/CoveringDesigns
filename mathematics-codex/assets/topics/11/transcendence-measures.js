@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2962","number":2962,"title":"Transcendence Measures","section":"Pure Mathematics","depth":5,"previous":"linear-forms-in-logarithms.html","next":"diophantine-approximation-theory.html"});

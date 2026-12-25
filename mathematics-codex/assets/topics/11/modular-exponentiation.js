@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2896","number":2896,"title":"Modular exponentiation","section":"Pure Mathematics","depth":5,"previous":"continued-fraction-algorithm.html","next":"fast-fourier-transform.html"});

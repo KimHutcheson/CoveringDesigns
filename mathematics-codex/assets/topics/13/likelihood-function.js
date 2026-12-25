@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3295","number":3295,"title":"Likelihood function","section":"Applied Mathematics","depth":5,"previous":"sufficient-statistic.html","next":"sampling-distribution.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0850","number":850,"title":"Exponential distribution","section":"Pure Mathematics","depth":5,"previous":"normal-distribution.html","next":"gamma-distribution.html"});

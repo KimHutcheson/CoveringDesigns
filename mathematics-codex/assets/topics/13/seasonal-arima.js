@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3411","number":3411,"title":"Seasonal ARIMA","section":"Applied Mathematics","depth":5,"previous":"arima--time-series-analysis.html","next":"vector-autoregression.html"});

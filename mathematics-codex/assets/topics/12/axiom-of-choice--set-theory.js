@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3034","number":3034,"title":"Axiom of choice","section":"Pure Mathematics","depth":5,"previous":"zermelofraenkel-set-theory--set-theory.html","next":"ordinal-number--set-theory.html"});

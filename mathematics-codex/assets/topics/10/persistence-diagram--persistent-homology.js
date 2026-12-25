@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2617","number":2617,"title":"Persistence diagram","section":"Pure Mathematics","depth":6,"previous":"stability-theorem--persistent-homology.html","next":"persistent-landscape--persistent-homology.html"});

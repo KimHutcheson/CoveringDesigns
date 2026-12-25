@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2237","number":2237,"title":"Computational geometry","section":"Pure Mathematics","depth":4,"previous":"mean-curvature-flow.html","next":"computational-geometry--computational-geometry.html"});

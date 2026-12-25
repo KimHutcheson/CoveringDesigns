@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2105","number":2105,"title":"Hermitian manifold","section":"Pure Mathematics","depth":5,"previous":"kahler-manifold.html","next":"complex-differential-geometry.html"});

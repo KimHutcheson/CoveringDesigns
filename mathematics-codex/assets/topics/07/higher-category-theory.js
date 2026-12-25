@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1804","number":1804,"title":"Higher category theory","section":"Pure Mathematics","depth":5,"previous":"abelian-category.html","next":"categories-and-functors.html"});

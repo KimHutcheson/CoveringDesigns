@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0816","number":816,"title":"Birthday problem","section":"Pure Mathematics","depth":5,"previous":"hypergeometric-distribution--research-focus.html","next":"probability-foundations.html"});

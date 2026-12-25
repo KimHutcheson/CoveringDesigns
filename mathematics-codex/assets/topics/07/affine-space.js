@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1952","number":1952,"title":"Affine space","section":"Pure Mathematics","depth":5,"previous":"affine-geometry--affine-geometry.html","next":"affine-transformation.html"});

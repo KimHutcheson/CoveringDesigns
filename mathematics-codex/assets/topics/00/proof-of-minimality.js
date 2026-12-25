@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0119","number":119,"title":"Proof of minimality","section":"Pure Mathematics","depth":9,"previous":"reproducible-certificates.html","next":"wheel-comparison-and-simulation.html"});

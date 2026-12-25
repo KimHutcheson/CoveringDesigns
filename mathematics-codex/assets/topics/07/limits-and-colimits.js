@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1807","number":1807,"title":"Limits And Colimits","section":"Pure Mathematics","depth":5,"previous":"natural-transformations.html","next":"adjunctions-and-monads.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1396","number":1396,"title":"Schauder estimates","section":"Pure Mathematics","depth":7,"previous":"dirichlet-problem.html","next":"parabolic-partial-differential-equation.html"});

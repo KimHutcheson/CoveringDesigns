@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1559","number":1559,"title":"Strange Attractors","section":"Pure Mathematics","depth":6,"previous":"lyapunov-exponents.html","next":"ergodic-theory--dynamical-systems.html"});

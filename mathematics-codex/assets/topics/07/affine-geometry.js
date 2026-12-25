@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1950","number":1950,"title":"Affine geometry","section":"Pure Mathematics","depth":4,"previous":"classical-constructions.html","next":"affine-geometry--affine-geometry.html"});

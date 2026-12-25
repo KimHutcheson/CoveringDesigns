@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3894","number":3894,"title":"Activation function","section":"Applied Mathematics","depth":5,"previous":"backpropagation.html","next":"stochastic-gradient-descent.html"});

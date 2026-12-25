@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1008","number":1008,"title":"Percolation and interacting particles","section":"Pure Mathematics","depth":4,"previous":"brownian-motion--random-walks.html","next":"percolation-theory--percolation-and-interacting-particles.html"});

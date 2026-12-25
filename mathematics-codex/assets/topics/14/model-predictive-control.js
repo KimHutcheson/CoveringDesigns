@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3734","number":3734,"title":"Model predictive control","section":"Applied Mathematics","depth":4,"previous":"linearquadratic-regulator.html","next":"bangbang-control.html"});

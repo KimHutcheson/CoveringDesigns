@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3297","number":3297,"title":"Point estimation","section":"Applied Mathematics","depth":5,"previous":"sampling-distribution.html","next":"interval-estimation.html"});

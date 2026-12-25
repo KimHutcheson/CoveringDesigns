@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2891","number":2891,"title":"Lenstra elliptic-curve factorization","section":"Pure Mathematics","depth":5,"previous":"general-number-field-sieve.html","next":"millerrabin-primality-test.html"});

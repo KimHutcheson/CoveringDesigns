@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1208","number":1208,"title":"Hessian matrix","section":"Pure Mathematics","depth":5,"previous":"jacobian-matrix-and-determinant.html","next":"multiple-integral.html"});

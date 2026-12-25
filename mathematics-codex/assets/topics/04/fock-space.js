@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1062","number":1062,"title":"Fock space","section":"Pure Mathematics","depth":5,"previous":"quantum-stochastic-calculus.html","next":"queueing-and-renewal-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3950","number":3950,"title":"Information Theory","section":"Applied Mathematics","depth":4,"previous":"information-and-communication.html","next":"channel-coding--information-and-communication.html"});

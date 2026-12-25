@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1059","number":1059,"title":"Voiculescu transform","section":"Pure Mathematics","depth":5,"previous":"semicircle-distribution.html","next":"operator-valued-free-probability.html"});

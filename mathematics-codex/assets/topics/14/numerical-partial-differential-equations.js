@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3633","number":3633,"title":"Numerical partial differential equations","section":"Applied Mathematics","depth":4,"previous":"numerical-pdes.html","next":"finite-element-method.html"});

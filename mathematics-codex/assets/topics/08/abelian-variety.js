@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2077","number":2077,"title":"Abelian variety","section":"Pure Mathematics","depth":5,"previous":"algebraic-surface--algebraic-geometry.html","next":"moduli-space--algebraic-geometry.html"});

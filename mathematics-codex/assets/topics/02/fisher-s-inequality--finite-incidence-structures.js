@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0591","number":591,"title":"Fisher's inequality","section":"Pure Mathematics","depth":5,"previous":"symmetric-design--finite-incidence-structures.html","next":"bruckryserchowla-theorem--finite-incidence-structures.html"});

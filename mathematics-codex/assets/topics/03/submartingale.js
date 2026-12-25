@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0924","number":924,"title":"Submartingale","section":"Pure Mathematics","depth":5,"previous":"doob-s-martingale-inequality--martingale-theory.html","next":"supermartingale.html"});

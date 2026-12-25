@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2619","number":2619,"title":"Homology computation","section":"Pure Mathematics","depth":5,"previous":"persistent-landscape--persistent-homology.html","next":"mesh-generation.html"});

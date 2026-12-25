@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3733","number":3733,"title":"Linear–quadratic regulator","section":"Applied Mathematics","depth":4,"previous":"bellman-equation.html","next":"model-predictive-control.html"});

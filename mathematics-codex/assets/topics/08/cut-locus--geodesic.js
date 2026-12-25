@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2023","number":2023,"title":"Cut locus","section":"Pure Mathematics","depth":7,"previous":"geodesic-completeness--geodesic.html","next":"jacobi-field--geodesic.html"});

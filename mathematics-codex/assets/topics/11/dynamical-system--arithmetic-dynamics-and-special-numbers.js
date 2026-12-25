@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2937","number":2937,"title":"Dynamical system","section":"Pure Mathematics","depth":5,"previous":"arithmetic-dynamics.html","next":"phase-space--dynamical-system.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1025","number":1025,"title":"Gärtner–Ellis theorem","section":"Pure Mathematics","depth":5,"previous":"varadhan-s-lemma.html","next":"freidlinwentzell-theorem.html"});

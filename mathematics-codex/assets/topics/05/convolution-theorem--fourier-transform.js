@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1360","number":1360,"title":"Convolution theorem","section":"Pure Mathematics","depth":6,"previous":"plancherel-theorem--fourier-transform.html","next":"fourier-multiplier--fourier-transform.html"});

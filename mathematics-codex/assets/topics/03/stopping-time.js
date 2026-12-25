@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0916","number":916,"title":"Stopping time","section":"Pure Mathematics","depth":6,"previous":"filtration-probability-theory.html","next":"optional-stopping-theorem.html"});

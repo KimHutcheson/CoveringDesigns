@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0390","number":390,"title":"Exponential generating function","section":"Pure Mathematics","depth":6,"previous":"ordinary-generating-function.html","next":"probability-generating-function.html"});

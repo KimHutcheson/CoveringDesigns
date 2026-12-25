@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1480","number":1480,"title":"Test function","section":"Pure Mathematics","depth":5,"previous":"distribution-mathematics--distribution-theory.html","next":"weak-derivative--distribution-theory.html"});

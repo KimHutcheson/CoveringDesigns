@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1384","number":1384,"title":"Boundary Value Problems","section":"Pure Mathematics","depth":5,"previous":"initial-value-problems.html","next":"existence-and-uniqueness.html"});

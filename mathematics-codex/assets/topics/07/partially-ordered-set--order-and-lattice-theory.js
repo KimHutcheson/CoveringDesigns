@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1884","number":1884,"title":"Partially ordered set","section":"Pure Mathematics","depth":5,"previous":"order-and-lattice-theory.html","next":"lattice-order.html"});

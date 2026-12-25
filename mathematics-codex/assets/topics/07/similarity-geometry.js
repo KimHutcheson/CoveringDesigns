@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1940","number":1940,"title":"Similarity (geometry)","section":"Pure Mathematics","depth":5,"previous":"congruence-geometry.html","next":"pythagorean-theorem.html"});

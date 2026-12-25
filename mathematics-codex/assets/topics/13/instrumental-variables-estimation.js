@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3434","number":3434,"title":"Instrumental variables estimation","section":"Applied Mathematics","depth":5,"previous":"confounding--causal-inference.html","next":"propensity-score-matching.html"});

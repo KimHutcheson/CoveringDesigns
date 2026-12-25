@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2751","number":2751,"title":"Arithmetic geometry","section":"Pure Mathematics","depth":4,"previous":"transcendental-number.html","next":"rational-point--arithmetic-geometry.html"});

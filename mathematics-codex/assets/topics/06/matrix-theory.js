@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1606","number":1606,"title":"Matrix Theory","section":"Pure Mathematics","depth":5,"previous":"dual-spaces.html","next":"matrix-decompositions--matrix-theory.html"});

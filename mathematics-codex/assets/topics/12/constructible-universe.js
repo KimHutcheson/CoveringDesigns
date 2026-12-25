@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3071","number":3071,"title":"Constructible universe","section":"Pure Mathematics","depth":5,"previous":"iterated-forcing.html","next":"large-cardinals--mathematical-logic.html"});

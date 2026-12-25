@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2687","number":2687,"title":"Functional equation (L-function)","section":"Pure Mathematics","depth":6,"previous":"critical-strip.html","next":"zeta-function-regularization.html"});

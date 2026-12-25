@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1026","number":1026,"title":"Freidlin–Wentzell theorem","section":"Pure Mathematics","depth":5,"previous":"gartnerellis-theorem.html","next":"concentration-inequality--large-deviations.html"});

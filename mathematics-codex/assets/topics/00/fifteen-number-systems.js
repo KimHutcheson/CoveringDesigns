@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0169","number":169,"title":"Fifteen number systems","section":"Pure Mathematics","depth":8,"previous":"thirteen-number-systems.html","next":"twenty-number-systems.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2748","number":2748,"title":"Markov spectrum","section":"Pure Mathematics","depth":5,"previous":"simultaneous-diophantine-approximation.html","next":"badly-approximable-number.html"});

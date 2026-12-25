@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1434","number":1434,"title":"Riemann problem","section":"Pure Mathematics","depth":6,"previous":"hyperbolic-conservation-law--hyperbolic-partial-differential-equation.html","next":"heat-equation--partial-differential-equations.html"});

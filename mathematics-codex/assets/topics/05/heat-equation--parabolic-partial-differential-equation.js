@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1422","number":1422,"title":"Heat equation","section":"Pure Mathematics","depth":6,"previous":"parabolic-partial-differential-equation--partial-differential-equations.html","next":"diffusion-equation--parabolic-partial-differential-equation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2383","number":2383,"title":"Cellular homology","section":"Pure Mathematics","depth":5,"previous":"cohomology-rings.html","next":"exact-sequence--algebraic-topology.html"});

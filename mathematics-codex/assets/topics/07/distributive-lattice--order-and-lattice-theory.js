@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1887","number":1887,"title":"Distributive lattice","section":"Pure Mathematics","depth":5,"previous":"boolean-algebra-structure.html","next":"complete-lattice.html"});

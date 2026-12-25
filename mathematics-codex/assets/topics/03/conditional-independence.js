@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0878","number":878,"title":"Conditional independence","section":"Pure Mathematics","depth":5,"previous":"doobdynkin-lemma.html","next":"bayesian-probability.html"});

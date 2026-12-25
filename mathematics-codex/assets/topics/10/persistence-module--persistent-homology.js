@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2613","number":2613,"title":"Persistence module","section":"Pure Mathematics","depth":6,"previous":"persistent-homology--computational-topology.html","next":"barcode-topology--persistent-homology.html"});

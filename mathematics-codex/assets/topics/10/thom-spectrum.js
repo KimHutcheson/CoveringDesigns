@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2594","number":2594,"title":"Thom spectrum","section":"Pure Mathematics","depth":5,"previous":"stable-homotopy-groups-of-spheres.html","next":"chromatic-homotopy-theory.html"});

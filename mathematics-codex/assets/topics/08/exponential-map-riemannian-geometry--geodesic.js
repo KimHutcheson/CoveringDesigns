@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2021","number":2021,"title":"Exponential map (Riemannian geometry)","section":"Pure Mathematics","depth":7,"previous":"geodesic-equation--geodesic.html","next":"geodesic-completeness--geodesic.html"});

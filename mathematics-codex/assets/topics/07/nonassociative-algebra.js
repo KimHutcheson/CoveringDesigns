@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1856","number":1856,"title":"Nonassociative algebra","section":"Pure Mathematics","depth":4,"previous":"trace-methods.html","next":"non-associative-algebra.html"});

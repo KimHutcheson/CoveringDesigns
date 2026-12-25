@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3199","number":3199,"title":"Invariant (computer science)","section":"Pure Mathematics","depth":6,"previous":"hoare-logic.html","next":"proof-assistant--formal-verification.html"});

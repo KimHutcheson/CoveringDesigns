@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3574","number":3574,"title":"Vector autoregression","section":"Applied Mathematics","depth":5,"previous":"cointegration--econometrics.html","next":"generalized-method-of-moments.html"});

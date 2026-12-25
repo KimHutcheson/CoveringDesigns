@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3217","number":3217,"title":"Gödel numbering","section":"Pure Mathematics","depth":6,"previous":"godel-s-incompleteness-theorems.html","next":"consistency-logic.html"});

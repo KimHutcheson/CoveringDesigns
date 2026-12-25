@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2194","number":2194,"title":"Hyperbolic geometry","section":"Pure Mathematics","depth":5,"previous":"non-euclidean-geometry.html","next":"elliptic-geometry.html"});

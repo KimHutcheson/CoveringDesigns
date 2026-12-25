@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0134","number":134,"title":"Equal number of lines","section":"Pure Mathematics","depth":9,"previous":"fair-comparison.html","next":"identical-draw-sequence.html"});

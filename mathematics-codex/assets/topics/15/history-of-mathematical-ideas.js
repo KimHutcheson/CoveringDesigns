@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3978","number":3978,"title":"History Of Mathematical Ideas","section":"History And Education","depth":4,"previous":"historical-correspondence.html","next":"historiography.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2022","number":2022,"title":"Geodesic completeness","section":"Pure Mathematics","depth":7,"previous":"exponential-map-riemannian-geometry--geodesic.html","next":"cut-locus--geodesic.html"});

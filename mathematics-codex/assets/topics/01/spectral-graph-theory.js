@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0480","number":480,"title":"Spectral graph theory","section":"Pure Mathematics","depth":4,"previous":"graph-traversal.html","next":"spectral-graph-theory--spectral-graph-theory.html"});

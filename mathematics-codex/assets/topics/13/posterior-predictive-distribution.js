@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3340","number":3340,"title":"Posterior predictive distribution","section":"Applied Mathematics","depth":6,"previous":"credible-interval.html","next":"bayesian-model-comparison.html"});

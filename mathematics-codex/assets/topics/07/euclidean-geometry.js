@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1934","number":1934,"title":"Euclidean geometry","section":"Pure Mathematics","depth":4,"previous":"fractal-geometry.html","next":"euclidean-geometry--euclidean-geometry.html"});

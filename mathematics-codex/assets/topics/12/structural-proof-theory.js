@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3006","number":3006,"title":"Structural proof theory","section":"Pure Mathematics","depth":5,"previous":"gentzen-s-consistency-proof.html","next":"proof-normalization.html"});

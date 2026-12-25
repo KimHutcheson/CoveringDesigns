@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0845","number":845,"title":"Probability distribution","section":"Pure Mathematics","depth":5,"previous":"probability-distributions.html","next":"bernoulli-distribution.html"});

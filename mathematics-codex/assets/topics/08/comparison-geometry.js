@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2041","number":2041,"title":"Comparison geometry","section":"Pure Mathematics","depth":5,"previous":"hopfrinow-theorem--riemannian-geometry.html","next":"sectional-curvature--riemannian-geometry.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3482","number":3482,"title":"Clinical trial","section":"Applied Mathematics","depth":5,"previous":"cox-proportional-hazards-model.html","next":"casecontrol-study.html"});

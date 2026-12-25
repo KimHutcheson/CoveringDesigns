@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1928","number":1928,"title":"Collapsing triangles","section":"Pure Mathematics","depth":5,"previous":"disappearing-square-puzzle.html","next":"coin-rotation-paradox.html"});

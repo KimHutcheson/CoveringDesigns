@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3962","number":3962,"title":"Climate And Earth Systems","section":"Applied Mathematics","depth":4,"previous":"interdisciplinary-modeling.html","next":"transportation-modeling.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1703","number":1703,"title":"Jacobson radical","section":"Pure Mathematics","depth":5,"previous":"polynomial-ring--ring-theory.html","next":"noncommutative-ring.html"});

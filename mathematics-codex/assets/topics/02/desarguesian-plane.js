@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0572","number":572,"title":"Desarguesian plane","section":"Pure Mathematics","depth":6,"previous":"projective-plane--finite-projective-plane.html","next":"bruckryserchowla-theorem.html"});

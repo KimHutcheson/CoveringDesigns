@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3049","number":3049,"title":"Projective hierarchy","section":"Pure Mathematics","depth":5,"previous":"borel-hierarchy.html","next":"analytic-set--descriptive-set-theory.html"});

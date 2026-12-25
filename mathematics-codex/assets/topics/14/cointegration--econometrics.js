@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3573","number":3573,"title":"Cointegration","section":"Applied Mathematics","depth":5,"previous":"autocorrelation--econometrics.html","next":"vector-autoregression--econometrics.html"});

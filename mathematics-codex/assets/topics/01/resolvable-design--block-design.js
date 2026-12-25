@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0342","number":342,"title":"Resolvable design","section":"Pure Mathematics","depth":6,"previous":"symmetric-design--block-design.html","next":"pairwise-balanced-design--block-design.html"});

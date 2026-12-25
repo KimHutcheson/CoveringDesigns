@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1092","number":1092,"title":"Control variate","section":"Pure Mathematics","depth":6,"previous":"quasi-monte-carlo-method.html","next":"markov-chain-monte-carlo--monte-carlo-and-simulation.html"});

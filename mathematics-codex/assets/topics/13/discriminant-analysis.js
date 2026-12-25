@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3393","number":3393,"title":"Discriminant analysis","section":"Applied Mathematics","depth":5,"previous":"canonical-correlation.html","next":"cluster-analysis.html"});

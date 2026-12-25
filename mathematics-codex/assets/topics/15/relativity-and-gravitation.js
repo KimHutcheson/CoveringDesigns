@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3794","number":3794,"title":"Relativity And Gravitation","section":"Applied Mathematics","depth":4,"previous":"quantum-mathematics.html","next":"field-theory--mathematical-physics.html"});

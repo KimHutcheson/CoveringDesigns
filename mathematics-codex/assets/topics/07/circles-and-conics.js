@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1948","number":1948,"title":"Circles And Conics","section":"Pure Mathematics","depth":5,"previous":"congruence-and-similarity.html","next":"classical-constructions.html"});

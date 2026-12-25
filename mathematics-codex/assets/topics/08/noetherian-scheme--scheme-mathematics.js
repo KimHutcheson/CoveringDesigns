@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2071","number":2071,"title":"Noetherian scheme","section":"Pure Mathematics","depth":6,"previous":"fiber-product-of-schemes--scheme-mathematics.html","next":"etale-morphism--scheme-mathematics.html"});

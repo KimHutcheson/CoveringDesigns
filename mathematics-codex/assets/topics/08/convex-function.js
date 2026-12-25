@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2135","number":2135,"title":"Convex function","section":"Pure Mathematics","depth":6,"previous":"supporting-hyperplane.html","next":"separating-hyperplane-theorem.html"});

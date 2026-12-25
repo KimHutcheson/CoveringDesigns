@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1663","number":1663,"title":"Solvable group","section":"Pure Mathematics","depth":5,"previous":"classification-of-finite-simple-groups.html","next":"nilpotent-group.html"});

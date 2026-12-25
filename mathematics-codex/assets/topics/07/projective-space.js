@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1964","number":1964,"title":"Projective space","section":"Pure Mathematics","depth":5,"previous":"projective-plane--projective-geometry.html","next":"homogeneous-coordinates.html"});

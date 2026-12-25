@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1486","number":1486,"title":"Green's function","section":"Pure Mathematics","depth":5,"previous":"fundamental-solution.html","next":"sobolev-space--distribution-theory.html"});

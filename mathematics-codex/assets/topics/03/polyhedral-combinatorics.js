@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0788","number":788,"title":"Polyhedral Combinatorics","section":"Pure Mathematics","depth":5,"previous":"affine-planes--finite-geometries.html","next":"geometric-hypergraphs.html"});

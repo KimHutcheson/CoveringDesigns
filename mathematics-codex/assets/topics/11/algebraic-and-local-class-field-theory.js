@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2838","number":2838,"title":"Algebraic and local class field theory","section":"Pure Mathematics","depth":4,"previous":"p-adic-l-functions.html","next":"class-field-theory--algebraic-and-local-class-field-theory.html"});

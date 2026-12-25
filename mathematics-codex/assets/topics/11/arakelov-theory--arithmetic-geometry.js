@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2765","number":2765,"title":"Arakelov theory","section":"Pure Mathematics","depth":5,"previous":"algebraic-number-field.html","next":"height-function--arithmetic-geometry.html"});

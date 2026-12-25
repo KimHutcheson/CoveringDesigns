@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0463","number":463,"title":"Erdős–Stone theorem","section":"Pure Mathematics","depth":5,"previous":"canonical-ramsey-theorem.html","next":"mantel-s-theorem--extremal-graph-theory.html"});

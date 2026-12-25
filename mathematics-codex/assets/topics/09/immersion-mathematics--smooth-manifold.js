@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2428","number":2428,"title":"Immersion (mathematics)","section":"Pure Mathematics","depth":6,"previous":"cotangent-space--smooth-manifold.html","next":"embedding--smooth-manifold.html"});

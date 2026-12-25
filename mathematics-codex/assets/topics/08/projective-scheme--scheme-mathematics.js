@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2068","number":2068,"title":"Projective scheme","section":"Pure Mathematics","depth":6,"previous":"affine-scheme--scheme-mathematics.html","next":"structure-sheaf--scheme-mathematics.html"});

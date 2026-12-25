@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3581","number":3581,"title":"Statistical decision theory","section":"Applied Mathematics","depth":5,"previous":"information-criterion.html","next":"minimax-estimator.html"});

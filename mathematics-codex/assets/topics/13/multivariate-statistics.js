@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3388","number":3388,"title":"Multivariate statistics","section":"Applied Mathematics","depth":4,"previous":"permutation-tests.html","next":"multivariate-statistics--multivariate-statistics.html"});

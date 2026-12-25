@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3827","number":3827,"title":"Minkowski spacetime","section":"Applied Mathematics","depth":4,"previous":"gravitational-wave--general-relativity.html","next":"lorentz-transformation.html"});

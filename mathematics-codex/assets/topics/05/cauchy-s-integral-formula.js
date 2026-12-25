@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1304","number":1304,"title":"Cauchy's integral formula","section":"Pure Mathematics","depth":5,"previous":"cauchy-s-integral-theorem.html","next":"residue-theorem--complex-analysis.html"});

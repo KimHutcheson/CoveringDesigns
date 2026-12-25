@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3362","number":3362,"title":"Ridge regression","section":"Applied Mathematics","depth":6,"previous":"residual-numerical-analysis.html","next":"lasso-statistics.html"});

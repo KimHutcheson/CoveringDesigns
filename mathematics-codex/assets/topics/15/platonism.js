@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3981","number":3981,"title":"Platonism","section":"History And Education","depth":4,"previous":"philosophy-of-mathematics--history-and-education.html","next":"formalism.html"});

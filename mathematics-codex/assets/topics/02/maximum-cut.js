@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0686","number":686,"title":"Maximum cut","section":"Pure Mathematics","depth":5,"previous":"knapsack-problem--combinatorial-optimization.html","next":"assignment-problem.html"});

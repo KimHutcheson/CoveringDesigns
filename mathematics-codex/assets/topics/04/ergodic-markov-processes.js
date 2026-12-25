@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1114","number":1114,"title":"Ergodic Markov Processes","section":"Pure Mathematics","depth":5,"previous":"stationary-distributions.html","next":"markov-decision-processes.html"});

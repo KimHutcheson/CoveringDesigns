@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2799","number":2799,"title":"Eisenstein series","section":"Pure Mathematics","depth":5,"previous":"cusp-form--modular-forms.html","next":"hecke-operator--modular-forms.html"});

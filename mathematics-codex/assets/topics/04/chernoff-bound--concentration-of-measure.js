@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1036","number":1036,"title":"Chernoff bound","section":"Pure Mathematics","depth":5,"previous":"mcdiarmid-s-inequality.html","next":"talagrand-s-concentration-inequality.html"});

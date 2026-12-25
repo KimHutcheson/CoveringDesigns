@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3541","number":3541,"title":"Jackknife resampling","section":"Applied Mathematics","depth":5,"previous":"bootstrap-statistics--computational-statistics.html","next":"monte-carlo-method--computational-statistics.html"});

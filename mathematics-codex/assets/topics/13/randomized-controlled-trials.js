@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3442","number":3442,"title":"Randomized Controlled Trials","section":"Applied Mathematics","depth":5,"previous":"instrumental-variables.html","next":"experimental-design.html"});

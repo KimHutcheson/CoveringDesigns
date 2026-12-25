@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3027","number":3027,"title":"Zermelo–Fraenkel set theory","section":"Pure Mathematics","depth":6,"previous":"set-theory--set-theory.html","next":"axiom-of-choice.html"});

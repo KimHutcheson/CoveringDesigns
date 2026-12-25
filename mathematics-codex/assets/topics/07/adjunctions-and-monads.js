@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1808","number":1808,"title":"Adjunctions And Monads","section":"Pure Mathematics","depth":5,"previous":"limits-and-colimits.html","next":"universal-properties.html"});

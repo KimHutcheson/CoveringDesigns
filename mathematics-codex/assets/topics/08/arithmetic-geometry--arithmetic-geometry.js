@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2085","number":2085,"title":"Arithmetic geometry","section":"Pure Mathematics","depth":5,"previous":"arithmetic-geometry.html","next":"diophantine-geometry.html"});

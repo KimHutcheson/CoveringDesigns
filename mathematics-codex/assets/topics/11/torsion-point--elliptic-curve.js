@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2757","number":2757,"title":"Torsion point","section":"Pure Mathematics","depth":6,"previous":"isogeny--elliptic-curve.html","next":"elliptic-curve-cryptography--elliptic-curve.html"});

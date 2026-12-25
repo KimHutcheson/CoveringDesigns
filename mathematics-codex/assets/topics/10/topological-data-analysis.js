@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2572","number":2572,"title":"Topological data analysis","section":"Pure Mathematics","depth":5,"previous":"persistent-landscape.html","next":"mapper-algorithm.html"});

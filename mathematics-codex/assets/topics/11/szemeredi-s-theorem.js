@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2915","number":2915,"title":"Szemerédi's theorem","section":"Pure Mathematics","depth":5,"previous":"arithmetic-combinatorics--arithmetic-combinatorics.html","next":"greentao-theorem.html"});

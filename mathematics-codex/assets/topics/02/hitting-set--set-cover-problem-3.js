@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0683","number":683,"title":"Hitting set","section":"Pure Mathematics","depth":6,"previous":"knapsack-problem--integer-programming-4.html","next":"traveling-salesman-problem.html"});

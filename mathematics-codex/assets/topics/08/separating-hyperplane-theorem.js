@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2136","number":2136,"title":"Separating hyperplane theorem","section":"Pure Mathematics","depth":6,"previous":"convex-function.html","next":"caratheodory-s-theorem-convex-hull.html"});

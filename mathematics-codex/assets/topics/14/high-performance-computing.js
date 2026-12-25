@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3651","number":3651,"title":"High-performance computing","section":"Applied Mathematics","depth":4,"previous":"computational-science.html","next":"parallel-computing.html"});

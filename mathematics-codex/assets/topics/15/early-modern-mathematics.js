@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3971","number":3971,"title":"Early Modern Mathematics","section":"History And Education","depth":4,"previous":"medieval-mathematics.html","next":"nineteenth-century-mathematics.html"});

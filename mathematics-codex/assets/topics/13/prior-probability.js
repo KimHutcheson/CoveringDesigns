@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3336","number":3336,"title":"Prior probability","section":"Applied Mathematics","depth":6,"previous":"bayesian-inference.html","next":"posterior-probability.html"});

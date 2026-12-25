@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2240","number":2240,"title":"Line segment intersection","section":"Pure Mathematics","depth":5,"previous":"convex-hull-algorithms.html","next":"voronoi-diagram--computational-geometry.html"});

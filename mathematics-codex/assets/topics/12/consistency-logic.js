@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3218","number":3218,"title":"Consistency (logic)","section":"Pure Mathematics","depth":6,"previous":"godel-numbering.html","next":"formal-system--godel-s-incompleteness-theorems.html"});

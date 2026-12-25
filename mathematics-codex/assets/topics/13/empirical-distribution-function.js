@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3383","number":3383,"title":"Empirical distribution function","section":"Applied Mathematics","depth":5,"previous":"permutation-test.html","next":"rank-tests.html"});

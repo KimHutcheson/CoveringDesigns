@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3775","number":3775,"title":"Quantum mechanics","section":"Applied Mathematics","depth":4,"previous":"hamiltonian-mechanics.html","next":"statistical-mechanics.html"});

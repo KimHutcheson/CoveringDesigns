@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1423","number":1423,"title":"Diffusion equation","section":"Pure Mathematics","depth":6,"previous":"heat-equation--parabolic-partial-differential-equation.html","next":"maximum-principle--parabolic-partial-differential-equation-2.html"});

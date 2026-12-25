@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0356","number":356,"title":"Pigeonhole principle","section":"Pure Mathematics","depth":5,"previous":"the-twelvefold-way--research-focus.html","next":"generating-functions.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2452","number":2452,"title":"Link (knot theory)","section":"Pure Mathematics","depth":5,"previous":"knot-complement--knot-theory.html","next":"homeomorphism--geometric-topology.html"});

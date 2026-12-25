@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3331","number":3331,"title":"Neyman–Pearson lemma","section":"Applied Mathematics","depth":5,"previous":"type-i-and-type-ii-errors--frequentist-inference.html","next":"likelihood-ratio-test.html"});

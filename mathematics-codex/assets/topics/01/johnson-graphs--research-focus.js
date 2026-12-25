@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0364","number":364,"title":"Johnson graphs","section":"Pure Mathematics","depth":5,"previous":"fano-plane--research-focus.html","next":"set-cover-problem--research-focus.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3986","number":3986,"title":"Mathematics Education","section":"History And Education","depth":3,"previous":"epistemology-of-mathematics.html","next":"elementary-mathematics-education.html"});

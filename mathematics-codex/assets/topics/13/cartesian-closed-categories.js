@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3264","number":3264,"title":"Cartesian Closed Categories","section":"Pure Mathematics","depth":5,"previous":"categorical-semantics.html","next":"higher-topos-theory.html"});

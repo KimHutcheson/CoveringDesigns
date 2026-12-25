@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3937","number":3937,"title":"Systems And Complexity","section":"Applied Mathematics","depth":3,"previous":"global-optimization--mathematical-optimization.html","next":"systems-theory.html"});

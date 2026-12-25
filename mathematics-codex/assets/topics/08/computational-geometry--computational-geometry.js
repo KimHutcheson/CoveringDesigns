@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2238","number":2238,"title":"Computational geometry","section":"Pure Mathematics","depth":5,"previous":"computational-geometry.html","next":"convex-hull-algorithms.html"});

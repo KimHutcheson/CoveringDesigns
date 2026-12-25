@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3481","number":3481,"title":"Cox proportional hazards model","section":"Applied Mathematics","depth":5,"previous":"kaplanmeier-estimator.html","next":"clinical-trial.html"});

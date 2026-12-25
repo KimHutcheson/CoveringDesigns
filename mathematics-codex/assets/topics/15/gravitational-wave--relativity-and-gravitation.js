@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3838","number":3838,"title":"Gravitational wave","section":"Applied Mathematics","depth":4,"previous":"hopfrinow-theorem--geodesic-2.html","next":"differential-geometry--relativity-and-gravitation.html"});

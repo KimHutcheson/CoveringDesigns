@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2599","number":2599,"title":"Site (mathematics)","section":"Pure Mathematics","depth":5,"previous":"grothendieck-topology.html","next":"sheaf-mathematics--categorical-topology.html"});

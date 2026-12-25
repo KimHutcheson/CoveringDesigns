@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2297","number":2297,"title":"Symplectic Manifolds","section":"Pure Mathematics","depth":5,"previous":"symplectic-and-contact-geometry.html","next":"hamiltonian-geometry.html"});

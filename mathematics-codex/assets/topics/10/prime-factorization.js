@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2649","number":2649,"title":"Prime factorization","section":"Pure Mathematics","depth":6,"previous":"prime-number.html","next":"fundamental-theorem-of-arithmetic.html"});

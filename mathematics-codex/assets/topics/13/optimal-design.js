@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3449","number":3449,"title":"Optimal design","section":"Applied Mathematics","depth":6,"previous":"analysis-of-variance.html","next":"response-surface-methodology.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1460","number":1460,"title":"Viscosity solution","section":"Pure Mathematics","depth":5,"previous":"shock-wave--nonlinear-pdes.html","next":"entropy-solution.html"});

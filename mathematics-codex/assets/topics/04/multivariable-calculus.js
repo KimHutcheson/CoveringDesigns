@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1200","number":1200,"title":"Multivariable Calculus","section":"Pure Mathematics","depth":5,"previous":"limits-and-continuity.html","next":"vector-calculus.html"});

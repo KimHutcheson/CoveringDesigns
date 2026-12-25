@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2585","number":2585,"title":"Homological and stable topology","section":"Pure Mathematics","depth":4,"previous":"computational-homology.html","next":"stable-homotopy-category.html"});

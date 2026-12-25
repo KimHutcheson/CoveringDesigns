@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3904","number":3904,"title":"Deep learning","section":"Applied Mathematics","depth":4,"previous":"probabilistic-graphical-model.html","next":"optimization-for-learning.html"});

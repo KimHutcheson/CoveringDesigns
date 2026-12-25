@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1316","number":1316,"title":"Meromorphic function","section":"Pure Mathematics","depth":5,"previous":"moduli-space-of-curves.html","next":"argument-principle.html"});

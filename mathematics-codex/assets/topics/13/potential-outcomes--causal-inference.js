@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3430","number":3430,"title":"Potential outcomes","section":"Applied Mathematics","depth":5,"previous":"propensity-score.html","next":"randomized-controlled-trial--causal-inference.html"});

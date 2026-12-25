@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1041","number":1041,"title":"Random matrices","section":"Pure Mathematics","depth":4,"previous":"sub-gaussian-distribution.html","next":"random-matrix-theory.html"});

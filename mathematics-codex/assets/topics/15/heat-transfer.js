@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3811","number":3811,"title":"Heat Transfer","section":"Applied Mathematics","depth":4,"previous":"rheology.html","next":"relativity-and-gravitation--applied-mathematics.html"});

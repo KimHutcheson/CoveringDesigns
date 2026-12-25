@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0736","number":736,"title":"Substitution system","section":"Pure Mathematics","depth":5,"previous":"combinatorial-pattern-matching.html","next":"word-equation.html"});

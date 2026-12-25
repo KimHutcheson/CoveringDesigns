@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3231","number":3231,"title":"Constructive Mathematics","section":"Pure Mathematics","depth":5,"previous":"godel-incompleteness.html","next":"reverse-mathematics--mathematical-logic.html"});

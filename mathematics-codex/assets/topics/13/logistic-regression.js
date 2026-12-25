@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3359","number":3359,"title":"Logistic regression","section":"Applied Mathematics","depth":6,"previous":"linear-regression.html","next":"generalized-linear-model.html"});

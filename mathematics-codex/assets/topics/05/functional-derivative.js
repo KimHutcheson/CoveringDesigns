@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1471","number":1471,"title":"Functional derivative","section":"Pure Mathematics","depth":5,"previous":"direct-method-in-the-calculus-of-variations.html","next":"first-variation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2426","number":2426,"title":"Tangent space","section":"Pure Mathematics","depth":6,"previous":"atlas-topology--smooth-manifold.html","next":"cotangent-space--smooth-manifold.html"});

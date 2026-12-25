@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0082","number":82,"title":"Algebraic constructions","section":"Pure Mathematics","depth":8,"previous":"balanced-incomplete-block-designs.html","next":"cyclic-shifts.html"});

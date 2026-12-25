@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0222","number":222,"title":"Covering designs","section":"Pure Mathematics","depth":7,"previous":"full-and-reduced-systems--wheel-design-and-construction.html","next":"if-x-then-y-guarantees--wheel-design-and-construction.html"});

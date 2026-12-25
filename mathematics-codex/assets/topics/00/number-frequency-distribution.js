@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0154","number":154,"title":"Number frequency distribution","section":"Pure Mathematics","depth":8,"previous":"lotto-result-ingestion.html","next":"pair-cooccurrence-heatmap.html"});

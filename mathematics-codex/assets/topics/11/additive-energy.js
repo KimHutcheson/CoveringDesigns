@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2918","number":2918,"title":"Additive energy","section":"Pure Mathematics","depth":5,"previous":"roth-s-theorem-on-arithmetic-progressions.html","next":"freiman-s-theorem--arithmetic-combinatorics.html"});

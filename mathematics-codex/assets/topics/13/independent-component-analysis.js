@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3396","number":3396,"title":"Independent component analysis","section":"Applied Mathematics","depth":5,"previous":"multidimensional-scaling.html","next":"covariance-matrix.html"});

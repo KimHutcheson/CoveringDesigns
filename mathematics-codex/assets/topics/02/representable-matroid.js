@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0616","number":616,"title":"Representable matroid","section":"Pure Mathematics","depth":5,"previous":"graphic-matroid.html","next":"matroid-intersection--matroid-theory.html"});

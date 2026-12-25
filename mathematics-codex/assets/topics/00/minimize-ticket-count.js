@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0063","number":63,"title":"Minimize ticket count","section":"Pure Mathematics","depth":9,"previous":"optimization-objectives.html","next":"maximize-coverage-at-fixed-cost.html"});

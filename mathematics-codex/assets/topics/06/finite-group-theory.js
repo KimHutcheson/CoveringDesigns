@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1661","number":1661,"title":"Finite group theory","section":"Pure Mathematics","depth":4,"previous":"structure-theory.html","next":"classification-of-finite-simple-groups.html"});

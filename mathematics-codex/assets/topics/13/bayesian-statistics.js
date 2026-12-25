@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3334","number":3334,"title":"Bayesian statistics","section":"Applied Mathematics","depth":4,"previous":"fisher-information.html","next":"bayesian-inference.html"});

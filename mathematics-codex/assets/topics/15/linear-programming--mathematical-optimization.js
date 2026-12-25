@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3932","number":3932,"title":"Linear Programming","section":"Applied Mathematics","depth":4,"previous":"mathematical-optimization--applied-mathematics.html","next":"integer-programming--mathematical-optimization.html"});

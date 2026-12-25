@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2152","number":2152,"title":"Finite geometry","section":"Pure Mathematics","depth":4,"previous":"brunn-minkowski-theory.html","next":"finite-geometry--finite-geometry.html"});

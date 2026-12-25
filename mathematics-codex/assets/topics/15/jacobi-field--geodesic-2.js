@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3836","number":3836,"title":"Jacobi field","section":"Applied Mathematics","depth":5,"previous":"cut-locus--geodesic-2.html","next":"hopfrinow-theorem--geodesic-2.html"});

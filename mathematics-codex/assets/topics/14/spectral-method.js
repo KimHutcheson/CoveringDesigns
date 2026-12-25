@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3643","number":3643,"title":"Spectral method","section":"Applied Mathematics","depth":4,"previous":"finite-difference-method--numerical-pdes.html","next":"method-of-lines.html"});

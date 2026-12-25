@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3650","number":3650,"title":"Computational science","section":"Applied Mathematics","depth":4,"previous":"scientific-computing.html","next":"high-performance-computing.html"});

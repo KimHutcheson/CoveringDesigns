@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2057","number":2057,"title":"Moment map","section":"Pure Mathematics","depth":5,"previous":"darboux-s-theorem--symplectic-geometry.html","next":"lagrangian-submanifold--symplectic-geometry.html"});

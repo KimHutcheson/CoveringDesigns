@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3285","number":3285,"title":"Binary raster plots","section":"Applied Mathematics","depth":5,"previous":"expected-value-and-variance.html","next":"autocorrelation--research-focus.html"});

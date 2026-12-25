@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1325","number":1325,"title":"Several complex variables","section":"Pure Mathematics","depth":5,"previous":"several-complex-variables--analysis.html","next":"holomorphic-domain.html"});

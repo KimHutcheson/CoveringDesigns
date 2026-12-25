@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3792","number":3792,"title":"Quantum field theory","section":"Applied Mathematics","depth":4,"previous":"gravitational-wave.html","next":"quantum-mathematics.html"});

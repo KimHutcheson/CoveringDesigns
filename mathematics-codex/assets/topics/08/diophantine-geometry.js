@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2086","number":2086,"title":"Diophantine geometry","section":"Pure Mathematics","depth":5,"previous":"arithmetic-geometry--arithmetic-geometry.html","next":"elliptic-curve.html"});

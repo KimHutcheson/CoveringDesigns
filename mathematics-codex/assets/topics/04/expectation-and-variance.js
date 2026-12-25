@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1106","number":1106,"title":"Expectation And Variance","section":"Pure Mathematics","depth":5,"previous":"joint-distributions.html","next":"characteristic-functions.html"});

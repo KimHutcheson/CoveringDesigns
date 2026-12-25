@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3754","number":3754,"title":"Dynamical system","section":"Applied Mathematics","depth":4,"previous":"dynamical-systems--applied-mathematics.html","next":"phase-space--dynamical-system-2.html"});

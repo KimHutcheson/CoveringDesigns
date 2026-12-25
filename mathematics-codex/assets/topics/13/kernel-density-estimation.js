@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3375","number":3375,"title":"Kernel density estimation","section":"Applied Mathematics","depth":5,"previous":"nonparametric-statistics--nonparametric-statistics.html","next":"rank-statistic.html"});

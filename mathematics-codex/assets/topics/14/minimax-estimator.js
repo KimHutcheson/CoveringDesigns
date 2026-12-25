@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3582","number":3582,"title":"Minimax estimator","section":"Applied Mathematics","depth":5,"previous":"statistical-decision-theory.html","next":"loss-function.html"});

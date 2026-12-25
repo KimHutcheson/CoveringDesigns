@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2605","number":2605,"title":"Compactly generated space","section":"Pure Mathematics","depth":5,"previous":"stone-duality.html","next":"cartesian-closed-category.html"});

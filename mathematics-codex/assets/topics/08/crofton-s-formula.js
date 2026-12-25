@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2217","number":2217,"title":"Crofton's formula","section":"Pure Mathematics","depth":5,"previous":"integral-geometry--integral-geometry.html","next":"geometric-probability.html"});

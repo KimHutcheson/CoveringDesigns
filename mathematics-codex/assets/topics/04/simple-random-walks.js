@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1127","number":1127,"title":"Simple Random Walks","section":"Pure Mathematics","depth":5,"previous":"random-walks-and-percolation.html","next":"recurrence-and-transience.html"});

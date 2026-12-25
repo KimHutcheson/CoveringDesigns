@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3977","number":3977,"title":"Historical Correspondence","section":"History And Education","depth":4,"previous":"institutional-histories.html","next":"history-of-mathematical-ideas.html"});

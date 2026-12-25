@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2219","number":2219,"title":"Kinematic formula","section":"Pure Mathematics","depth":5,"previous":"geometric-probability.html","next":"radon-transform--integral-geometry.html"});

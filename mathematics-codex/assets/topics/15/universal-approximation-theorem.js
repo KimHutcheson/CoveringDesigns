@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3898","number":3898,"title":"Universal approximation theorem","section":"Applied Mathematics","depth":5,"previous":"transformer-deep-learning-architecture.html","next":"backpropagation--machine-learning-mathematics.html"});

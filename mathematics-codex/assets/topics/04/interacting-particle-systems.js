@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1131","number":1131,"title":"Interacting Particle Systems","section":"Pure Mathematics","depth":5,"previous":"percolation-thresholds.html","next":"advanced-probability.html"});

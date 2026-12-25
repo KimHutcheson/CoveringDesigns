@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2273","number":2273,"title":"Statistical manifold","section":"Pure Mathematics","depth":5,"previous":"fisher-information-metric.html","next":"contact-geometry.html"});

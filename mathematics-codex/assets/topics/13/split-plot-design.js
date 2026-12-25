@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3459","number":3459,"title":"Split-plot design","section":"Applied Mathematics","depth":5,"previous":"plackettburman-design.html","next":"factorial-designs.html"});

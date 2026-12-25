@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0151","number":151,"title":"Historical draw data","section":"Pure Mathematics","depth":7,"previous":"performance-benchmarks.html","next":"sql-server-draw-database.html"});

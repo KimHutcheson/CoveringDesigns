@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2139","number":2139,"title":"Convex hull","section":"Pure Mathematics","depth":5,"previous":"convex-body.html","next":"supporting-hyperplane--convex-geometry.html"});

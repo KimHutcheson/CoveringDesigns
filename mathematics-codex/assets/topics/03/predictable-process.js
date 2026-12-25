@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0927","number":927,"title":"Predictable process","section":"Pure Mathematics","depth":5,"previous":"quadratic-variation--martingale-theory.html","next":"filtration-probability-theory--martingale-theory.html"});

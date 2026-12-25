@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3464","number":3464,"title":"Survey sampling","section":"Applied Mathematics","depth":4,"previous":"sequential-experiments.html","next":"survey-sampling--survey-sampling.html"});

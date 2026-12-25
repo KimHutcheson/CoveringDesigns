@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2991","number":2991,"title":"Quantifier (logic)","section":"Pure Mathematics","depth":5,"previous":"predicate-mathematical-logic--first-order-logic.html","next":"syntax-logic.html"});

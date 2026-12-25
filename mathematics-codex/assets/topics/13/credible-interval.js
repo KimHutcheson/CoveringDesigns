@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3339","number":3339,"title":"Credible interval","section":"Applied Mathematics","depth":6,"previous":"bayes-factor.html","next":"posterior-predictive-distribution.html"});

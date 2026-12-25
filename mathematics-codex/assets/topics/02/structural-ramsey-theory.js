@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0645","number":645,"title":"Structural Ramsey Theory","section":"Pure Mathematics","depth":5,"previous":"infinite-ramsey-theory.html","next":"van-der-waerden-theory.html"});

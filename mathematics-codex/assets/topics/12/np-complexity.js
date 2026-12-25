@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3109","number":3109,"title":"NP (complexity)","section":"Pure Mathematics","depth":5,"previous":"p-complexity.html","next":"np-completeness--computational-complexity.html"});

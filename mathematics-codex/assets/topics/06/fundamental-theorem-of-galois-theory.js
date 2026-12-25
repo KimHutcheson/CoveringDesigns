@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1745","number":1745,"title":"Fundamental theorem of Galois theory","section":"Pure Mathematics","depth":5,"previous":"galois-correspondence.html","next":"galois-extension.html"});

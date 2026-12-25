@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1115","number":1115,"title":"Markov Decision Processes","section":"Pure Mathematics","depth":5,"previous":"ergodic-markov-processes.html","next":"stochastic-analysis.html"});

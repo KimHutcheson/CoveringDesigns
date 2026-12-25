@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0670","number":670,"title":"Knapsack problem","section":"Pure Mathematics","depth":6,"previous":"binary-integer-programming--integer-programming-3.html","next":"set-cover-problem--combinatorial-optimization.html"});

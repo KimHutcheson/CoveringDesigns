@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1966","number":1966,"title":"Projective transformation","section":"Pure Mathematics","depth":5,"previous":"homogeneous-coordinates.html","next":"cross-ratio.html"});

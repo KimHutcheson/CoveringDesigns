@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2673","number":2673,"title":"Mersenne prime","section":"Pure Mathematics","depth":5,"previous":"sophie-germain-prime--prime-number-theory.html","next":"prime-gap.html"});

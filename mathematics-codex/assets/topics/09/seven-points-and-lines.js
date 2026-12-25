@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2293","number":2293,"title":"Seven Points And Lines","section":"Pure Mathematics","depth":7,"previous":"fano-plane--finite-projective-planes.html","next":"steiner-triple-system.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0696","number":696,"title":"Matchings And Flows","section":"Pure Mathematics","depth":5,"previous":"integer-programming--set-cover.html","next":"traveling-salesperson-problem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2298","number":2298,"title":"Hamiltonian Geometry","section":"Pure Mathematics","depth":5,"previous":"symplectic-manifolds.html","next":"lagrangian-submanifolds.html"});

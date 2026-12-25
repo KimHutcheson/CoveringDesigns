@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0027","number":27,"title":"Binary sequence raster plots","section":"Pure Mathematics","depth":8,"previous":"monte-carlo-verification.html","next":"computational-complexity.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0765","number":765,"title":"Erdos Ko Rado Theory","section":"Pure Mathematics","depth":5,"previous":"sparse-and-dense-graphs.html","next":"forbidden-configurations.html"});

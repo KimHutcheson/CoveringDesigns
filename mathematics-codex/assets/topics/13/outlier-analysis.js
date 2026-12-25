@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3316","number":3316,"title":"Outlier Analysis","section":"Applied Mathematics","depth":5,"previous":"exploratory-data-analysis.html","next":"frequentist-inference.html"});

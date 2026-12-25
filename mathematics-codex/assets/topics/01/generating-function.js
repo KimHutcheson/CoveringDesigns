@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0388","number":388,"title":"Generating function","section":"Pure Mathematics","depth":5,"previous":"inclusionexclusion-principle.html","next":"ordinary-generating-function.html"});

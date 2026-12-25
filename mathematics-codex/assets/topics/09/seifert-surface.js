@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2474","number":2474,"title":"Seifert surface","section":"Pure Mathematics","depth":5,"previous":"hyperbolic-knot.html","next":"knot-complement--knot-theory-2.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3194","number":3194,"title":"Formal verification","section":"Pure Mathematics","depth":4,"previous":"normalization-property.html","next":"formal-verification--formal-verification.html"});

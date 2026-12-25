@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0064","number":64,"title":"Maximize coverage at fixed cost","section":"Pure Mathematics","depth":9,"previous":"minimize-ticket-count.html","next":"balance-number-frequencies.html"});

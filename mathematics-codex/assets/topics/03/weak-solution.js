@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0971","number":971,"title":"Weak solution","section":"Pure Mathematics","depth":5,"previous":"strong-solution.html","next":"backward-stochastic-differential-equation.html"});

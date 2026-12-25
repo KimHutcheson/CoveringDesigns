@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1462","number":1462,"title":"Nonlinear Schrödinger equation","section":"Pure Mathematics","depth":5,"previous":"entropy-solution.html","next":"kortewegde-vries-equation.html"});

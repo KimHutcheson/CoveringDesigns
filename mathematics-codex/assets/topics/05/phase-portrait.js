@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1379","number":1379,"title":"Phase portrait","section":"Pure Mathematics","depth":5,"previous":"sturmliouville-theory.html","next":"existence-and-uniqueness-theorem.html"});

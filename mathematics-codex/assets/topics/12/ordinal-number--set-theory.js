@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3035","number":3035,"title":"Ordinal number","section":"Pure Mathematics","depth":5,"previous":"axiom-of-choice--set-theory.html","next":"cardinal-number--set-theory.html"});

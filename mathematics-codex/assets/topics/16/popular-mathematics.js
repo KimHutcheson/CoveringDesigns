@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n4008","number":4008,"title":"Popular Mathematics","section":"History And Education","depth":4,"previous":"mathematical-games.html","next":"mathematics-and-the-arts.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3405","number":3405,"title":"Stationarity (statistics)","section":"Applied Mathematics","depth":6,"previous":"autocorrelation--time-series.html","next":"autoregressive-model.html"});

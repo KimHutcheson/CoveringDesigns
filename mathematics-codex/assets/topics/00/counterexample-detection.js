@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0117","number":117,"title":"Counterexample detection","section":"Pure Mathematics","depth":9,"previous":"exact-union-count.html","next":"reproducible-certificates.html"});

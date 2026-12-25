@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2629","number":2629,"title":"Exotic Smooth Structures","section":"Pure Mathematics","depth":5,"previous":"characteristic-classes.html","next":"knot-and-braid-theory.html"});

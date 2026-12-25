@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1102","number":1102,"title":"Random Variables","section":"Pure Mathematics","depth":4,"previous":"variance-reduction--monte-carlo-and-simulation.html","next":"discrete-distributions.html"});

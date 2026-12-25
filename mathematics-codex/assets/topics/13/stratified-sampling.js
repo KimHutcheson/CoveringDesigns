@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3467","number":3467,"title":"Stratified sampling","section":"Applied Mathematics","depth":5,"previous":"simple-random-sampling.html","next":"cluster-sampling.html"});

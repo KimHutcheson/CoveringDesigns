@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0967","number":967,"title":"Geometric Brownian motion","section":"Pure Mathematics","depth":5,"previous":"ornsteinuhlenbeck-process.html","next":"eulermaruyama-method.html"});

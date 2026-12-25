@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3741","number":3741,"title":"State-space representation","section":"Applied Mathematics","depth":4,"previous":"control-theory--control-theory.html","next":"feedback-control.html"});

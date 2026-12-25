@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0709","number":709,"title":"Representation theory of the symmetric group","section":"Pure Mathematics","depth":5,"previous":"hecke-algebra.html","next":"q-analog.html"});

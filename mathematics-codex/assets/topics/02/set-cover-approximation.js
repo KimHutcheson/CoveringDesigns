@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0694","number":694,"title":"Set Cover Approximation","section":"Pure Mathematics","depth":7,"previous":"greedy-heuristic.html","next":"integer-programming--set-cover.html"});

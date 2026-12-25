@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1696","number":1696,"title":"Polynomial ring","section":"Pure Mathematics","depth":6,"previous":"ring-homomorphism.html","next":"ideal-ring-theory--ring-theory.html"});

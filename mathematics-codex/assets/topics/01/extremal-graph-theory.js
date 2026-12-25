@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0446","number":446,"title":"Extremal graph theory","section":"Pure Mathematics","depth":4,"previous":"maximum-matching.html","next":"extremal-graph-theory--extremal-graph-theory.html"});

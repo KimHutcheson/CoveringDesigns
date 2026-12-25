@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1046","number":1046,"title":"Eigenvalue distribution","section":"Pure Mathematics","depth":5,"previous":"wishart-distribution.html","next":"gaussian-unitary-ensemble.html"});

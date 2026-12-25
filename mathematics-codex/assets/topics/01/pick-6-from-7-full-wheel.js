@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0259","number":259,"title":"Pick 6 from 7 full wheel","section":"Pure Mathematics","depth":8,"previous":"lottery-wheel-examples.html","next":"8-number-4-if-4.html"});

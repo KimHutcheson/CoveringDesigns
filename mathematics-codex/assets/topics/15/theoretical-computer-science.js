@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3955","number":3955,"title":"Theoretical Computer Science","section":"Applied Mathematics","depth":3,"previous":"cryptography.html","next":"algorithms-and-complexity.html"});

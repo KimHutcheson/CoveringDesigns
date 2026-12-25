@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2970","number":2970,"title":"Mathematical Logic","section":"Pure Mathematics","depth":3,"previous":"cryptographic-number-theory--number-theoretic-structures.html","next":"propositional-logic.html"});

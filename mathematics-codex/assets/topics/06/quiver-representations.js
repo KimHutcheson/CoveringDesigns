@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1688","number":1688,"title":"Quiver Representations","section":"Pure Mathematics","depth":5,"previous":"representations-of-algebras.html","next":"ring-theory.html"});

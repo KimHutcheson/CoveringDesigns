@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3691","number":3691,"title":"Lagrange multiplier","section":"Applied Mathematics","depth":4,"previous":"multi-objective-optimization.html","next":"combinatorial-and-heuristic-optimization.html"});

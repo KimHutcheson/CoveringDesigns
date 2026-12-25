@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3205","number":3205,"title":"Hoare logic","section":"Pure Mathematics","depth":5,"previous":"model-checking--formal-verification.html","next":"proof-assistant--formal-verification-2.html"});

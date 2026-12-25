@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2954","number":2954,"title":"Hecke Operators","section":"Pure Mathematics","depth":5,"previous":"modular-forms--modular-and-automorphic-forms.html","next":"modular-curves.html"});

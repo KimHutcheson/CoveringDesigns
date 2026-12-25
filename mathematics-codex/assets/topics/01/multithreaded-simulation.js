@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0307","number":307,"title":"Multithreaded simulation","section":"Pure Mathematics","depth":7,"previous":"exact-verification-engine.html","next":"combinatorial-design--combinatorial-design.html"});

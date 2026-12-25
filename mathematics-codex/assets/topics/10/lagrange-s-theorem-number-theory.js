@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2742","number":2742,"title":"Lagrange's theorem (number theory)","section":"Pure Mathematics","depth":6,"previous":"diophantine-approximation--continued-fraction.html","next":"dirichlet-s-approximation-theorem.html"});

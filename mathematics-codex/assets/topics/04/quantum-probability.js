@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1056","number":1056,"title":"Quantum probability","section":"Pure Mathematics","depth":5,"previous":"noncommutative-probability.html","next":"free-cumulant.html"});

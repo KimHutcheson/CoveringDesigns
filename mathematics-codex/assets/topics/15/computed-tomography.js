@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3913","number":3913,"title":"Computed tomography","section":"Applied Mathematics","depth":4,"previous":"tomographic-reconstruction.html","next":"image-reconstruction.html"});

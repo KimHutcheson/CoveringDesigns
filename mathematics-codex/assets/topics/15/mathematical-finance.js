@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3866","number":3866,"title":"Mathematical finance","section":"Applied Mathematics","depth":3,"previous":"neural-mathematics.html","next":"mathematical-finance--mathematical-finance.html"});

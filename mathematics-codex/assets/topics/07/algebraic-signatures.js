@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1878","number":1878,"title":"Algebraic Signatures","section":"Pure Mathematics","depth":5,"previous":"congruence-lattice.html","next":"varieties-of-algebras.html"});

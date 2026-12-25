@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0240","number":240,"title":"CP SAT","section":"Pure Mathematics","depth":8,"previous":"constraint-programming--search-and-optimization.html","next":"integer-programming.html"});

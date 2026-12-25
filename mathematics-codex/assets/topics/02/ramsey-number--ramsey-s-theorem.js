@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0630","number":630,"title":"Ramsey number","section":"Pure Mathematics","depth":6,"previous":"finite-ramsey-theorem--ramsey-s-theorem.html","next":"ramsey-theory--ramsey-s-theorem-2.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3557","number":3557,"title":"Generalized extreme value distribution","section":"Applied Mathematics","depth":5,"previous":"extreme-value-theory--extreme-value-statistics.html","next":"generalized-pareto-distribution.html"});

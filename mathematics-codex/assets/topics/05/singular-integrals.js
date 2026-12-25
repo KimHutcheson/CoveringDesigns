@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1354","number":1354,"title":"Singular Integrals","section":"Pure Mathematics","depth":5,"previous":"wavelet-analysis.html","next":"fourier-and-integral-transforms.html"});

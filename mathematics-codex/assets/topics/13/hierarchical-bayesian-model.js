@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3346","number":3346,"title":"Hierarchical Bayesian model","section":"Applied Mathematics","depth":5,"previous":"bayesian-network.html","next":"credible-interval--bayesian-statistics.html"});

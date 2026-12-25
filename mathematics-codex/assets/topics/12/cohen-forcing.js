@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3064","number":3064,"title":"Cohen forcing","section":"Pure Mathematics","depth":5,"previous":"generic-filter.html","next":"continuum-hypothesis--forcing-and-independence.html"});

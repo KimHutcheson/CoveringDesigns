@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0298","number":298,"title":"Interactive coverage laboratory","section":"Pure Mathematics","depth":7,"previous":"merlin-monte-carlo-comparison-lab.html","next":"new-zealand-lotto-model.html"});

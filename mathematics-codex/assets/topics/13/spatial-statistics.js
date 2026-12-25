@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3497","number":3497,"title":"Spatial statistics","section":"Applied Mathematics","depth":4,"previous":"competing-risks.html","next":"spatial-statistics--spatial-statistics.html"});

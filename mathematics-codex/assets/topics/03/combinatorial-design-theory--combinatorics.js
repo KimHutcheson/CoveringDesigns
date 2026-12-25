@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0767","number":767,"title":"Combinatorial Design Theory","section":"Pure Mathematics","depth":4,"previous":"forbidden-configurations.html","next":"block-designs.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1410","number":1410,"title":"Riemann problem","section":"Pure Mathematics","depth":7,"previous":"hyperbolic-conservation-law.html","next":"boundary-condition.html"});

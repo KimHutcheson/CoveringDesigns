@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3413","number":3413,"title":"State-space representation","section":"Applied Mathematics","depth":5,"previous":"vector-autoregression.html","next":"kalman-filter.html"});

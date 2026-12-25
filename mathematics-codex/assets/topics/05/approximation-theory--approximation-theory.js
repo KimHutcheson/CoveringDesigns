@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1496","number":1496,"title":"Approximation theory","section":"Pure Mathematics","depth":5,"previous":"approximation-theory.html","next":"weierstrass-approximation-theorem.html"});

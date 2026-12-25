@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2810","number":2810,"title":"Langlands program","section":"Pure Mathematics","depth":5,"previous":"automorphic-representation.html","next":"adelic-algebraic-group.html"});

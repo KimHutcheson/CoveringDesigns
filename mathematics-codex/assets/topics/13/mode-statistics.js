@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3303","number":3303,"title":"Mode (statistics)","section":"Applied Mathematics","depth":5,"previous":"median.html","next":"variance--descriptive-statistics.html"});

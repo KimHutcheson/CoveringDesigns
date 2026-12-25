@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3715","number":3715,"title":"Operations research","section":"Applied Mathematics","depth":3,"previous":"greedy-algorithm--combinatorial-and-heuristic-optimization.html","next":"operations-research--operations-research.html"});

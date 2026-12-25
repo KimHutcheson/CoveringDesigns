@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0810","number":810,"title":"Dice sliding and rigid body motion","section":"Pure Mathematics","depth":5,"previous":"dice-sum-probabilities.html","next":"random-walks.html"});

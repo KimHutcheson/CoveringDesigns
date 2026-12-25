@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2254","number":2254,"title":"Fractal","section":"Pure Mathematics","depth":5,"previous":"fractal-geometry--geometry.html","next":"hausdorff-dimension--fractal-geometry.html"});

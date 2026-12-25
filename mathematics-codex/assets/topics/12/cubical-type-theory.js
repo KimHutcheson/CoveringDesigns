@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3132","number":3132,"title":"Cubical type theory","section":"Pure Mathematics","depth":5,"previous":"calculus-of-constructions--type-theory.html","next":"simple-type-theory.html"});

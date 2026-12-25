@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2674","number":2674,"title":"Prime gap","section":"Pure Mathematics","depth":5,"previous":"mersenne-prime--prime-number-theory.html","next":"primality-test.html"});

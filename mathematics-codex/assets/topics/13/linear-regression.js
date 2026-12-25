@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3358","number":3358,"title":"Linear regression","section":"Applied Mathematics","depth":6,"previous":"regression-analysis--regression-analysis.html","next":"logistic-regression.html"});

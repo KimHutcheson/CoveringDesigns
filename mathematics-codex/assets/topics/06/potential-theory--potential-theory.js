@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1507","number":1507,"title":"Potential theory","section":"Pure Mathematics","depth":5,"previous":"potential-theory.html","next":"harmonic-function--potential-theory.html"});

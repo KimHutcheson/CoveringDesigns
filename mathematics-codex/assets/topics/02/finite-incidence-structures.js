@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0553","number":553,"title":"Finite incidence structures","section":"Pure Mathematics","depth":4,"previous":"turan-system--covering-designs.html","next":"incidence-structure.html"});

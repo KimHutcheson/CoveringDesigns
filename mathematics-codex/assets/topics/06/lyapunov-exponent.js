@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1530","number":1530,"title":"Lyapunov exponent","section":"Pure Mathematics","depth":5,"previous":"poincare-recurrence-theorem.html","next":"bifurcation-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0675","number":675,"title":"Linear programming relaxation","section":"Pure Mathematics","depth":6,"previous":"np-completeness--set-cover-problem-3.html","next":"integer-programming--set-cover-problem-4.html"});

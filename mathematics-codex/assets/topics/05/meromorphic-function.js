@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1312","number":1312,"title":"Meromorphic function","section":"Pure Mathematics","depth":6,"previous":"uniformization-theorem.html","next":"branched-covering.html"});

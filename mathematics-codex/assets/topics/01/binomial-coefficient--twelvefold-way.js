@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0403","number":403,"title":"Binomial coefficient","section":"Pure Mathematics","depth":6,"previous":"integer-partition--twelvefold-way.html","next":"surjection.html"});

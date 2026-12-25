@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0200","number":200,"title":"Universal lottery coverage problem","section":"Pure Mathematics","depth":8,"previous":"universal-coverage-ulcp.html","next":"counting-bounds.html"});

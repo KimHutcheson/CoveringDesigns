@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2038","number":2038,"title":"Scalar curvature","section":"Pure Mathematics","depth":5,"previous":"ricci-curvature--riemannian-geometry.html","next":"geodesic-completeness--riemannian-geometry.html"});

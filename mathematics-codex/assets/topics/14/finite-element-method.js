@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3634","number":3634,"title":"Finite element method","section":"Applied Mathematics","depth":4,"previous":"numerical-partial-differential-equations.html","next":"mesh-geometry.html"});

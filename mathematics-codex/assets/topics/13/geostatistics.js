@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3499","number":3499,"title":"Geostatistics","section":"Applied Mathematics","depth":5,"previous":"spatial-statistics--spatial-statistics.html","next":"kriging.html"});

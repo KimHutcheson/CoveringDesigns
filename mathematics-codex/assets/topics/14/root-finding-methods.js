@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3617","number":3617,"title":"Root Finding Methods","section":"Applied Mathematics","depth":4,"previous":"condition-number.html","next":"numerical-linear-algebra.html"});

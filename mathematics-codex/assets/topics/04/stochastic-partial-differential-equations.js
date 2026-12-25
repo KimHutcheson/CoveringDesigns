@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1144","number":1144,"title":"Stochastic Partial Differential Equations","section":"Pure Mathematics","depth":4,"previous":"free-probability--random-structures.html","next":"spde-well-posedness.html"});

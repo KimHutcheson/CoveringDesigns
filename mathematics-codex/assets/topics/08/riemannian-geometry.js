@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2008","number":2008,"title":"Riemannian geometry","section":"Pure Mathematics","depth":4,"previous":"submanifold-geometry.html","next":"riemannian-manifold.html"});

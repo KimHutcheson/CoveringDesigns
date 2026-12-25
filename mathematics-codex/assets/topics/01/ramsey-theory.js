@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0358","number":358,"title":"Ramsey theory","section":"Pure Mathematics","depth":5,"previous":"generating-functions.html","next":"turans-theorem--research-focus.html"});

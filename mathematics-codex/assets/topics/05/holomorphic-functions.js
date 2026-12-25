@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1318","number":1318,"title":"Holomorphic Functions","section":"Pure Mathematics","depth":5,"previous":"argument-principle.html","next":"cauchy-integral-theory.html"});

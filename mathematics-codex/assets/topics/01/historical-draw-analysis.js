@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0283","number":283,"title":"Historical draw analysis","section":"Pure Mathematics","depth":7,"previous":"conditional-guarantees--comparison-metrics.html","next":"frequency-histograms.html"});

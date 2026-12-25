@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2768","number":2768,"title":"Rational Points","section":"Pure Mathematics","depth":5,"previous":"abelian-variety--arithmetic-geometry.html","next":"arithmetic-schemes.html"});

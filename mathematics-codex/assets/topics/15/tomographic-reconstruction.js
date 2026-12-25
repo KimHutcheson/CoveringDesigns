@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3912","number":3912,"title":"Tomographic reconstruction","section":"Applied Mathematics","depth":4,"previous":"regularization-mathematics--inverse-problems-and-imaging.html","next":"computed-tomography.html"});

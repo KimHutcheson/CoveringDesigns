@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3261","number":3261,"title":"Topos Theory","section":"Pure Mathematics","depth":5,"previous":"categorical-logic--mathematical-logic.html","next":"internal-logic--categorical-logic.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0805","number":805,"title":"Independent coin flips","section":"Pure Mathematics","depth":5,"previous":"research-focus--probability.html","next":"run-length-distribution.html"});

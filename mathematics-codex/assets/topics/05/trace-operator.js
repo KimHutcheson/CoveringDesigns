@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1446","number":1446,"title":"Trace operator","section":"Pure Mathematics","depth":6,"previous":"weak-solution--sobolev-space.html","next":"elliptic-equations.html"});

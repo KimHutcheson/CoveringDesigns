@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1809","number":1809,"title":"Universal Properties","section":"Pure Mathematics","depth":6,"previous":"adjunctions-and-monads.html","next":"kleisli-categories.html"});

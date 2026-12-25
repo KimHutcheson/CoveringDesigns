@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1440","number":1440,"title":"Sobolev space","section":"Pure Mathematics","depth":5,"previous":"weak-solution--partial-differential-equations.html","next":"weak-derivative.html"});

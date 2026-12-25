@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2141","number":2141,"title":"Minkowski sum","section":"Pure Mathematics","depth":5,"previous":"supporting-hyperplane--convex-geometry.html","next":"brunnminkowski-theorem.html"});

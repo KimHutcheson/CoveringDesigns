@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3457","number":3457,"title":"Optimal design","section":"Applied Mathematics","depth":5,"previous":"response-surface-methodology--experimental-design.html","next":"plackettburman-design.html"});

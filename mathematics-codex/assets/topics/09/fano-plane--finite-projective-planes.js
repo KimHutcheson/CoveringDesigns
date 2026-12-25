@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2292","number":2292,"title":"Fano Plane","section":"Pure Mathematics","depth":6,"previous":"finite-projective-planes--affine-and-projective-geometry.html","next":"seven-points-and-lines.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3200","number":3200,"title":"Proof assistant","section":"Pure Mathematics","depth":6,"previous":"invariant-computer-science.html","next":"satisfiability-modulo-theories.html"});

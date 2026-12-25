@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3948","number":3948,"title":"Financial Mathematics","section":"Applied Mathematics","depth":4,"previous":"economic-dynamics.html","next":"information-and-communication.html"});

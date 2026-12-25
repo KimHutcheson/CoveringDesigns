@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n4002","number":4002,"title":"Problem Solving","section":"History And Education","depth":4,"previous":"mathematical-visualization.html","next":"mathematical-outreach.html"});

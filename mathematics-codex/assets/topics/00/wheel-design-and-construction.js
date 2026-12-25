@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0219","number":219,"title":"Wheel design and construction","section":"Pure Mathematics","depth":6,"previous":"notation-and-further-reading.html","next":"ticket-and-wheel-anatomy--wheel-design-and-construction.html"});

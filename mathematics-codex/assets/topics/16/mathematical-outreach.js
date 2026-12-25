@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n4003","number":4003,"title":"Mathematical Outreach","section":"History And Education","depth":4,"previous":"problem-solving.html","next":"general-and-recreational.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3554","number":3554,"title":"Simulation","section":"Applied Mathematics","depth":5,"previous":"sequential-monte-carlo--computational-statistics.html","next":"extreme-value-statistics.html"});

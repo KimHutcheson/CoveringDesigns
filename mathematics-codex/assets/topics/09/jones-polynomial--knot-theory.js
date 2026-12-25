@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2468","number":2468,"title":"Jones polynomial","section":"Pure Mathematics","depth":5,"previous":"knot-invariant--knot-theory.html","next":"alexander-polynomial--knot-theory.html"});

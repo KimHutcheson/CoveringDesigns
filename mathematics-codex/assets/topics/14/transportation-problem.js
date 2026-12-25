@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3717","number":3717,"title":"Transportation problem","section":"Applied Mathematics","depth":4,"previous":"operations-research--operations-research.html","next":"assignment-problem--operations-research.html"});

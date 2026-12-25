@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2823","number":2823,"title":"L-function","section":"Pure Mathematics","depth":6,"previous":"eisenstein-series--modular-form.html","next":"p-adic-number-theory.html"});

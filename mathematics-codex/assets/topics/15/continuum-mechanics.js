@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3796","number":3796,"title":"Continuum mechanics","section":"Applied Mathematics","depth":3,"previous":"field-theory--mathematical-physics.html","next":"continuum-mechanics--continuum-mechanics.html"});

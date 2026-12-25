@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3370","number":3370,"title":"Lasso (statistics)","section":"Applied Mathematics","depth":5,"previous":"ridge-regression--regression-analysis.html","next":"nonlinear-regression.html"});

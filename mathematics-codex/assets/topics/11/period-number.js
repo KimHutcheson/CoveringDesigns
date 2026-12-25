@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2911","number":2911,"title":"Period (number)","section":"Pure Mathematics","depth":5,"previous":"irrationality-measure.html","next":"transcendental-number-theory.html"});

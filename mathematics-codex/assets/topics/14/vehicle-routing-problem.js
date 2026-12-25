@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3720","number":3720,"title":"Vehicle routing problem","section":"Applied Mathematics","depth":4,"previous":"facility-location-problem.html","next":"inventory-theory.html"});

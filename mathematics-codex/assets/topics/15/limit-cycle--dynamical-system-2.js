@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3758","number":3758,"title":"Limit cycle","section":"Applied Mathematics","depth":5,"previous":"fixed-point-mathematics--dynamical-system-2.html","next":"bifurcation--dynamical-system-2.html"});

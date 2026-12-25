@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0461","number":461,"title":"Paris–Harrington theorem","section":"Pure Mathematics","depth":6,"previous":"ramsey-theory--ramsey-s-theorem.html","next":"canonical-ramsey-theorem.html"});

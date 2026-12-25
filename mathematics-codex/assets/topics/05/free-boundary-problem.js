@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1465","number":1465,"title":"Free boundary problem","section":"Pure Mathematics","depth":5,"previous":"reactiondiffusion-system--nonlinear-pdes.html","next":"blow-up-mathematics.html"});

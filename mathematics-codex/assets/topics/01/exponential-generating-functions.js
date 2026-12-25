@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0409","number":409,"title":"Exponential Generating Functions","section":"Pure Mathematics","depth":6,"previous":"ordinary-generating-functions.html","next":"integer-partitions.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2857","number":2857,"title":"Chen's theorem","section":"Pure Mathematics","depth":5,"previous":"bombierivinogradov-theorem.html","next":"twin-prime-conjecture.html"});

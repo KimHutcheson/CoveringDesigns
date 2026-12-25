@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3795","number":3795,"title":"Field Theory","section":"Applied Mathematics","depth":4,"previous":"relativity-and-gravitation.html","next":"continuum-mechanics.html"});

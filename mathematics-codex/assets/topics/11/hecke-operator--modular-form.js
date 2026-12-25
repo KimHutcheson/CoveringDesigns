@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2818","number":2818,"title":"Hecke operator","section":"Pure Mathematics","depth":6,"previous":"modular-form--automorphic-forms.html","next":"cusp-form--modular-form.html"});

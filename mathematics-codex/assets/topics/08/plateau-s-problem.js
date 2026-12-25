@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2233","number":2233,"title":"Plateau's problem","section":"Pure Mathematics","depth":5,"previous":"minimal-surface--geometric-measure-theory.html","next":"federerfleming-theorem.html"});

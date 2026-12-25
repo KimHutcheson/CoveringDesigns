@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2936","number":2936,"title":"Arithmetic dynamics","section":"Pure Mathematics","depth":5,"previous":"arithmetic-dynamics-and-special-numbers.html","next":"dynamical-system--arithmetic-dynamics-and-special-numbers.html"});

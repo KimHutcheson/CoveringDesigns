@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1583","number":1583,"title":"Nested algebraic radicals","section":"Pure Mathematics","depth":5,"previous":"matrix-decompositions.html","next":"integer-valued-expressions.html"});

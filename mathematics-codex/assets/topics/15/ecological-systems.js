@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3864","number":3864,"title":"Ecological Systems","section":"Applied Mathematics","depth":4,"previous":"epidemiological-models.html","next":"neural-mathematics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0741","number":741,"title":"Random permutation","section":"Pure Mathematics","depth":5,"previous":"random-graph--discrete-probability-and-random-structures.html","next":"random-tree.html"});

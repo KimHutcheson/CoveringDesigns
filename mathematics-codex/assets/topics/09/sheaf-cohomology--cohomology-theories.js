@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2415","number":2415,"title":"Sheaf cohomology","section":"Pure Mathematics","depth":5,"previous":"alexanderspanier-cohomology.html","next":"group-cohomology.html"});

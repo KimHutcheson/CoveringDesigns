@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3313","number":3313,"title":"Frequency Distributions","section":"Applied Mathematics","depth":5,"previous":"summary-statistics.html","next":"data-visualization.html"});

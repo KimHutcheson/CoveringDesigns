@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3476","number":3476,"title":"Biostatistics","section":"Applied Mathematics","depth":5,"previous":"biostatistics-and-epidemiology.html","next":"epidemiology.html"});

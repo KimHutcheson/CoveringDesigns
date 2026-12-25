@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0416","number":416,"title":"Burnside's lemma","section":"Pure Mathematics","depth":5,"previous":"polya-enumeration-theorem.html","next":"species-mathematics.html"});

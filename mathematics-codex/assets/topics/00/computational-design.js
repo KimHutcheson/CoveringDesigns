@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0096","number":96,"title":"Computational design","section":"Pure Mathematics","depth":7,"previous":"set-cover-and-hitting-set.html","next":"exact-algorithms.html"});

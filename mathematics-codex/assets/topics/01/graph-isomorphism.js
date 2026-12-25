@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0432","number":432,"title":"Graph isomorphism","section":"Pure Mathematics","depth":5,"previous":"directed-graph--graph-theory.html","next":"graph-coloring.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0339","number":339,"title":"Block design","section":"Pure Mathematics","depth":5,"previous":"orthogonal-array.html","next":"balanced-incomplete-block-design--block-design.html"});

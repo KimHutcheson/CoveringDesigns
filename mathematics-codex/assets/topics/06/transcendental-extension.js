@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1728","number":1728,"title":"Transcendental extension","section":"Pure Mathematics","depth":5,"previous":"algebraic-extension.html","next":"splitting-field.html"});

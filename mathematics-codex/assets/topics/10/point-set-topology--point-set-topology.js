@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2526","number":2526,"title":"Point-set topology","section":"Pure Mathematics","depth":5,"previous":"point-set-topology.html","next":"metric-space--point-set-topology.html"});

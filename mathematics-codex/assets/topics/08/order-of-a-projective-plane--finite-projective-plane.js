@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2168","number":2168,"title":"Order of a projective plane","section":"Pure Mathematics","depth":6,"previous":"matroid-minor--matroid-3.html","next":"incidence-structure--finite-projective-plane-2.html"});

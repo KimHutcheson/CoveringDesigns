@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1515","number":1515,"title":"Newtonian potential","section":"Pure Mathematics","depth":5,"previous":"poisson-kernel.html","next":"capacity-potential-theory.html"});

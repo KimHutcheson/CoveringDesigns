@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1682","number":1682,"title":"Modular representation theory","section":"Pure Mathematics","depth":5,"previous":"representation-of-a-lie-group.html","next":"tensor-representation.html"});

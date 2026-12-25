@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3036","number":3036,"title":"Cardinal number","section":"Pure Mathematics","depth":5,"previous":"ordinal-number--set-theory.html","next":"axiom-of-infinity.html"});

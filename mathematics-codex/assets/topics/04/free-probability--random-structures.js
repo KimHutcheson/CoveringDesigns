@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1143","number":1143,"title":"Free Probability","section":"Pure Mathematics","depth":5,"previous":"stochastic-geometry.html","next":"stochastic-partial-differential-equations.html"});

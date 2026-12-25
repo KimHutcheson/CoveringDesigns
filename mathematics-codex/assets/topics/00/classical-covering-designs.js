@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0069","number":69,"title":"Classical covering designs","section":"Pure Mathematics","depth":8,"previous":"constructive-mathematics.html","next":"covering-number-c-v-k-t.html"});

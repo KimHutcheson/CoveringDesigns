@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3763","number":3763,"title":"Bifurcation theory","section":"Applied Mathematics","depth":4,"previous":"chaos-theory--dynamical-systems.html","next":"lyapunov-exponent--dynamical-systems.html"});

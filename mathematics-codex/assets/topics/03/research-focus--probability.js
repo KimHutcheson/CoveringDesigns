@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0804","number":804,"title":"Research focus","section":"Pure Mathematics","depth":4,"previous":"probability--pure-mathematics.html","next":"independent-coin-flips.html"});

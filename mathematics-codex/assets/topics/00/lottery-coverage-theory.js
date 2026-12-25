@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0195","number":195,"title":"Lottery Coverage Theory","section":"Pure Mathematics","depth":7,"previous":"the-lottery-coverage-problems.html","next":"mathematical-foundations--the-lottery-coverage-problems.html"});

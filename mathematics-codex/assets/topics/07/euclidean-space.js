@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1936","number":1936,"title":"Euclidean space","section":"Pure Mathematics","depth":5,"previous":"euclidean-geometry--euclidean-geometry.html","next":"triangle.html"});

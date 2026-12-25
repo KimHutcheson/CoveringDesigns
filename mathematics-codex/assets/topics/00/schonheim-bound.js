@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0071","number":71,"title":"Schönheim bound","section":"Pure Mathematics","depth":9,"previous":"covering-number-c-v-k-t.html","next":"recursive-constructions.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1249","number":1249,"title":"Fatou's lemma","section":"Pure Mathematics","depth":6,"previous":"simple-function--lebesgue-integral.html","next":"monotone-convergence-theorem--lebesgue-integral.html"});

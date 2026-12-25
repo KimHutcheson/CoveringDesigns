@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2959","number":2959,"title":"Irrationality","section":"Pure Mathematics","depth":5,"previous":"transcendental-number-theory--number-theory.html","next":"transcendence.html"});

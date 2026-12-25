@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2296","number":2296,"title":"Symplectic And Contact Geometry","section":"Pure Mathematics","depth":4,"previous":"incidence-axioms.html","next":"symplectic-manifolds.html"});

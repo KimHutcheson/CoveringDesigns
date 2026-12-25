@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1555","number":1555,"title":"Continuous Flows","section":"Pure Mathematics","depth":5,"previous":"discrete-dynamics.html","next":"bifurcation-theory--dynamical-systems.html"});

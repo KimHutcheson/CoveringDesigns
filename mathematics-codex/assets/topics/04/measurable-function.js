@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1228","number":1228,"title":"Measurable function","section":"Pure Mathematics","depth":7,"previous":"lebesgue-measure--lebesgue-integral.html","next":"simple-function.html"});

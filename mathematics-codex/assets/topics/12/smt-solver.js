@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3210","number":3210,"title":"SMT solver","section":"Pure Mathematics","depth":5,"previous":"isabelle-proof-assistant.html","next":"foundations-of-mathematics.html"});

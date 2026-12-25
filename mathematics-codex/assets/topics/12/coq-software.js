@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3207","number":3207,"title":"Coq (software)","section":"Pure Mathematics","depth":5,"previous":"proof-assistant--formal-verification-2.html","next":"lean-proof-assistant.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1014","number":1014,"title":"Voter model","section":"Pure Mathematics","depth":5,"previous":"contact-process.html","next":"interacting-particle-system--percolation-and-interacting-particles.html"});

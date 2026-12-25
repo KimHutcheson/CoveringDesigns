@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2305","number":2305,"title":"Fractal Sets","section":"Pure Mathematics","depth":5,"previous":"hausdorff-dimension--metric-and-fractal-geometry.html","next":"gromov-hyperbolicity.html"});

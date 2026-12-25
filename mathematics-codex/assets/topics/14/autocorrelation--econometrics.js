@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3572","number":3572,"title":"Autocorrelation","section":"Applied Mathematics","depth":5,"previous":"heteroskedasticity.html","next":"cointegration--econometrics.html"});

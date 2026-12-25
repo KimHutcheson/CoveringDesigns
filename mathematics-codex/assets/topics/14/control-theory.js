@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3739","number":3739,"title":"Control theory","section":"Applied Mathematics","depth":3,"previous":"stochastic-control.html","next":"control-theory--control-theory.html"});

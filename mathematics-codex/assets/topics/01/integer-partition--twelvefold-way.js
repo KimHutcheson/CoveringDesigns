@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0402","number":402,"title":"Integer partition","section":"Pure Mathematics","depth":6,"previous":"stirling-numbers-of-the-second-kind.html","next":"binomial-coefficient--twelvefold-way.html"});

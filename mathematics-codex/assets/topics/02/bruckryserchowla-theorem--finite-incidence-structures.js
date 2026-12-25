@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0592","number":592,"title":"Bruck–Ryser–Chowla theorem","section":"Pure Mathematics","depth":5,"previous":"fisher-s-inequality--finite-incidence-structures.html","next":"projective-plane--finite-incidence-structures.html"});

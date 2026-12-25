@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3835","number":3835,"title":"Cut locus","section":"Applied Mathematics","depth":5,"previous":"geodesic-completeness--geodesic-2.html","next":"jacobi-field--geodesic-2.html"});

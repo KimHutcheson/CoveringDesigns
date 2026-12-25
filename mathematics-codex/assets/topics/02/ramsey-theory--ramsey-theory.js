@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0626","number":626,"title":"Ramsey theory","section":"Pure Mathematics","depth":5,"previous":"ramsey-theory--combinatorics.html","next":"ramsey-s-theorem--ramsey-theory.html"});

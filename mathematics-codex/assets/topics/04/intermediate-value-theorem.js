@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1179","number":1179,"title":"Intermediate value theorem","section":"Pure Mathematics","depth":5,"previous":"uniform-convergence.html","next":"mean-value-theorem.html"});

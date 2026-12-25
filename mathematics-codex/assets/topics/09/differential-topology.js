@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2421","number":2421,"title":"Differential topology","section":"Pure Mathematics","depth":4,"previous":"poincare-duality--cohomology-theories.html","next":"differential-topology--differential-topology.html"});

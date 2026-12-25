@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3233","number":3233,"title":"Reverse mathematics","section":"Pure Mathematics","depth":5,"previous":"reverse-mathematics--mathematical-logic.html","next":"second-order-arithmetic.html"});

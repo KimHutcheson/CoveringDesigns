@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0363","number":363,"title":"Fano plane","section":"Pure Mathematics","depth":5,"previous":"covering-and-packing-designs.html","next":"johnson-graphs--research-focus.html"});

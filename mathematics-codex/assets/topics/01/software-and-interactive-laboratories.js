@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0296","number":296,"title":"Software and interactive laboratories","section":"Pure Mathematics","depth":6,"previous":"randomness-versus-prediction.html","next":"merlin-monte-carlo-comparison-lab.html"});

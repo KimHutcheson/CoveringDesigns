@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3412","number":3412,"title":"Vector autoregression","section":"Applied Mathematics","depth":5,"previous":"seasonal-arima.html","next":"state-space-representation.html"});

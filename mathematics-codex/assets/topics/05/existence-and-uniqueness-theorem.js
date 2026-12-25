@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1380","number":1380,"title":"Existence and uniqueness theorem","section":"Pure Mathematics","depth":5,"previous":"phase-portrait.html","next":"stable-manifold-theorem.html"});

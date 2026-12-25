@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0024","number":24,"title":"Statistics and computation","section":"Pure Mathematics","depth":7,"previous":"families-of-wheel-designs.html","next":"statistics-and-expected-value.html"});

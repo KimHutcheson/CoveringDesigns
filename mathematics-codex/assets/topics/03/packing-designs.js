@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0776","number":776,"title":"Packing Designs","section":"Pure Mathematics","depth":5,"previous":"covering-arrays.html","next":"latin-squares-and-orthogonal-arrays.html"});

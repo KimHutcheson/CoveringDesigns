@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1369","number":1369,"title":"Fractional Fourier transform","section":"Pure Mathematics","depth":5,"previous":"hankel-transform.html","next":"distribution-mathematics.html"});

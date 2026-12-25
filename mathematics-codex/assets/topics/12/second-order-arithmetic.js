@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3234","number":3234,"title":"Second-order arithmetic","section":"Pure Mathematics","depth":5,"previous":"reverse-mathematics--reverse-mathematics.html","next":"rca0.html"});

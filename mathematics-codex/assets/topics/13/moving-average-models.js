@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3418","number":3418,"title":"Moving Average Models","section":"Applied Mathematics","depth":5,"previous":"autoregressive-models.html","next":"state-space-models.html"});

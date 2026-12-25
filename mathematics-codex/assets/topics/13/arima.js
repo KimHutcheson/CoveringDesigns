@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3407","number":3407,"title":"ARIMA","section":"Applied Mathematics","depth":6,"previous":"autoregressive-model.html","next":"autoregressive-model--time-series-analysis.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1198","number":1198,"title":"Newton–Leibniz formula","section":"Pure Mathematics","depth":5,"previous":"l-hopital-s-rule.html","next":"limits-and-continuity.html"});

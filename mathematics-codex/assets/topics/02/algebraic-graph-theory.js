@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0716","number":716,"title":"Algebraic Graph Theory","section":"Pure Mathematics","depth":5,"previous":"young-tableaux.html","next":"posets-and-lattice-combinatorics.html"});

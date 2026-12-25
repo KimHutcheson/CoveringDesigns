@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3456","number":3456,"title":"Response surface methodology","section":"Applied Mathematics","depth":5,"previous":"latin-square--experimental-design.html","next":"optimal-design--experimental-design.html"});

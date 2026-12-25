@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0807","number":807,"title":"Consecutive integer selections","section":"Pure Mathematics","depth":5,"previous":"run-length-distribution.html","next":"exact-probability-of-at-least-one-run.html"});

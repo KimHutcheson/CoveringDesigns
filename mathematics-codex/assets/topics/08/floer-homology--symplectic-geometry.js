@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2061","number":2061,"title":"Floer homology","section":"Pure Mathematics","depth":5,"previous":"symplectomorphism.html","next":"gromov-s-nonsqueezing-theorem.html"});

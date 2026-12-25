@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1260","number":1260,"title":"Integration on manifolds","section":"Pure Mathematics","depth":5,"previous":"stochastic-integral.html","next":"functional-analysis.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1461","number":1461,"title":"Entropy solution","section":"Pure Mathematics","depth":5,"previous":"viscosity-solution.html","next":"nonlinear-schrodinger-equation.html"});

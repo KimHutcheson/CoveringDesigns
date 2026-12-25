@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2437","number":2437,"title":"Surgery theory","section":"Pure Mathematics","depth":5,"previous":"embedding--differential-topology.html","next":"smooth-manifolds--differential-topology.html"});

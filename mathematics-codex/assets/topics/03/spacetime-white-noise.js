@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0977","number":977,"title":"Space–time white noise","section":"Pure Mathematics","depth":6,"previous":"stochastic-burgers-equation.html","next":"regularity-structure.html"});

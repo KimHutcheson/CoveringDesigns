@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1577","number":1577,"title":"Analysis On Manifolds","section":"Pure Mathematics","depth":5,"previous":"global-inverse-theorems.html","next":"geometric-evolution-equations.html"});

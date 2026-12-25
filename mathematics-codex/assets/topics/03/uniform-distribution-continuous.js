@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0853","number":853,"title":"Uniform distribution (continuous)","section":"Pure Mathematics","depth":5,"previous":"beta-distribution.html","next":"multivariate-normal-distribution.html"});

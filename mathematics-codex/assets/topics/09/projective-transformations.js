@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2290","number":2290,"title":"Projective Transformations","section":"Pure Mathematics","depth":5,"previous":"homogeneous-coordinates--affine-and-projective-geometry.html","next":"finite-projective-planes--affine-and-projective-geometry.html"});

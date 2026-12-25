@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3816","number":3816,"title":"Metric tensor","section":"Applied Mathematics","depth":5,"previous":"einstein-field-equations--general-relativity.html","next":"riemann-curvature-tensor--general-relativity-2.html"});

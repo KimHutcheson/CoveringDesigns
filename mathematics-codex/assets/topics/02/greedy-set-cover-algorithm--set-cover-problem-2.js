@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0535","number":535,"title":"Greedy set cover algorithm","section":"Pure Mathematics","depth":6,"previous":"set-cover-problem--covering-designs.html","next":"approximation-algorithm--set-cover-problem-2.html"});

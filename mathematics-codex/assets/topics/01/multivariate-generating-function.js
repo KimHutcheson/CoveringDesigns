@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0392","number":392,"title":"Multivariate generating function","section":"Pure Mathematics","depth":6,"previous":"probability-generating-function.html","next":"q-series.html"});

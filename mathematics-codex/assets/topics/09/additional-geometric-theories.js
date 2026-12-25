@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2314","number":2314,"title":"Additional Geometric Theories","section":"Pure Mathematics","depth":4,"previous":"geometric-decompositions.html","next":"integral-geometry--additional-geometric-theories.html"});

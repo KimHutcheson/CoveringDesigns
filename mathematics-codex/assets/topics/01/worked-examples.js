@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0266","number":266,"title":"Worked examples","section":"Pure Mathematics","depth":7,"previous":"4-wheel-exact-match-design.html","next":"seven-number-ticket-anatomy--worked-examples.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0825","number":825,"title":"Sample space","section":"Pure Mathematics","depth":5,"previous":"product-measure.html","next":"event-probability-theory--probability-foundations.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3860","number":3860,"title":"Biostatistics","section":"Applied Mathematics","depth":4,"previous":"reactiondiffusion-system--mathematical-biology.html","next":"systems-biology.html"});

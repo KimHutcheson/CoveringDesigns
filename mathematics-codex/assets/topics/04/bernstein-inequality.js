@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1034","number":1034,"title":"Bernstein inequality","section":"Pure Mathematics","depth":5,"previous":"azuma-s-inequality.html","next":"mcdiarmid-s-inequality.html"});

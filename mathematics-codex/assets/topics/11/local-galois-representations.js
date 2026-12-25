@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2836","number":2836,"title":"Local Galois Representations","section":"Pure Mathematics","depth":5,"previous":"p-adic-numbers.html","next":"p-adic-l-functions.html"});

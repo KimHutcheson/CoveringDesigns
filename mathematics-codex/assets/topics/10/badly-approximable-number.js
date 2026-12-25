@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2749","number":2749,"title":"Badly approximable number","section":"Pure Mathematics","depth":5,"previous":"markov-spectrum.html","next":"transcendental-number.html"});

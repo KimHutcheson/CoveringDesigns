@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0326","number":326,"title":"NP-completeness","section":"Pure Mathematics","depth":8,"previous":"approximation-algorithm.html","next":"linear-programming-relaxation.html"});

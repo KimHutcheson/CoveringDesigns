@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0838","number":838,"title":"Moment-generating function","section":"Pure Mathematics","depth":6,"previous":"probability-density-function.html","next":"sigma-algebra.html"});

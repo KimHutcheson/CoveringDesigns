@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1468","number":1468,"title":"Calculus of variations","section":"Pure Mathematics","depth":5,"previous":"calculus-of-variations.html","next":"eulerlagrange-equation.html"});

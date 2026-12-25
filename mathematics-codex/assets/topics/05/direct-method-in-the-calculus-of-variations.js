@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1470","number":1470,"title":"Direct method in the calculus of variations","section":"Pure Mathematics","depth":5,"previous":"eulerlagrange-equation.html","next":"functional-derivative.html"});

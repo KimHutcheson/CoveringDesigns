@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0954","number":954,"title":"Itô's lemma","section":"Pure Mathematics","depth":5,"previous":"feynmankac-formula.html","next":"ito-integral--stochastic-calculus.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3840","number":3840,"title":"Cosmology","section":"Applied Mathematics","depth":4,"previous":"differential-geometry--relativity-and-gravitation.html","next":"quantum-mathematics--applied-mathematics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1175","number":1175,"title":"Continuity (mathematics)","section":"Pure Mathematics","depth":5,"previous":"limit-of-a-function.html","next":"differentiable-function.html"});

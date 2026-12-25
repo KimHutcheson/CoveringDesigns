@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2399","number":2399,"title":"Stable homotopy theory","section":"Pure Mathematics","depth":5,"previous":"loop-space--homotopy-theory.html","next":"homotopy-groups.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2577","number":2577,"title":"Simplicial complex","section":"Pure Mathematics","depth":5,"previous":"cech-complex.html","next":"persistent-landscape--applied-topology.html"});

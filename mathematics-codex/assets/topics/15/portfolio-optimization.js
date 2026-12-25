@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3873","number":3873,"title":"Portfolio optimization","section":"Applied Mathematics","depth":4,"previous":"monte-carlo-methods-in-finance.html","next":"value-at-risk.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0700","number":700,"title":"Tabu Search","section":"Pure Mathematics","depth":6,"previous":"simulated-annealing--metaheuristics.html","next":"algebraic-combinatorics.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3943","number":3943,"title":"Mathematical Economics","section":"Applied Mathematics","depth":3,"previous":"agent-based-modeling.html","next":"game-theory--mathematical-economics.html"});

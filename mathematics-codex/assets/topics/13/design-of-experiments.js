@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3444","number":3444,"title":"Design of experiments","section":"Applied Mathematics","depth":5,"previous":"experimental-design.html","next":"randomized-block-design.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3387","number":3387,"title":"Permutation Tests","section":"Applied Mathematics","depth":5,"previous":"bootstrap-methods.html","next":"multivariate-statistics.html"});

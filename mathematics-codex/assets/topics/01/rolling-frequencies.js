@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0289","number":289,"title":"Rolling frequencies","section":"Pure Mathematics","depth":8,"previous":"autocorrelation--historical-draw-analysis.html","next":"chi-squared-goodness-of-fit.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3587","number":3587,"title":"Information geometry","section":"Applied Mathematics","depth":5,"previous":"cross-validation-statistics--information-and-decision-statistics.html","next":"statistical-inference--statistics.html"});

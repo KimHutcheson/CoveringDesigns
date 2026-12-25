@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2220","number":2220,"title":"Radon transform","section":"Pure Mathematics","depth":5,"previous":"kinematic-formula.html","next":"cauchy-s-surface-area-formula.html"});

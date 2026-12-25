@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1561","number":1561,"title":"Variational Analysis","section":"Pure Mathematics","depth":4,"previous":"ergodic-theory--dynamical-systems.html","next":"calculus-of-variations--variational-analysis.html"});

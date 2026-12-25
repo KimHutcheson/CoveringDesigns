@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3448","number":3448,"title":"Analysis of variance","section":"Applied Mathematics","depth":6,"previous":"latin-square--design-of-experiments.html","next":"optimal-design.html"});

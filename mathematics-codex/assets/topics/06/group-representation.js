@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1673","number":1673,"title":"Group representation","section":"Pure Mathematics","depth":5,"previous":"representation-theory.html","next":"irreducible-representation.html"});

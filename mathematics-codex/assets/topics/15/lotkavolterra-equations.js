@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3855","number":3855,"title":"Lotka–Volterra equations","section":"Applied Mathematics","depth":4,"previous":"population-dynamics.html","next":"epidemiological-model.html"});

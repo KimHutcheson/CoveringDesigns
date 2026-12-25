@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2060","number":2060,"title":"Symplectomorphism","section":"Pure Mathematics","depth":5,"previous":"poisson-manifold.html","next":"floer-homology--symplectic-geometry.html"});

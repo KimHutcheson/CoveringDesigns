@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0576","number":576,"title":"Steiner system","section":"Pure Mathematics","depth":6,"previous":"seven-point-geometry--fano-plane.html","next":"projective-plane--fano-plane.html"});

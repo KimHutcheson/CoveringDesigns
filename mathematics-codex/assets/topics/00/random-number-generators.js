@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0144","number":144,"title":"Random number generators","section":"Pure Mathematics","depth":9,"previous":"monte-carlo-engineering.html","next":"random-sampling-without-replacement.html"});

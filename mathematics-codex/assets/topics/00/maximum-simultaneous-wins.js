@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0054","number":54,"title":"Maximum simultaneous wins","section":"Pure Mathematics","depth":9,"previous":"at-least-four-matches.html","next":"global-minimum-wheel.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2112","number":2112,"title":"Discrete geometry","section":"Pure Mathematics","depth":4,"previous":"twistor-theory.html","next":"discrete-geometry--discrete-geometry.html"});

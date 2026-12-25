@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3812","number":3812,"title":"Relativity and gravitation","section":"Applied Mathematics","depth":3,"previous":"heat-transfer.html","next":"special-relativity.html"});

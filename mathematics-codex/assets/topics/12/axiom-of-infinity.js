@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3037","number":3037,"title":"Axiom of infinity","section":"Pure Mathematics","depth":5,"previous":"cardinal-number--set-theory.html","next":"power-set--set-theory.html"});

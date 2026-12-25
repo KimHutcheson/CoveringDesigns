@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1479","number":1479,"title":"Distribution (mathematics)","section":"Pure Mathematics","depth":5,"previous":"distribution-theory.html","next":"test-function.html"});

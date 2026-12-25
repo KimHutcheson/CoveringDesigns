@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3431","number":3431,"title":"Randomized controlled trial","section":"Applied Mathematics","depth":5,"previous":"potential-outcomes--causal-inference.html","next":"directed-acyclic-graph.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3462","number":3462,"title":"Response Surface Methods","section":"Applied Mathematics","depth":5,"previous":"block-designs-in-experiments.html","next":"sequential-experiments.html"});

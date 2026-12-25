@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2189","number":2189,"title":"Blocking set","section":"Pure Mathematics","depth":5,"previous":"incidence-structure--finite-geometry.html","next":"ovoid-projective-geometry.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0766","number":766,"title":"Forbidden Configurations","section":"Pure Mathematics","depth":5,"previous":"erdos-ko-rado-theory.html","next":"combinatorial-design-theory--combinatorics.html"});

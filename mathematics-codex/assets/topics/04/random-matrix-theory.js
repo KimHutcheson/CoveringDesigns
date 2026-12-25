@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1042","number":1042,"title":"Random matrix theory","section":"Pure Mathematics","depth":5,"previous":"random-matrices.html","next":"wigner-semicircle-distribution.html"});

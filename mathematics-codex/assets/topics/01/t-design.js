@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0316","number":316,"title":"t-design","section":"Pure Mathematics","depth":6,"previous":"fisher-s-inequality.html","next":"steiner-system--combinatorial-design.html"});

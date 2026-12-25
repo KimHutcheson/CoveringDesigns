@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2785","number":2785,"title":"Complex multiplication","section":"Pure Mathematics","depth":5,"previous":"elliptic-curve-cryptography--elliptic-curves-and-abelian-varieties.html","next":"isogeny--elliptic-curves-and-abelian-varieties.html"});

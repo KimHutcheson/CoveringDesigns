@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2505","number":2505,"title":"Totally disconnected group","section":"Pure Mathematics","depth":5,"previous":"profinite-group.html","next":"pontryagin-duality.html"});

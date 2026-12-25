@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2174","number":2174,"title":"Seven-point geometry","section":"Pure Mathematics","depth":6,"previous":"fano-plane--finite-geometry.html","next":"steiner-system--fano-plane-4.html"});

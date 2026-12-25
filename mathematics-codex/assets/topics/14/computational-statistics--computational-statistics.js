@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3539","number":3539,"title":"Computational statistics","section":"Applied Mathematics","depth":5,"previous":"computational-statistics.html","next":"bootstrap-statistics--computational-statistics.html"});

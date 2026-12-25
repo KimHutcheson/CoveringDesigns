@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1867","number":1867,"title":"Universal algebra","section":"Pure Mathematics","depth":4,"previous":"quasigroup.html","next":"universal-algebra--universal-algebra.html"});

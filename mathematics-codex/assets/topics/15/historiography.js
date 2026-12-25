@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3979","number":3979,"title":"Historiography","section":"History And Education","depth":4,"previous":"history-of-mathematical-ideas.html","next":"philosophy-of-mathematics--history-and-education.html"});

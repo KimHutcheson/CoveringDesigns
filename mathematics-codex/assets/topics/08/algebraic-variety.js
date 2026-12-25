@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2064","number":2064,"title":"Algebraic variety","section":"Pure Mathematics","depth":5,"previous":"algebraic-geometry.html","next":"algebraic-curve--algebraic-geometry.html"});

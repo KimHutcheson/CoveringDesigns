@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0345","number":345,"title":"Fisher's inequality","section":"Pure Mathematics","depth":6,"previous":"steiner-system--block-design.html","next":"balanced-incomplete-block-design--combinatorial-design.html"});

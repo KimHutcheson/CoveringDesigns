@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0136","number":136,"title":"Common random numbers","section":"Pure Mathematics","depth":9,"previous":"identical-draw-sequence.html","next":"quick-pick-sampling.html"});

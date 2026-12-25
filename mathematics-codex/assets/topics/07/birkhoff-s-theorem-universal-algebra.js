@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1872","number":1872,"title":"Birkhoff's theorem (universal algebra)","section":"Pure Mathematics","depth":5,"previous":"variety-universal-algebra.html","next":"free-algebra.html"});

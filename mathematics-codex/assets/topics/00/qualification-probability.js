@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0209","number":209,"title":"Qualification probability","section":"Pure Mathematics","depth":8,"previous":"conditional-lottery-coverage-problem.html","next":"full-and-reduced-wheels.html"});

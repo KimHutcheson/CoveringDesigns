@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3371","number":3371,"title":"Nonlinear regression","section":"Applied Mathematics","depth":5,"previous":"lasso-statistics--regression-analysis.html","next":"robust-regression.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0814","number":814,"title":"Monte Carlo methods","section":"Pure Mathematics","depth":5,"previous":"bayes-theorem.html","next":"hypergeometric-distribution--research-focus.html"});

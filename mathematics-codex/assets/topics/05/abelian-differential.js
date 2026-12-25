@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1314","number":1314,"title":"Abelian differential","section":"Pure Mathematics","depth":6,"previous":"branched-covering.html","next":"moduli-space-of-curves.html"});

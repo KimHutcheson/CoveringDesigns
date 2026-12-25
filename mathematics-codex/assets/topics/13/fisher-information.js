@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3333","number":3333,"title":"Fisher information","section":"Applied Mathematics","depth":5,"previous":"likelihood-ratio-test.html","next":"bayesian-statistics.html"});

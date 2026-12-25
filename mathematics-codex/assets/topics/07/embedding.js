@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1980","number":1980,"title":"Embedding","section":"Pure Mathematics","depth":6,"previous":"immersion-mathematics.html","next":"tangent-space--differential-geometry.html"});

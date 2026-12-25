@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2093","number":2093,"title":"Hasse's theorem on elliptic curves","section":"Pure Mathematics","depth":6,"previous":"elliptic-curve-cryptography.html","next":"arithmetic-surface.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1147","number":1147,"title":"Stochastic Wave Equation","section":"Pure Mathematics","depth":5,"previous":"stochastic-heat-equation--stochastic-partial-differential-equations.html","next":"regularity-structures.html"});

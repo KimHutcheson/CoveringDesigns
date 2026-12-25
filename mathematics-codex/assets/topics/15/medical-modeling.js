@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3964","number":3964,"title":"Medical Modeling","section":"Applied Mathematics","depth":4,"previous":"transportation-modeling.html","next":"industrial-mathematics.html"});

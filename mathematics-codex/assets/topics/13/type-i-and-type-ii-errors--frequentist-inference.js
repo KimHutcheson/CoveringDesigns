@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3330","number":3330,"title":"Type I and type II errors","section":"Applied Mathematics","depth":5,"previous":"statistical-power--frequentist-inference.html","next":"neymanpearson-lemma.html"});

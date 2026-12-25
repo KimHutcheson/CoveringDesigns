@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0171","number":171,"title":"Forty number global designs","section":"Pure Mathematics","depth":8,"previous":"twenty-number-systems.html","next":"lottery-science-chapter-1.html"});

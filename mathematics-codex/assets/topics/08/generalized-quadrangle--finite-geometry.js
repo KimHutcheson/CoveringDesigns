@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2187","number":2187,"title":"Generalized quadrangle","section":"Pure Mathematics","depth":5,"previous":"finite-affine-plane--finite-geometry.html","next":"incidence-structure--finite-geometry.html"});

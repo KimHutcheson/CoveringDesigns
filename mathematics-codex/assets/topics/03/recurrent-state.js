@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0907","number":907,"title":"Recurrent state","section":"Pure Mathematics","depth":5,"previous":"detailed-balance--markov-chains.html","next":"absorbing-markov-chain--markov-chains.html"});

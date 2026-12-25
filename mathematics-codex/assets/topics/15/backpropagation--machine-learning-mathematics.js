@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3899","number":3899,"title":"Backpropagation","section":"Applied Mathematics","depth":4,"previous":"universal-approximation-theorem.html","next":"kernel-method.html"});

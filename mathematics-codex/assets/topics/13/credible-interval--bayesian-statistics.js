@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3347","number":3347,"title":"Credible interval","section":"Applied Mathematics","depth":5,"previous":"hierarchical-bayesian-model.html","next":"bayesian-model-selection.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2607","number":2607,"title":"Computational topology","section":"Pure Mathematics","depth":4,"previous":"cartesian-closed-category.html","next":"computational-topology--computational-topology.html"});

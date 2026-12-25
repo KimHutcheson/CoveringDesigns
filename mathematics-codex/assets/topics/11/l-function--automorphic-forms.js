@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2814","number":2814,"title":"L-function","section":"Pure Mathematics","depth":5,"previous":"eisenstein-series--automorphic-forms.html","next":"trace-formula.html"});

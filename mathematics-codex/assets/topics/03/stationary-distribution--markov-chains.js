@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0905","number":905,"title":"Stationary distribution","section":"Pure Mathematics","depth":5,"previous":"transition-matrix--markov-chains.html","next":"detailed-balance--markov-chains.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0470","number":470,"title":"Graph algorithm","section":"Pure Mathematics","depth":5,"previous":"algorithmic-graph-theory.html","next":"breadth-first-search.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2287","number":2287,"title":"Affine Spaces","section":"Pure Mathematics","depth":5,"previous":"affine-and-projective-geometry.html","next":"projective-spaces.html"});

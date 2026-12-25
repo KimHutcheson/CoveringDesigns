@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3366","number":3366,"title":"Generalized linear model","section":"Applied Mathematics","depth":5,"previous":"multiple-linear-regression.html","next":"logistic-regression--regression-analysis.html"});

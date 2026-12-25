@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0210","number":210,"title":"Full and reduced wheels","section":"Pure Mathematics","depth":8,"previous":"qualification-probability.html","next":"worked-conditional-design.html"});

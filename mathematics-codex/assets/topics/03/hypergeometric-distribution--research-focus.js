@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0815","number":815,"title":"Hypergeometric distribution","section":"Pure Mathematics","depth":5,"previous":"monte-carlo-methods.html","next":"birthday-problem.html"});

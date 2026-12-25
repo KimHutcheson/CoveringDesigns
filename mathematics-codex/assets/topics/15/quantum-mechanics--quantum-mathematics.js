@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3843","number":3843,"title":"Quantum mechanics","section":"Applied Mathematics","depth":4,"previous":"hilbert-space--quantum-mathematics.html","next":"schrodinger-equation.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1435","number":1435,"title":"Heat equation","section":"Pure Mathematics","depth":5,"previous":"riemann-problem--hyperbolic-partial-differential-equation.html","next":"wave-equation--partial-differential-equations.html"});

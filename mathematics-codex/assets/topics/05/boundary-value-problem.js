@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1377","number":1377,"title":"Boundary value problem","section":"Pure Mathematics","depth":5,"previous":"linear-differential-equation.html","next":"sturmliouville-theory.html"});

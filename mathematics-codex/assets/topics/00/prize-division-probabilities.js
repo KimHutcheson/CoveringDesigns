@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0192","number":192,"title":"Prize division probabilities","section":"Pure Mathematics","depth":8,"previous":"ordered-strike-permutations.html","next":"exact-versus-at-least-matched-numbers.html"});

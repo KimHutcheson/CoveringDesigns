@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3348","number":3348,"title":"Bayesian model selection","section":"Applied Mathematics","depth":5,"previous":"credible-interval--bayesian-statistics.html","next":"hamiltonian-monte-carlo.html"});

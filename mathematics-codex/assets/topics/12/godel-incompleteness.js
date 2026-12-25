@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3230","number":3230,"title":"Godel Incompleteness","section":"Pure Mathematics","depth":5,"previous":"consistency-and-completeness.html","next":"constructive-mathematics--foundations-of-mathematics.html"});

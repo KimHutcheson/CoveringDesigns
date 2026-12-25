@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0530","number":530,"title":"Hitting set","section":"Pure Mathematics","depth":7,"previous":"knapsack-problem--integer-programming.html","next":"turan-system--covering-design.html"});

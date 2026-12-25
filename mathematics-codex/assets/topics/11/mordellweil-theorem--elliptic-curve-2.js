@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2776","number":2776,"title":"Mordell–Weil theorem","section":"Pure Mathematics","depth":6,"previous":"group-law-on-an-elliptic-curve--elliptic-curve-2.html","next":"isogeny--elliptic-curve-2.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3163","number":3163,"title":"Computation tree logic","section":"Pure Mathematics","depth":5,"previous":"linear-temporal-logic.html","next":"dynamic-logic-modal-logic.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3343","number":3343,"title":"Posterior probability","section":"Applied Mathematics","depth":5,"previous":"prior-probability--bayesian-statistics.html","next":"bayes-factor--bayesian-statistics.html"});

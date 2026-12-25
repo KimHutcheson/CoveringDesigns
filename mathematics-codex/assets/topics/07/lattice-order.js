@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1885","number":1885,"title":"Lattice (order)","section":"Pure Mathematics","depth":5,"previous":"partially-ordered-set--order-and-lattice-theory.html","next":"boolean-algebra-structure.html"});

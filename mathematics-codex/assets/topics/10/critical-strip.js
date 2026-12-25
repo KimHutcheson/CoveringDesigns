@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2686","number":2686,"title":"Critical strip","section":"Pure Mathematics","depth":6,"previous":"riemann-hypothesis.html","next":"functional-equation-l-function.html"});

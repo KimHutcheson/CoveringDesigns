@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0714","number":714,"title":"Symmetric Functions","section":"Pure Mathematics","depth":5,"previous":"representation-connections.html","next":"young-tableaux.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0468","number":468,"title":"Forbidden subgraph problem","section":"Pure Mathematics","depth":5,"previous":"clique-graph-theory--extremal-graph-theory.html","next":"algorithmic-graph-theory.html"});

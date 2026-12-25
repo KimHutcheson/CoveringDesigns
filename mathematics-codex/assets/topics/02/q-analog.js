@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0710","number":710,"title":"q-analog","section":"Pure Mathematics","depth":5,"previous":"representation-theory-of-the-symmetric-group.html","next":"bosemesner-algebra.html"});

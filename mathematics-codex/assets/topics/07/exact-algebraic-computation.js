@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1910","number":1910,"title":"Exact Algebraic Computation","section":"Pure Mathematics","depth":5,"previous":"symbolic-linear-algebra.html","next":"ring-and-module-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3844","number":3844,"title":"Schrödinger equation","section":"Applied Mathematics","depth":4,"previous":"quantum-mechanics--quantum-mathematics.html","next":"quantum-information.html"});

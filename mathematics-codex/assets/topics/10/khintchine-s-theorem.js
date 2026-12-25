@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2746","number":2746,"title":"Khintchine's theorem","section":"Pure Mathematics","depth":5,"previous":"roth-s-theorem.html","next":"simultaneous-diophantine-approximation.html"});

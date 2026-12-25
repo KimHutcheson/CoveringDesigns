@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1582","number":1582,"title":"Matrix decompositions","section":"Pure Mathematics","depth":5,"previous":"linear-algebra.html","next":"nested-algebraic-radicals.html"});

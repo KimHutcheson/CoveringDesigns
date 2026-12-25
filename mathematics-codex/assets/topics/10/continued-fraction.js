@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2736","number":2736,"title":"Continued fraction","section":"Pure Mathematics","depth":5,"previous":"diophantine-approximation--diophantine-approximation.html","next":"simple-continued-fraction.html"});

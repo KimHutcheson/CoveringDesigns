@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2690","number":2690,"title":"Dirichlet L-function","section":"Pure Mathematics","depth":5,"previous":"analytic-continuation--riemann-zeta-function.html","next":"prime-number-theorem--analytic-number-theory.html"});

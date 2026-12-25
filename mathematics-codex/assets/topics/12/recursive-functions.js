@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3100","number":3100,"title":"Recursive Functions","section":"Pure Mathematics","depth":5,"previous":"oracle-machine--computability-theory.html","next":"turing-machines.html"});

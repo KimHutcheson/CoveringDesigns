@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3868","number":3868,"title":"Black–Scholes model","section":"Applied Mathematics","depth":4,"previous":"mathematical-finance--mathematical-finance.html","next":"option-pricing.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0939","number":939,"title":"Reflection principle (Wiener process)","section":"Pure Mathematics","depth":5,"previous":"brownian-bridge.html","next":"brownian-local-time.html"});

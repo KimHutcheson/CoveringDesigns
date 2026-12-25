@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0165","number":165,"title":"Full wheel from seven numbers","section":"Pure Mathematics","depth":8,"previous":"pick-7-from-47.html","next":"reduced-eight-number-wheels.html"});

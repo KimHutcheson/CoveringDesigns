@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3839","number":3839,"title":"Differential geometry","section":"Applied Mathematics","depth":4,"previous":"gravitational-wave--relativity-and-gravitation.html","next":"cosmology.html"});

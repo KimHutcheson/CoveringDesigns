@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3025","number":3025,"title":"Set theory","section":"Pure Mathematics","depth":4,"previous":"compactness-theorem--model-theory.html","next":"set-theory--set-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2234","number":2234,"title":"Federer–Fleming theorem","section":"Pure Mathematics","depth":5,"previous":"plateau-s-problem.html","next":"perimeter-measure-theory.html"});

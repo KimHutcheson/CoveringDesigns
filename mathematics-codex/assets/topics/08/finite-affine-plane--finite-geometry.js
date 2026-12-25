@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2186","number":2186,"title":"Finite affine plane","section":"Pure Mathematics","depth":5,"previous":"matroid-minor--matroid-4.html","next":"generalized-quadrangle--finite-geometry.html"});

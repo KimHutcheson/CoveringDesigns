@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3940","number":3940,"title":"Network Science","section":"Applied Mathematics","depth":4,"previous":"complex-adaptive-systems.html","next":"emergent-behavior.html"});

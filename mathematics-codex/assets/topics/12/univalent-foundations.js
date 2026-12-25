@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3129","number":3129,"title":"Univalent foundations","section":"Pure Mathematics","depth":5,"previous":"homotopy-type-theory--type-theory.html","next":"curryhoward-correspondence--type-theory.html"});

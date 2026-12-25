@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2627","number":2627,"title":"Surgery Theory","section":"Pure Mathematics","depth":5,"previous":"classification-problems.html","next":"characteristic-classes.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1746","number":1746,"title":"Galois extension","section":"Pure Mathematics","depth":5,"previous":"fundamental-theorem-of-galois-theory.html","next":"solvability-by-radicals--galois-theory.html"});

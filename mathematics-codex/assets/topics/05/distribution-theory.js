@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1478","number":1478,"title":"Distribution theory","section":"Pure Mathematics","depth":4,"previous":"variational-inequality.html","next":"distribution-mathematics--distribution-theory.html"});

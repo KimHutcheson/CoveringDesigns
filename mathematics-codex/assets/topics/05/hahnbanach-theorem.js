@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1267","number":1267,"title":"Hahn–Banach theorem","section":"Pure Mathematics","depth":5,"previous":"dual-space.html","next":"open-mapping-theorem-functional-analysis.html"});

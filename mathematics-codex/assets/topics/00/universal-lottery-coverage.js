@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0050","number":50,"title":"Universal lottery coverage","section":"Pure Mathematics","depth":8,"previous":"design-objectives.html","next":"all-draw-outcomes.html"});

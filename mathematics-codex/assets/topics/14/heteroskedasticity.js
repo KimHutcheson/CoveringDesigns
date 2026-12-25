@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3571","number":3571,"title":"Heteroskedasticity","section":"Applied Mathematics","depth":5,"previous":"two-stage-least-squares.html","next":"autocorrelation--econometrics.html"});

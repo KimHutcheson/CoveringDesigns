@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0145","number":145,"title":"Random sampling without replacement","section":"Pure Mathematics","depth":9,"previous":"random-number-generators.html","next":"parallel-simulation.html"});

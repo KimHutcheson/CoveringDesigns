@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3461","number":3461,"title":"Block Designs In Experiments","section":"Applied Mathematics","depth":5,"previous":"factorial-designs.html","next":"response-surface-methods.html"});

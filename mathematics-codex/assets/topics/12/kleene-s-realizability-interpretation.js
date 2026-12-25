@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3144","number":3144,"title":"Kleene's realizability interpretation","section":"Pure Mathematics","depth":5,"previous":"heyting-arithmetic.html","next":"law-of-excluded-middle.html"});

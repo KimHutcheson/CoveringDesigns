@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3605","number":3605,"title":"Survey Sampling And Biostatistics","section":"Applied Mathematics","depth":5,"previous":"topological-data-analysis--additional-statistical-fields.html","next":"numerical-analysis.html"});

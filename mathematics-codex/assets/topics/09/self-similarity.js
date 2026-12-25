@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2256","number":2256,"title":"Self-similarity","section":"Pure Mathematics","depth":5,"previous":"hausdorff-dimension--fractal-geometry.html","next":"iterated-function-system.html"});

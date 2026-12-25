@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0454","number":454,"title":"Erdős–Stone theorem","section":"Pure Mathematics","depth":6,"previous":"mantel-s-theorem.html","next":"turan-graph--extremal-graph-theory.html"});

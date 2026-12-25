@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2587","number":2587,"title":"Spectrum (algebraic topology)","section":"Pure Mathematics","depth":5,"previous":"stable-homotopy-category.html","next":"generalized-cohomology-theory.html"});

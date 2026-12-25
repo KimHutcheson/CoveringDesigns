@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2930","number":2930,"title":"Primality test","section":"Pure Mathematics","depth":5,"previous":"modular-exponentiation--cryptographic-number-theory.html","next":"integer-factorization--cryptographic-number-theory.html"});

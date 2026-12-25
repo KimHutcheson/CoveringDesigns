@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2968","number":2968,"title":"Arithmetic Statistics","section":"Pure Mathematics","depth":5,"previous":"dynamics-in-number-theory.html","next":"cryptographic-number-theory--number-theoretic-structures.html"});

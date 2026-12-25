@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2997","number":2997,"title":"Löwenheim–Skolem theorem","section":"Pure Mathematics","depth":5,"previous":"compactness-theorem.html","next":"skolem-normal-form.html"});

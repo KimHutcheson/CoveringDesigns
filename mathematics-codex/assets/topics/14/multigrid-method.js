@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3647","number":3647,"title":"Multigrid method","section":"Applied Mathematics","depth":4,"previous":"courantfriedrichslewy-condition.html","next":"discontinuous-galerkin-method.html"});

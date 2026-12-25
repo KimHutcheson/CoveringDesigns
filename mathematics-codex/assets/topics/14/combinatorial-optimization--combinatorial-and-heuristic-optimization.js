@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3693","number":3693,"title":"Combinatorial optimization","section":"Applied Mathematics","depth":4,"previous":"combinatorial-and-heuristic-optimization.html","next":"simulated-annealing--combinatorial-and-heuristic-optimization.html"});

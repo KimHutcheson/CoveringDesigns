@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3936","number":3936,"title":"Global Optimization","section":"Applied Mathematics","depth":4,"previous":"convex-optimization--mathematical-optimization.html","next":"systems-and-complexity.html"});

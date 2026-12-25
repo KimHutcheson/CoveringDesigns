@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2138","number":2138,"title":"Convex body","section":"Pure Mathematics","depth":5,"previous":"caratheodory-s-theorem-convex-hull.html","next":"convex-hull--convex-geometry.html"});

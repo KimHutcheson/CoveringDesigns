@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0791","number":791,"title":"Coding And Finite Structures","section":"Pure Mathematics","depth":4,"previous":"erdos-distance-problems.html","next":"error-correcting-codes.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2032","number":2032,"title":"Ricci tensor","section":"Pure Mathematics","depth":6,"previous":"christoffel-symbols--riemann-curvature-tensor.html","next":"ricci-scalar--riemann-curvature-tensor.html"});

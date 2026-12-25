@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0942","number":942,"title":"Stochastic calculus","section":"Pure Mathematics","depth":5,"previous":"brownian-excursion.html","next":"stopping-time--brownian-motion.html"});

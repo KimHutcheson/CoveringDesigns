@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0231","number":231,"title":"Finite projective planes","section":"Pure Mathematics","depth":8,"previous":"fano-plane--combinatorial-design-theory.html","next":"difference-sets.html"});

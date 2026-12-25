@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0141","number":141,"title":"Chance of at least one prize","section":"Pure Mathematics","depth":9,"previous":"variance.html","next":"probability-of-breaking-even.html"});

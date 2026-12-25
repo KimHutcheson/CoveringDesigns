@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2525","number":2525,"title":"Point-set topology","section":"Pure Mathematics","depth":4,"previous":"clubs-and-stationary-sets.html","next":"point-set-topology--point-set-topology.html"});

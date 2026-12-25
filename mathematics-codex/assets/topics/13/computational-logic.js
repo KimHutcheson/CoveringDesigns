@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3254","number":3254,"title":"Computational Logic","section":"Pure Mathematics","depth":4,"previous":"petri-net.html","next":"automated-theorem-proving--computational-logic.html"});

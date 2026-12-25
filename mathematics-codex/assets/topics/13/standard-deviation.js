@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3305","number":3305,"title":"Standard deviation","section":"Applied Mathematics","depth":5,"previous":"variance--descriptive-statistics.html","next":"quantile.html"});

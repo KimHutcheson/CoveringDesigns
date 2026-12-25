@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0068","number":68,"title":"Constructive mathematics","section":"Pure Mathematics","depth":7,"previous":"multiobjective-optimization.html","next":"classical-covering-designs.html"});

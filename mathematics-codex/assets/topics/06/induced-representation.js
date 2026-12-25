@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1680","number":1680,"title":"Induced representation","section":"Pure Mathematics","depth":5,"previous":"maschke-s-theorem.html","next":"representation-of-a-lie-group.html"});

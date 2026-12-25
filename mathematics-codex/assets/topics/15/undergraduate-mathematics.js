@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3989","number":3989,"title":"Undergraduate Mathematics","section":"History And Education","depth":4,"previous":"secondary-mathematics-education.html","next":"graduate-mathematics.html"});

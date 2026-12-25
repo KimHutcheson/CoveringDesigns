@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0095","number":95,"title":"Set cover and hitting set","section":"Pure Mathematics","depth":9,"previous":"clique-coverings.html","next":"computational-design.html"});

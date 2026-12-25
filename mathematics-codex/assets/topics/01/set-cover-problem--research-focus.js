@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0365","number":365,"title":"Set cover problem","section":"Pure Mathematics","depth":5,"previous":"johnson-graphs--research-focus.html","next":"exact-cover--research-focus.html"});

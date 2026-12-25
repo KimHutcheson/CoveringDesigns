@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0496","number":496,"title":"Hypergraph matching","section":"Pure Mathematics","depth":6,"previous":"hypergraph-coloring.html","next":"hypergraph-transversal.html"});

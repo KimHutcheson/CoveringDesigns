@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0304","number":304,"title":"OZ Lotto simulation","section":"Pure Mathematics","depth":7,"previous":"wheelanalyzer.html","next":"sql-server-draw-database--software-and-interactive-laboratories.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0695","number":695,"title":"Integer Programming","section":"Pure Mathematics","depth":6,"previous":"set-cover-approximation.html","next":"matchings-and-flows.html"});

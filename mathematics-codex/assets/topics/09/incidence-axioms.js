@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2295","number":2295,"title":"Incidence Axioms","section":"Pure Mathematics","depth":6,"previous":"steiner-triple-system.html","next":"symplectic-and-contact-geometry.html"});

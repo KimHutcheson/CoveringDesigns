@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0753","number":753,"title":"Sperner's theorem","section":"Pure Mathematics","depth":5,"previous":"erdoskorado-theorem--extremal-set-theory-and-geometry.html","next":"sunflower-lemma.html"});

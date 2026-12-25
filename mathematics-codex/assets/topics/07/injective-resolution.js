@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1772","number":1772,"title":"Injective resolution","section":"Pure Mathematics","depth":5,"previous":"projective-resolution.html","next":"spectral-sequence.html"});

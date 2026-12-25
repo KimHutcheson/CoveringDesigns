@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3824","number":3824,"title":"Stress–energy tensor","section":"Applied Mathematics","depth":5,"previous":"curvature-operator--riemann-curvature-tensor-3.html","next":"schwarzschild-metric--general-relativity.html"});

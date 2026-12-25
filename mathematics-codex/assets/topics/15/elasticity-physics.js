@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3798","number":3798,"title":"Elasticity (physics)","section":"Applied Mathematics","depth":4,"previous":"continuum-mechanics--continuum-mechanics.html","next":"fluid-mechanics.html"});

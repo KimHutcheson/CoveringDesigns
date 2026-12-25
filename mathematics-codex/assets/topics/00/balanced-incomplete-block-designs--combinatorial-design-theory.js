@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0228","number":228,"title":"Balanced incomplete block designs","section":"Pure Mathematics","depth":8,"previous":"combinatorial-design-theory.html","next":"steiner-systems.html"});

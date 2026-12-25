@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1517","number":1517,"title":"Dynamical systems and ergodic analysis","section":"Pure Mathematics","depth":4,"previous":"capacity-potential-theory.html","next":"dynamical-system.html"});

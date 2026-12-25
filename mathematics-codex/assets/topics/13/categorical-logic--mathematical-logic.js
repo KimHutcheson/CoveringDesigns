@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3260","number":3260,"title":"Categorical Logic","section":"Pure Mathematics","depth":4,"previous":"formal-verification--computational-logic.html","next":"topos-theory--categorical-logic.html"});

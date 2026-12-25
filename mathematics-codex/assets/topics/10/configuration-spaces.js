@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2582","number":2582,"title":"Configuration Spaces","section":"Pure Mathematics","depth":5,"previous":"topological-robotics.html","next":"topological-network-analysis.html"});

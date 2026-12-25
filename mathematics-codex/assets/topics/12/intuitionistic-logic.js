@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3138","number":3138,"title":"Intuitionistic logic","section":"Pure Mathematics","depth":5,"previous":"constructivism-philosophy-of-mathematics.html","next":"brouwer-s-fixed-point-theorem.html"});

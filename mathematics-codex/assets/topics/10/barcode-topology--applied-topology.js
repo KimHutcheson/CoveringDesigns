@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2579","number":2579,"title":"Barcode (topology)","section":"Pure Mathematics","depth":5,"previous":"persistent-landscape--applied-topology.html","next":"reconstruction-of-shapes.html"});

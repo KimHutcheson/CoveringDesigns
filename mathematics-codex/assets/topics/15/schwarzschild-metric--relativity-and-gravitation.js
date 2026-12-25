@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3830","number":3830,"title":"Schwarzschild metric","section":"Applied Mathematics","depth":4,"previous":"einstein-field-equations--relativity-and-gravitation.html","next":"geodesic--relativity-and-gravitation.html"});

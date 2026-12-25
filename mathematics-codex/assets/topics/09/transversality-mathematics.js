@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2430","number":2430,"title":"Transversality (mathematics)","section":"Pure Mathematics","depth":5,"previous":"embedding--smooth-manifold.html","next":"sard-s-theorem.html"});

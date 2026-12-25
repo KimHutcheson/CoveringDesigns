@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2164","number":2164,"title":"Basis (matroid)","section":"Pure Mathematics","depth":8,"previous":"independent-set-matroid--matroid-3.html","next":"matroid-duality--matroid-3.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3361","number":3361,"title":"Residual (numerical analysis)","section":"Applied Mathematics","depth":6,"previous":"generalized-linear-model.html","next":"ridge-regression.html"});

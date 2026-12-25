@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2667","number":2667,"title":"Sieve of Eratosthenes","section":"Pure Mathematics","depth":5,"previous":"prime-number-theorem.html","next":"twin-prime--prime-number-theory.html"});

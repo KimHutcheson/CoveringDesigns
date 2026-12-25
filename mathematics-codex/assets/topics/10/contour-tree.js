@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2623","number":2623,"title":"Contour tree","section":"Pure Mathematics","depth":5,"previous":"reeb-graph--computational-topology.html","next":"manifold-theory.html"});

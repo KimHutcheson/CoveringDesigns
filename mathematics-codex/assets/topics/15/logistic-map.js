@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3768","number":3768,"title":"Logistic map","section":"Applied Mathematics","depth":4,"previous":"poincare-map.html","next":"strange-attractor--dynamical-systems.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3096","number":3096,"title":"Rice's theorem","section":"Pure Mathematics","depth":5,"previous":"halting-problem--computability-theory.html","next":"recursively-enumerable-set.html"});

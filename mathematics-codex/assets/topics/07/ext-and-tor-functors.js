@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1777","number":1777,"title":"Ext And Tor Functors","section":"Pure Mathematics","depth":5,"previous":"homology-and-cohomology.html","next":"derived-functors.html"});

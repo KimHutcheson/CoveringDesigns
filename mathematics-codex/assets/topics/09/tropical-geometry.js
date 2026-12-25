@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2318","number":2318,"title":"Tropical Geometry","section":"Pure Mathematics","depth":5,"previous":"kaehler-geometry.html","next":"complex-geometry--additional-geometric-theories.html"});

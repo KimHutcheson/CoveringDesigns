@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2020","number":2020,"title":"Geodesic equation","section":"Pure Mathematics","depth":7,"previous":"geodesic--riemannian-manifold.html","next":"exponential-map-riemannian-geometry--geodesic.html"});

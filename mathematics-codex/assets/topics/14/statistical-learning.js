@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3523","number":3523,"title":"Statistical learning","section":"Applied Mathematics","depth":4,"previous":"variable-selection.html","next":"statistical-learning-theory.html"});

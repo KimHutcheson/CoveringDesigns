@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3749","number":3749,"title":"Robust control","section":"Applied Mathematics","depth":4,"previous":"kalman-filter--control-theory.html","next":"dynamical-control-systems.html"});

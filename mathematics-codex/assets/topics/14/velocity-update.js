@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3705","number":3705,"title":"Velocity update","section":"Applied Mathematics","depth":5,"previous":"metaheuristic--particle-swarm-optimization.html","next":"inertia-weight.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1896","number":1896,"title":"Symbolic computation","section":"Pure Mathematics","depth":5,"previous":"computer-algebra-system.html","next":"polynomial-factorization.html"});

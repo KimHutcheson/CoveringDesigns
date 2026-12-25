@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3818","number":3818,"title":"Christoffel symbols","section":"Applied Mathematics","depth":6,"previous":"riemann-curvature-tensor--general-relativity-2.html","next":"ricci-tensor--riemann-curvature-tensor-3.html"});

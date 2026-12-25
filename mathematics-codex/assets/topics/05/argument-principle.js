@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1317","number":1317,"title":"Argument principle","section":"Pure Mathematics","depth":5,"previous":"meromorphic-function--complex-analysis.html","next":"holomorphic-functions.html"});

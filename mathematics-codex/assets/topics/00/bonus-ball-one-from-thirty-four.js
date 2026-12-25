@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0189","number":189,"title":"Bonus ball: one from thirty four","section":"Pure Mathematics","depth":8,"previous":"main-draw-six-from-forty.html","next":"powerball-one-from-fourteen.html"});

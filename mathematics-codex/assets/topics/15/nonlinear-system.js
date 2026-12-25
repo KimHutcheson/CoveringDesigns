@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3761","number":3761,"title":"Nonlinear system","section":"Applied Mathematics","depth":4,"previous":"strange-attractor--dynamical-system-2.html","next":"chaos-theory--dynamical-systems.html"});

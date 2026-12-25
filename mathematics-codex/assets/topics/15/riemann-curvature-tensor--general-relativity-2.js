@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3817","number":3817,"title":"Riemann curvature tensor","section":"Applied Mathematics","depth":5,"previous":"metric-tensor--general-relativity-2.html","next":"christoffel-symbols--riemann-curvature-tensor-3.html"});

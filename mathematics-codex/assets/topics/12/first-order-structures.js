@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3023","number":3023,"title":"First Order Structures","section":"Pure Mathematics","depth":5,"previous":"quantifier-elimination.html","next":"compactness-theorem--model-theory.html"});

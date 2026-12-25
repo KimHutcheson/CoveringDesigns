@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1187","number":1187,"title":"Real Variable Methods","section":"Pure Mathematics","depth":5,"previous":"riemann-and-lebesgue-integrals.html","next":"calculus.html"});

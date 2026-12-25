@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n4007","number":4007,"title":"Mathematical Games","section":"History And Education","depth":4,"previous":"mathematical-puzzles.html","next":"popular-mathematics.html"});

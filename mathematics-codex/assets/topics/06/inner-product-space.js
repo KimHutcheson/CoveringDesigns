@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1601","number":1601,"title":"Inner product space","section":"Pure Mathematics","depth":5,"previous":"singular-value-decomposition.html","next":"tensor-product.html"});

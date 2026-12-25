@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3446","number":3446,"title":"Factorial experiment","section":"Applied Mathematics","depth":6,"previous":"randomized-block-design.html","next":"latin-square--design-of-experiments.html"});

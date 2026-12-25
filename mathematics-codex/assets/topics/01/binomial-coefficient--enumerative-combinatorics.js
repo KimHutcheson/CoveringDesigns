@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0386","number":386,"title":"Binomial coefficient","section":"Pure Mathematics","depth":5,"previous":"vandermonde-s-identity.html","next":"inclusionexclusion-principle.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2489","number":2489,"title":"Smooth structure","section":"Pure Mathematics","depth":5,"previous":"topological-manifold.html","next":"tangent-bundle--manifolds-and-bundles.html"});

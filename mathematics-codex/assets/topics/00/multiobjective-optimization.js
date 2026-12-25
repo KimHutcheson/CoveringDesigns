@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0067","number":67,"title":"Multiobjective optimization","section":"Pure Mathematics","depth":9,"previous":"minimize-overlapping-lines.html","next":"constructive-mathematics.html"});

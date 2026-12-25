@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1484","number":1484,"title":"Dirac delta function","section":"Pure Mathematics","depth":5,"previous":"tempered-distribution.html","next":"fundamental-solution.html"});

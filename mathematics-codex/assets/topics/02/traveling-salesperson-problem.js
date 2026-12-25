@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0697","number":697,"title":"Traveling Salesperson Problem","section":"Pure Mathematics","depth":5,"previous":"matchings-and-flows.html","next":"metaheuristics.html"});

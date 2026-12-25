@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3201","number":3201,"title":"Satisfiability modulo theories","section":"Pure Mathematics","depth":6,"previous":"proof-assistant--formal-verification.html","next":"interactive-theorem-proving.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3908","number":3908,"title":"Generative Models","section":"Applied Mathematics","depth":4,"previous":"kernel-methods.html","next":"inverse-problems-and-imaging.html"});

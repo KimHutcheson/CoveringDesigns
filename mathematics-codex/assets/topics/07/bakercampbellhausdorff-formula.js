@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1821","number":1821,"title":"Baker–Campbell–Hausdorff formula","section":"Pure Mathematics","depth":5,"previous":"lie-algebra-representation.html","next":"killing-form.html"});

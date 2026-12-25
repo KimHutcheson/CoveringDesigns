@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2162","number":2162,"title":"Rank function (matroid)","section":"Pure Mathematics","depth":8,"previous":"matroid--fano-plane-2.html","next":"independent-set-matroid--matroid-3.html"});

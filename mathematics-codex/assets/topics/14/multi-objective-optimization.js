@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3690","number":3690,"title":"Multi-objective optimization","section":"Applied Mathematics","depth":4,"previous":"stochastic-optimization.html","next":"lagrange-multiplier--optimization.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2470","number":2470,"title":"Reidemeister move","section":"Pure Mathematics","depth":5,"previous":"alexander-polynomial--knot-theory.html","next":"braid-group--knot-theory.html"});

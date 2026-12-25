@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0536","number":536,"title":"Approximation algorithm","section":"Pure Mathematics","depth":6,"previous":"greedy-set-cover-algorithm--set-cover-problem-2.html","next":"np-completeness--set-cover-problem-2.html"});

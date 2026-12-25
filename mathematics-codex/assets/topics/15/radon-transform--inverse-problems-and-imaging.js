@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3919","number":3919,"title":"Radon transform","section":"Applied Mathematics","depth":4,"previous":"bayesian-inverse-problem.html","next":"game-theory-and-decision-science.html"});

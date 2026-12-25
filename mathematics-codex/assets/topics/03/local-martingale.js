@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0920","number":920,"title":"Local martingale","section":"Pure Mathematics","depth":6,"previous":"doob-s-martingale-inequality.html","next":"martingale-convergence-theorem.html"});

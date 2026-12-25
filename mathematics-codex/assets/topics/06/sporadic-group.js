@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1668","number":1668,"title":"Sporadic group","section":"Pure Mathematics","depth":5,"previous":"permutation-group--finite-group-theory.html","next":"p-group.html"});

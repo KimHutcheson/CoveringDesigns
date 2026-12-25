@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3595","number":3595,"title":"Linear Regression","section":"Applied Mathematics","depth":5,"previous":"regression-and-modeling.html","next":"generalized-linear-models.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2554","number":2554,"title":"Topological entropy","section":"Pure Mathematics","depth":5,"previous":"topological-dynamics--topological-dynamics.html","next":"minimal-dynamical-system.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3250","number":3250,"title":"Abstract interpretation","section":"Pure Mathematics","depth":5,"previous":"operational-semantics.html","next":"static-program-analysis.html"});

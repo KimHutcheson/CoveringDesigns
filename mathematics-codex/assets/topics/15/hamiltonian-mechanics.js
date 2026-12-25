@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3774","number":3774,"title":"Hamiltonian mechanics","section":"Applied Mathematics","depth":4,"previous":"lagrangian-mechanics.html","next":"quantum-mechanics.html"});

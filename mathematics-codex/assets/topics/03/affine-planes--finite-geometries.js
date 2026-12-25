@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0787","number":787,"title":"Affine Planes","section":"Pure Mathematics","depth":6,"previous":"projective-planes--finite-geometries.html","next":"polyhedral-combinatorics.html"});

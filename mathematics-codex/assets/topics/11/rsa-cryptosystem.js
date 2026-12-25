@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2925","number":2925,"title":"RSA (cryptosystem)","section":"Pure Mathematics","depth":5,"previous":"cryptographic-number-theory.html","next":"diffiehellman-key-exchange.html"});

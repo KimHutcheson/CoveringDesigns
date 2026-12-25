@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3869","number":3869,"title":"Option pricing","section":"Applied Mathematics","depth":4,"previous":"blackscholes-model.html","next":"stochastic-calculus--mathematical-finance.html"});

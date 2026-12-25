@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2416","number":2416,"title":"Group cohomology","section":"Pure Mathematics","depth":5,"previous":"sheaf-cohomology--cohomology-theories.html","next":"extraordinary-cohomology-theory.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0362","number":362,"title":"Covering and packing designs","section":"Pure Mathematics","depth":5,"previous":"hypergraph-covering--research-focus.html","next":"fano-plane--research-focus.html"});

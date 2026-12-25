@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0712","number":712,"title":"Association Schemes","section":"Pure Mathematics","depth":5,"previous":"bosemesner-algebra.html","next":"representation-connections.html"});

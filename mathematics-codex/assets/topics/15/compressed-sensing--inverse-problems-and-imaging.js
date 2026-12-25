@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3917","number":3917,"title":"Compressed sensing","section":"Applied Mathematics","depth":4,"previous":"deconvolution.html","next":"bayesian-inverse-problem.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1763","number":1763,"title":"Simple module","section":"Pure Mathematics","depth":5,"previous":"structure-theorem-for-finitely-generated-modules-over-a-principal-ideal-domain.html","next":"homological-algebra.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2921","number":2921,"title":"Sum-product phenomenon","section":"Pure Mathematics","depth":5,"previous":"balogszemeredigowers-theorem.html","next":"bohr-set.html"});

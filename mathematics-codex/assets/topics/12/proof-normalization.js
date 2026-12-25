@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3007","number":3007,"title":"Proof normalization","section":"Pure Mathematics","depth":5,"previous":"structural-proof-theory.html","next":"proof-complexity.html"});

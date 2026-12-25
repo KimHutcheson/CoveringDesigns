@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0055","number":55,"title":"Global minimum wheel","section":"Pure Mathematics","depth":9,"previous":"maximum-simultaneous-wins.html","next":"conditional-lottery-coverage.html"});

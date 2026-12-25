@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0065","number":65,"title":"Balance number frequencies","section":"Pure Mathematics","depth":9,"previous":"maximize-coverage-at-fixed-cost.html","next":"minimize-overlapping-lines.html"});

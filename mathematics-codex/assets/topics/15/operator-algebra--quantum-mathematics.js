@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3850","number":3850,"title":"Operator algebra","section":"Applied Mathematics","depth":4,"previous":"quantum-entanglement.html","next":"path-integral-formulation.html"});

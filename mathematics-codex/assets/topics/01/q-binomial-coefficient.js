@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0421","number":421,"title":"q-binomial coefficient","section":"Pure Mathematics","depth":5,"previous":"mobius-inversion.html","next":"partition-function-number-theory.html"});

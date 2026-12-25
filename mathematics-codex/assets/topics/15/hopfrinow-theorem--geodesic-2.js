@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3837","number":3837,"title":"Hopf–Rinow theorem","section":"Applied Mathematics","depth":5,"previous":"jacobi-field--geodesic-2.html","next":"gravitational-wave--relativity-and-gravitation.html"});

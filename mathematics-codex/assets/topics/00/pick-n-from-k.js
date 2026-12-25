@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0011","number":11,"title":"Pick n from K","section":"Pure Mathematics","depth":8,"previous":"mathematical-foundations.html","next":"drawing-without-replacement.html"});

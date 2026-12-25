@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0275","number":275,"title":"Probability of at least one prize","section":"Pure Mathematics","depth":8,"previous":"comparison-metrics.html","next":"number-of-prizes-per-division.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0272","number":272,"title":"Binary sequence raster plots","section":"Pure Mathematics","depth":7,"previous":"monte-carlo-verification--probability-statistics-and-evaluation.html","next":"computational-complexity--probability-statistics-and-evaluation.html"});

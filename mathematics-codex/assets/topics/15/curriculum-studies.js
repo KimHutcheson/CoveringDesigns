@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3991","number":3991,"title":"Curriculum Studies","section":"History And Education","depth":4,"previous":"graduate-mathematics.html","next":"mathematics-pedagogy.html"});

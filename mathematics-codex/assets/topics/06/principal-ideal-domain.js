@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1700","number":1700,"title":"Principal ideal domain","section":"Pure Mathematics","depth":5,"previous":"integral-domain.html","next":"unique-factorization-domain.html"});

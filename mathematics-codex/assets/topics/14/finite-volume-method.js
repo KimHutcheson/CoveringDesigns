@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3641","number":3641,"title":"Finite volume method","section":"Applied Mathematics","depth":4,"previous":"adaptive-finite-element-method.html","next":"finite-difference-method--numerical-pdes.html"});

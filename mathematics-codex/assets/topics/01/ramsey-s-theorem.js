@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0456","number":456,"title":"Ramsey's theorem","section":"Pure Mathematics","depth":5,"previous":"turan-graph--extremal-graph-theory.html","next":"infinite-ramsey-theorem.html"});

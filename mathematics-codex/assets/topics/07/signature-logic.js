@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1869","number":1869,"title":"Signature (logic)","section":"Pure Mathematics","depth":5,"previous":"universal-algebra--universal-algebra.html","next":"term-algebra.html"});

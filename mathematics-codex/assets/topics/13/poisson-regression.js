@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3368","number":3368,"title":"Poisson regression","section":"Applied Mathematics","depth":5,"previous":"logistic-regression--regression-analysis.html","next":"ridge-regression--regression-analysis.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0375","number":375,"title":"Derangement","section":"Pure Mathematics","depth":6,"previous":"permutation-pattern.html","next":"inversion-discrete-mathematics.html"});

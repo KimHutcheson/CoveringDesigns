@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3832","number":3832,"title":"Geodesic equation","section":"Applied Mathematics","depth":5,"previous":"geodesic--relativity-and-gravitation.html","next":"exponential-map-riemannian-geometry--geodesic-2.html"});

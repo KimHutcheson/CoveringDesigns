@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2763","number":2763,"title":"Arithmetic surface","section":"Pure Mathematics","depth":5,"previous":"diophantine-geometry--arithmetic-geometry.html","next":"algebraic-number-field.html"});

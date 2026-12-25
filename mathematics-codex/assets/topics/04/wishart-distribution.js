@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1045","number":1045,"title":"Wishart distribution","section":"Pure Mathematics","depth":5,"previous":"tracywidom-distribution.html","next":"eigenvalue-distribution.html"});

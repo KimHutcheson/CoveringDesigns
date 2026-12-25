@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0574","number":574,"title":"Fano plane","section":"Pure Mathematics","depth":5,"previous":"bruckryserchowla-theorem.html","next":"seven-point-geometry--fano-plane.html"});

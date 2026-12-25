@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3905","number":3905,"title":"Optimization For Learning","section":"Applied Mathematics","depth":4,"previous":"deep-learning.html","next":"neural-network-theory.html"});

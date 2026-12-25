@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0384","number":384,"title":"Combinatorial number system","section":"Pure Mathematics","depth":6,"previous":"combination-with-repetition.html","next":"vandermonde-s-identity.html"});

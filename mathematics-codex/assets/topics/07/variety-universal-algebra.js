@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n1871","number":1871,"title":"Variety (universal algebra)","section":"Pure Mathematics","depth":5,"previous":"term-algebra.html","next":"birkhoff-s-theorem-universal-algebra.html"});

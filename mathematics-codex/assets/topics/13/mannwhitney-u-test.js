@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3377","number":3377,"title":"Mann–Whitney U test","section":"Applied Mathematics","depth":5,"previous":"rank-statistic.html","next":"kolmogorovsmirnov-test.html"});

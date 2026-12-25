@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3146","number":3146,"title":"Proof by construction","section":"Pure Mathematics","depth":5,"previous":"law-of-excluded-middle.html","next":"category-logic-and-toposes.html"});

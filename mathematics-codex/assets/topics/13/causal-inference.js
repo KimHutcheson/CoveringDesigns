@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3422","number":3422,"title":"Causal inference","section":"Applied Mathematics","depth":4,"previous":"forecasting.html","next":"causal-inference--causal-inference.html"});

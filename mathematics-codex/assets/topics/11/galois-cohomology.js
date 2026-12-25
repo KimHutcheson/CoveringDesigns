@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2845","number":2845,"title":"Galois cohomology","section":"Pure Mathematics","depth":5,"previous":"idele-class-group.html","next":"chebotarev-s-density-theorem.html"});

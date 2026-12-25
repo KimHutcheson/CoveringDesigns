@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0963","number":963,"title":"Stochastic differential equations","section":"Pure Mathematics","depth":4,"previous":"stochastic-flow.html","next":"stochastic-differential-equation--stochastic-differential-equations.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0017","number":17,"title":"Ticket and wheel anatomy","section":"Pure Mathematics","depth":8,"previous":"lottery-wheeling-and-coverage.html","next":"full-and-reduced-systems.html"});

@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n2356","number":2356,"title":"Lebesgue covering dimension","section":"Pure Mathematics","depth":5,"previous":"covering-dimension.html","next":"inductive-dimension.html"});

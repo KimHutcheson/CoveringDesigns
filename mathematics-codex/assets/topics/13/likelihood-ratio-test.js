@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3332","number":3332,"title":"Likelihood-ratio test","section":"Applied Mathematics","depth":5,"previous":"neymanpearson-lemma.html","next":"fisher-information.html"});

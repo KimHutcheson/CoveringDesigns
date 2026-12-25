@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n0023","number":23,"title":"Families of wheel designs","section":"Pure Mathematics","depth":8,"previous":"overlap-between-lines.html","next":"statistics-and-computation.html"});

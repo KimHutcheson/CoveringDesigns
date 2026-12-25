@@ -1,0 +1,1 @@
+window.registerCodexTopic?.({"id":"n3967","number":3967,"title":"History And Education","section":"History And Education","depth":2,"previous":"uncertainty-quantification.html","next":"history-of-mathematics.html"});
