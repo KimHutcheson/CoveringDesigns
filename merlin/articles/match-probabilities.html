@@ -1,28 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Calculate exact and cumulative match probabilities for Lotto 6 from 40. Explore all seven match counts, the Bonus Ball, and the effect of overlapping lines in a lottery wheel.">
-  <title>Exact match probabilities | Lottery Coverage Theory</title>
-  <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="match-probabilities.css?v=12cf73cd">
-  <script>try{document.documentElement.dataset.theme=localStorage.getItem('merlinThemeV1')==='dark'?'dark':'light'}catch(e){}</script>
-  <script defer src="site.js"></script>
-  <script defer src="match-probabilities.js"></script>
+  <title>MERLIN | NZ Lotto Wheel Lab — Exact match probabilities</title>
+  <link rel="stylesheet" href="site.css?v=light-20261226">
+  <link rel="stylesheet" href="match-probabilities.css?v=light-20261226">
+  <meta name="color-scheme" content="light">
+  <script defer src="site.js?v=light-20261226"></script>
+  <script defer src="match-probabilities.js?v=light-20261226"></script>
 </head>
 <body data-page="match-probabilities">
 <a class="skip" href="#article">Skip to the article</a>
-<aside id="chapters" class="sidebar"><a class="brand" href="../index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="brandtitle">Lottery Coverage Theory<small>Combinatorial reference</small></span></a>
-  <p class="nav-label">Find a chapter</p>
-  <input id="chapterSearch" class="nav-search" type="search" placeholder="Search contents" aria-label="Search chapters">
-  <nav id="treeNav" class="tree" aria-label="Article tree"></nav>
-  <div class="sidebar-bottom"><a id="merlinBack" href="../index.html">Back to MERLIN lab</a></div>
+<aside id="chapters" class="sidebar" aria-label="MERLIN Help navigation">
+  <a class="brand" href="../help.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="brandtitle">MERLIN<small>NZ Lotto Wheel Lab<br>Help &amp; reference</small></span></a>
+  <label class="nav-label" for="chapterSearch">Find a chapter</label>
+  <input id="chapterSearch" class="nav-search" type="search" placeholder="Search help topics" autocomplete="off">
+  <div class="nav-actions"><button type="button" id="expandAll">Expand all</button><button type="button" id="collapseAll">Collapse all</button></div>
+  <p class="nav-status" id="chapterStatus" role="status" aria-live="polite"></p>
+  <nav id="treeNav" class="tree" aria-label="Help chapters"></nav>
+  <div class="sidebar-bottom"><a id="merlinBack" href="../index.html">Return to MERLIN</a></div>
+  <noscript><p class="small-note">Enable JavaScript for chapter navigation, or use the links on the help overview.</p><a href="../help.html">Help overview</a></noscript>
 </aside>
 <div class="main">
-<div class="topbar">
-  <button class="mobile-nav-toggle" type="button" id="chaptersButton" aria-controls="chapters" aria-expanded="true" hidden>Chapters</button>
-  <button class="theme-toggle" id="themeToggle" type="button">◐ <span>Dark theme</span></button></div>
+<div class="topbar"><button class="mobile-nav-toggle" type="button" id="chaptersButton" aria-controls="chapters" aria-expanded="false" hidden>Contents</button><span class="form-title">MERLIN | NZ Lotto Wheel Lab</span><a class="return-button" href="../index.html">Back to MERLIN</a></div>
 <main class="content" id="article">
 <header>
   <p class="kicker">Mathematical foundations &nbsp; / &nbsp; Lotto 6 from 40</p>
