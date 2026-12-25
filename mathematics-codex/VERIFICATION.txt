@@ -1,0 +1,17 @@
+STRUCTURAL AND INTERACTION TEST RESULTS
+PASS: 4,010 physical HTML files, including index.html.
+PASS: 4,009 topic records and unique physical page paths match the manifest.
+PASS: 473 expandable branch nodes, maximum depth 9.
+PASS: 87,459 local HTML link and script references resolve; no missing local files.
+PASS: JavaScript syntax checks (navigation.js and fano.js).
+PASS: Navigation controls executed in a simulated DOM: expand all, collapse all,
+      search, active page highlighting and locate.
+PASS: All 21 pairs of Fano points determine exactly one of the seven lines;
+      diagram line selection and reset logic tested in a simulated DOM.
+
+LIMITATIONS
+The full-resolution image was not available; exact transcription is not verified.
+The available Chromium executable was incomplete. Full graphical browser
+rendering and mobile interaction were not verified in a live browser.
+External link availability and the mathematical claims in inherited editorial
+articles were not independently audited.
