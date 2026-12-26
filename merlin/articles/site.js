@@ -8,7 +8,7 @@
       ["Pick n from K","pick-n-from-k.html"],["Drawing without replacement","without-replacement.html"],["Exact match probabilities","match-probabilities.html"],["The Bonus Ball","bonus-ball.html"],["Separate and ordered draws","independent-draws.html"]
     ]},
     {title:"Wheels and coverage",items:[
-      ["Ticket and wheel anatomy","wheel-anatomy.html"],["Full and reduced systems","full-reduced.html"],["Covering designs","covering-designs.html"],["IF X THEN Y guarantees","guarantees.html"],["Coverage measures","coverage.html"],["Overlap between lines","overlap.html"],["Families of wheel designs","design-families.html"]
+      ["Ticket and wheel anatomy","wheel-anatomy.html"],["Full and reduced Lotto wheels","full-and-reduced-lotto-wheels.html"],["Covering designs","covering-designs.html"],["IF X THEN Y guarantees","guarantees.html"],["Coverage measures","coverage.html"],["Overlap between lines","overlap.html"],["Families of wheel designs","design-families.html"]
     ]},
     {title:"Statistics and computation",items:[
       ["Statistics and expected value","statistics.html"],["Monte Carlo verification","monte-carlo.html"],["Binary sequence raster plots","binary-sequence-raster.html"],["Computational complexity","complexity.html"],["Optimization methods","optimization.html"],["Exact certification","certification.html"]
