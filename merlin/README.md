@@ -2,7 +2,7 @@
 
 **K. L. Hutcheson, Ph.D.**
 
-[Live comparison lab](https://kimhutcheson.github.io/CoveringDesigns/merlin/) · [Full user and mathematical guide](https://kimhutcheson.github.io/CoveringDesigns/merlin/help.html)
+[Live comparison lab](https://kimhutcheson.github.io/home/merlin/) · [Full user and mathematical guide](https://kimhutcheson.github.io/home/merlin/help.html)
 
 ## Operating the lab
 
@@ -41,4 +41,4 @@ The simulated payouts are editable assumptions, not predictions of current divid
 
 ## Knowledgebase supplement
 
-[Binary Sequence Raster Plots](https://kimhutcheson.github.io/CoveringDesigns/merlin/articles/binary-sequence-raster.html) adds a formal treatment of streaks, an exact longest-run calculator and a simulated Pick 6 from 40 incidence matrix. The shared academic style includes bundled TeX Gyre Schola text and math webfonts, with attribution and license in `../assets/fonts/`.
+[Binary Sequence Raster Plots](https://kimhutcheson.github.io/home/merlin/articles/binary-sequence-raster.html) adds a formal treatment of streaks, an exact longest-run calculator and a simulated Pick 6 from 40 incidence matrix. The shared academic style includes bundled TeX Gyre Schola text and math webfonts, with attribution and license in `../assets/fonts/`.

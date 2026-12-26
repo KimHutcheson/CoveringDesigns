@@ -17,7 +17,7 @@ SOURCE AND SCOPE
 The attached screenshot contains just 205 × 2,048 pixels. The original image is
 too compressed to read reliably. This edition uses the user's preexisting
 Mathematics Codex archive (4,009 topic pages), which was built from the
-KimHutcheson/CoveringDesigns knowledgebase. It preserves all 4,009 manifest
+KimHutcheson/home knowledgebase. It preserves all 4,009 manifest
 records and their hierarchy; it is not a verified transcription of the image.
 785 entries are articles, 323 topic overviews, 24 research notes and
 2,877 concise reference entries, as classified in the original manifest.
