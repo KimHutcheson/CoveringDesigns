@@ -3,7 +3,7 @@ Open index.html in a modern browser after extracting the entire ZIP folder.
 No server, installer or internet connection is needed for local navigation.
 Internet access is needed for external Wikipedia and existing publication links.
 
-Source: KimHutcheson/CoveringDesigns, main branch. Mathematics and Combinatorics
+Source: KimHutcheson/home, main branch. Mathematics and Combinatorics
 hierarchies, with matching descriptions, editorial records and research notes.
 The existing MERLIN light mode CSS palette is retained and the original bundled
 TeX Gyre Schola fonts are included. Source Sans 3, if installed, is used for

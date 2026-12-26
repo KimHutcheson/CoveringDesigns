@@ -1,4 +1,4 @@
-@import url("https://kimhutcheson.github.io/CoveringDesigns/assets/fonts/schola.css");
+@import url("../fonts/schola.css");
 @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&display=swap');
 :root{color-scheme:light;--ink:#20334a;--muted:#64748b;--paper:#fff;--sidebar:#f5f7f8;--line:#dfe5e8;--teal:#087f79;--teal-soft:#e4f1ef;--card:#fff;--soft:#f5f8fa;--warning:#fff5e8;--shadow:0 2px 12px #152a4010}
 html[data-theme="dark"]{color-scheme:dark;--ink:#e7edf4;--muted:#a3b1bf;--paper:#101821;--sidebar:#0c131b;--line:#293744;--teal:#63c3b5;--teal-soft:#19332f;--card:#151f29;--soft:#1a2732;--warning:#33291d;--shadow:0 3px 15px #0003}

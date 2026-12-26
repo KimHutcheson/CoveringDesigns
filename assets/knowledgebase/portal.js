@@ -79,7 +79,7 @@ function activate(n,scroll){
  if(scroll)navEls.get(n.id)?.head.scrollIntoView({block:'nearest'});
  if(!activeFilter)settings.set('blogKbOpenV2',[...expanded]);
 }
-function footer(){return '<footer class="footer"><a href="https://kimhutcheson.github.io/CoveringDesigns/merlin/" target="_blank" rel="noopener">MERLIN lab</a><a href="https://github.com/KimHutcheson/CoveringDesigns" target="_blank" rel="noopener">GitHub repository</a><span>Research and reference · K. L. Hutcheson, Ph.D.</span></footer>'}
+function footer(){return '<footer class="footer"><a href="https://kimhutcheson.github.io/home/merlin/" target="_blank" rel="noopener">MERLIN lab</a><a href="https://github.com/KimHutcheson/home" target="_blank" rel="noopener">GitHub repository</a><span>Research and reference · K. L. Hutcheson, Ph.D.</span></footer>'}
 function crumbs(n){let chain=[];for(let p=n;p;p=p.parent)chain.unshift(p);return '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html" data-home>Knowledgebase</a>'+chain.map((p,i)=>' <span aria-hidden="true">›</span> '+(i===chain.length-1?'<span aria-current="page">'+esc(p.name)+'</span>':anchor(p,'',p.name,true))).join('')+'</nav>'}
 function metric(num,name){return '<div class="number-card"><span class="number">'+nf.format(num)+'</span><span>'+esc(name)+'</span></div>'}
 function card(n,forceInternal=false){
