@@ -160,11 +160,12 @@ function referenceBlock(n){
  if(!n.paragraphs?.length)return '';
  if(!n.editorial)return '<section class="research-article"><h2>Overview</h2>'+n.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+readingReferences(n)+'</section>';
  const a=n.editorial;
- const formula=a.formula?'<div class="equation" style="overflow-x:auto;margin:1.4rem 0;font-size:1.2em"><math display="block" aria-label="'+esc(a.formula[0])+'"><semantics>'+a.formula[1]+'<annotation encoding="application/x-tex">'+esc('\\displaystyle '+a.formula[0])+'</annotation></semantics></math></div>':'';
+ const renderEquation=f=>f?'<div class="equation" style="overflow-x:auto;margin:1.4rem 0;font-size:1.2em"><math display="block" aria-label="'+esc(f[0])+'"><semantics>'+f[1]+'<annotation encoding="application/x-tex">'+esc('\\displaystyle '+f[0])+'</annotation></semantics></math></div>':'';
+ const formula=renderEquation(a.formula);
  return '<article class="research-article"><h2>Introduction</h2><p>'+linkedTerms(a.intro,a.refs)+'</p>'+
- a.sections.map((s,i)=>'<h2>'+esc(s.heading)+'</h2><p>'+linkedTerms(s.text,a.refs)+'</p>'+(i===0?formula:'')).join('')+
+ a.sections.map((s,i)=>'<h2>'+esc(s.heading)+'</h2><p>'+linkedTerms(s.text,a.refs)+'</p>'+(i===0?formula:'')+(s.formulas||[]).map(renderEquation).join('')).join('')+
  (!n.editorialAdded&&n.paragraphs.length?'<h2>Related research notes</h2>'+n.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join(''):'')+
- readingReferences(n)+'<h2>Further reading</h2><div class="published-links">'+a.refs.map(ref=>'<a class="published-row" href="'+esc(ref.url)+'" target="_blank" rel="noopener"><span>'+esc(ref.name)+'</span><small>'+esc(ref.source||'Wikipedia')+'</small></a>').join('')+'</div></article>';
+ (n.codexFile?'<div class="reading-actions"><a href="mathematics-codex/'+esc(n.codexFile)+'">Open dedicated Codex page</a></div>':'')+readingReferences(n)+'<h2>Further reading</h2><div class="published-links">'+a.refs.map(ref=>'<a class="published-row" href="'+esc(ref.url)+'" target="_blank" rel="noopener"><span>'+esc(ref.name)+'</span><small>'+esc(ref.source||'Wikipedia')+'</small></a>').join('')+'</div></article>';
 }
 function queueView(push=false){
  selected=null;
