@@ -23,6 +23,30 @@ for(let i=all.length-1;i>=0;i--){
  const n=all[i];n.leaves=n.children.length?n.children.reduce((sum,c)=>sum+c.leaves,0):1;
  n.published=(n.url||n.paragraphs?.length?1:0)+n.children.reduce((sum,c)=>sum+c.published,0);
 }
+// Include the nearest distinguishing ancestors for repeated subject names.
+const titleGroups=new Map();
+for(const n of all){
+ const key=normalized(n.name);
+ if(!titleGroups.has(key))titleGroups.set(key,[]);
+ titleGroups.get(key).push(n);
+}
+const usedTitles=new Set(['knowledgebase','editorial coverage']);
+for(const group of titleGroups.values()){
+ for(const n of group){
+  let label=n.name;
+  if(group.length>1){
+   for(let depth=2;depth<=n.path.length;depth++){
+    const suffix=n.path.slice(-depth).join(' › ');
+    label=n.name+' — '+n.path.slice(-depth,-1).join(' › ');
+    if(!group.some(other=>other!==n && normalized(other.path.slice(-depth).join(' › '))===normalized(suffix)))break;
+   }
+  }
+  n.pageTitle=label;
+  let number=2;
+  while(usedTitles.has(normalized(n.pageTitle)))n.pageTitle=label+' ('+(number++)+')';
+  usedTitles.add(normalized(n.pageTitle));
+ }
+}
 const leaves=all.filter(n=>!n.children.length);
 const published=all.filter(n=>n.url);
 const populated=all.filter(n=>n.paragraphs?.length);
@@ -203,7 +227,7 @@ function show(n,push=false,scroll=true){
  if(referenceController){referenceController.abort();referenceController=null}
  selected=n||null;
  if(push){const url=route(n);if(location.pathname.split('/').pop()+location.search!==url)history.pushState({topic:n?.id||null},'',url)}
- document.title=(n?n.name:'Knowledgebase')+' | K. L. Hutcheson';
+ document.title=(n?n.pageTitle:'Knowledgebase')+' | K. L. Hutcheson';
  main.innerHTML=!n?overviewPage():n.children.length?branchPage(n):topicPage(n);
  activate(n,scroll);
  if(n&&!n.children.length&&!n.url&&!n.paragraphs?.length)loadReference(n);
